@@ -1,0 +1,2844 @@
+{
+ "fee_bps": 10.0,
+ "moves_minutes": [
+  120,
+  240,
+  480
+ ],
+ "larger_trend": "sign of the return of the 30 days before the trade",
+ "levels": {
+  "4": {
+   "ADA": {
+    "first": "2022-02-21",
+    "all": {
+     "n": 822,
+     "right": 0.5584,
+     "net_bps": -22.99,
+     "t_net": -2.46,
+     "worst_bps": -2995.0,
+     "lose_over_3pct": 0.09
+    },
+    "buy_after_a_fall": {
+     "n": 425,
+     "right": 0.6165,
+     "net_bps": -1.62,
+     "t_net": -0.13,
+     "worst_bps": -2068.0,
+     "lose_over_3pct": 0.0776
+    },
+    "sell_after_a_rise": {
+     "n": 397,
+     "right": 0.4962,
+     "net_bps": -45.85,
+     "t_net": -5.88,
+     "worst_bps": -2995.0,
+     "lose_over_3pct": 0.1033
+    },
+    "with_the_larger_trend": {
+     "n": 326,
+     "right": 0.5736,
+     "net_bps": -18.3,
+     "t_net": -2.52,
+     "worst_bps": -2995.0,
+     "lose_over_3pct": 0.0767
+    },
+    "against_the_larger_trend": {
+     "n": 496,
+     "right": 0.5484,
+     "net_bps": -26.07,
+     "t_net": -2.48,
+     "worst_bps": -2068.0,
+     "lose_over_3pct": 0.0988
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 60,
+      "right": 0.5333,
+      "net_bps": -46.7,
+      "t_net": -3.5,
+      "worst_bps": -850.0,
+      "lose_over_3pct": 0.1333
+     },
+     "2023": {
+      "n": 78,
+      "right": 0.5897,
+      "net_bps": -5.47,
+      "t_net": 0.0,
+      "worst_bps": -928.0,
+      "lose_over_3pct": 0.0513
+     },
+     "2024": {
+      "n": 69,
+      "right": 0.5217,
+      "net_bps": -10.74,
+      "t_net": 0.0,
+      "worst_bps": -1085.0,
+      "lose_over_3pct": 0.0725
+     },
+     "2025": {
+      "n": 55,
+      "right": 0.5636,
+      "net_bps": -41.43,
+      "t_net": 0.0,
+      "worst_bps": -2995.0,
+      "lose_over_3pct": 0.0545
+     },
+     "2026": {
+      "n": 64,
+      "right": 0.6562,
+      "net_bps": 4.44,
+      "t_net": 0.0,
+      "worst_bps": -405.0,
+      "lose_over_3pct": 0.0781
+     }
+    }
+   },
+   "AVAX": {
+    "first": "2022-02-02",
+    "all": {
+     "n": 887,
+     "right": 0.5333,
+     "net_bps": -6.43,
+     "t_net": -0.77,
+     "worst_bps": -1685.0,
+     "lose_over_3pct": 0.0913
+    },
+    "buy_after_a_fall": {
+     "n": 440,
+     "right": 0.6045,
+     "net_bps": 11.19,
+     "t_net": 1.42,
+     "worst_bps": -1685.0,
+     "lose_over_3pct": 0.0886
+    },
+    "sell_after_a_rise": {
+     "n": 447,
+     "right": 0.4631,
+     "net_bps": -23.77,
+     "t_net": -3.73,
+     "worst_bps": -911.0,
+     "lose_over_3pct": 0.094
+    },
+    "with_the_larger_trend": {
+     "n": 320,
+     "right": 0.55,
+     "net_bps": 6.37,
+     "t_net": 1.01,
+     "worst_bps": -625.0,
+     "lose_over_3pct": 0.0813
+    },
+    "against_the_larger_trend": {
+     "n": 567,
+     "right": 0.5238,
+     "net_bps": -13.65,
+     "t_net": -1.64,
+     "worst_bps": -1685.0,
+     "lose_over_3pct": 0.097
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 55,
+      "right": 0.4727,
+      "net_bps": -36.58,
+      "t_net": -3.1,
+      "worst_bps": -625.0,
+      "lose_over_3pct": 0.1273
+     },
+     "2023": {
+      "n": 79,
+      "right": 0.5823,
+      "net_bps": 47.64,
+      "t_net": 0.0,
+      "worst_bps": -479.0,
+      "lose_over_3pct": 0.0506
+     },
+     "2024": {
+      "n": 71,
+      "right": 0.6338,
+      "net_bps": 28.43,
+      "t_net": 0.0,
+      "worst_bps": -550.0,
+      "lose_over_3pct": 0.1127
+     },
+     "2025": {
+      "n": 43,
+      "right": 0.5116,
+      "net_bps": -12.84,
+      "t_net": 0.0,
+      "worst_bps": -529.0,
+      "lose_over_3pct": 0.0465
+     },
+     "2026": {
+      "n": 72,
+      "right": 0.5139,
+      "net_bps": -16.4,
+      "t_net": 0.0,
+      "worst_bps": -518.0,
+      "lose_over_3pct": 0.0694
+     }
+    }
+   },
+   "BCH": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 950,
+     "right": 0.5526,
+     "net_bps": -8.52,
+     "t_net": -1.22,
+     "worst_bps": -1674.0,
+     "lose_over_3pct": 0.0832
+    },
+    "buy_after_a_fall": {
+     "n": 449,
+     "right": 0.5724,
+     "net_bps": 13.56,
+     "t_net": 1.85,
+     "worst_bps": -1674.0,
+     "lose_over_3pct": 0.0601
+    },
+    "sell_after_a_rise": {
+     "n": 501,
+     "right": 0.5349,
+     "net_bps": -28.31,
+     "t_net": -4.03,
+     "worst_bps": -1485.0,
+     "lose_over_3pct": 0.1038
+    },
+    "with_the_larger_trend": {
+     "n": 325,
+     "right": 0.5846,
+     "net_bps": 5.85,
+     "t_net": 0.95,
+     "worst_bps": -990.0,
+     "lose_over_3pct": 0.0677
+    },
+    "against_the_larger_trend": {
+     "n": 625,
+     "right": 0.536,
+     "net_bps": -15.99,
+     "t_net": -1.83,
+     "worst_bps": -1674.0,
+     "lose_over_3pct": 0.0912
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 67,
+      "right": 0.597,
+      "net_bps": 10.02,
+      "t_net": 0.52,
+      "worst_bps": -990.0,
+      "lose_over_3pct": 0.1194
+     },
+     "2023": {
+      "n": 65,
+      "right": 0.6,
+      "net_bps": 16.78,
+      "t_net": 0.0,
+      "worst_bps": -487.0,
+      "lose_over_3pct": 0.0615
+     },
+     "2024": {
+      "n": 80,
+      "right": 0.6,
+      "net_bps": 5.11,
+      "t_net": 0.0,
+      "worst_bps": -671.0,
+      "lose_over_3pct": 0.075
+     },
+     "2025": {
+      "n": 40,
+      "right": 0.55,
+      "net_bps": -24.08,
+      "t_net": 0.0,
+      "worst_bps": -668.0,
+      "lose_over_3pct": 0.075
+     },
+     "2026": {
+      "n": 73,
+      "right": 0.5616,
+      "net_bps": 9.5,
+      "t_net": 0.0,
+      "worst_bps": -363.0,
+      "lose_over_3pct": 0.0137
+     }
+    }
+   },
+   "BTC": {
+    "first": "2022-02-04",
+    "all": {
+     "n": 1060,
+     "right": 0.5453,
+     "net_bps": -4.51,
+     "t_net": -1.14,
+     "worst_bps": -826.0,
+     "lose_over_3pct": 0.0283
+    },
+    "buy_after_a_fall": {
+     "n": 558,
+     "right": 0.5663,
+     "net_bps": -0.39,
+     "t_net": -0.1,
+     "worst_bps": -826.0,
+     "lose_over_3pct": 0.0341
+    },
+    "sell_after_a_rise": {
+     "n": 502,
+     "right": 0.5219,
+     "net_bps": -9.09,
+     "t_net": -2.49,
+     "worst_bps": -614.0,
+     "lose_over_3pct": 0.0219
+    },
+    "with_the_larger_trend": {
+     "n": 389,
+     "right": 0.5835,
+     "net_bps": 6.8,
+     "t_net": 1.63,
+     "worst_bps": -484.0,
+     "lose_over_3pct": 0.018
+    },
+    "against_the_larger_trend": {
+     "n": 671,
+     "right": 0.5231,
+     "net_bps": -11.07,
+     "t_net": -2.6,
+     "worst_bps": -826.0,
+     "lose_over_3pct": 0.0343
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 77,
+      "right": 0.5195,
+      "net_bps": 10.8,
+      "t_net": 1.3,
+      "worst_bps": -279.0,
+      "lose_over_3pct": 0.0
+     },
+     "2023": {
+      "n": 82,
+      "right": 0.5732,
+      "net_bps": 4.94,
+      "t_net": 0.0,
+      "worst_bps": -484.0,
+      "lose_over_3pct": 0.0122
+     },
+     "2024": {
+      "n": 95,
+      "right": 0.6842,
+      "net_bps": 27.57,
+      "t_net": 0.0,
+      "worst_bps": -408.0,
+      "lose_over_3pct": 0.0421
+     },
+     "2025": {
+      "n": 70,
+      "right": 0.5,
+      "net_bps": -23.65,
+      "t_net": 0.0,
+      "worst_bps": -329.0,
+      "lose_over_3pct": 0.0143
+     },
+     "2026": {
+      "n": 65,
+      "right": 0.6154,
+      "net_bps": 6.82,
+      "t_net": 0.0,
+      "worst_bps": -323.0,
+      "lose_over_3pct": 0.0154
+     }
+    }
+   },
+   "DOGE": {
+    "first": "2022-02-13",
+    "all": {
+     "n": 1010,
+     "right": 0.5772,
+     "net_bps": -4.21,
+     "t_net": -0.48,
+     "worst_bps": -2348.0,
+     "lose_over_3pct": 0.0871
+    },
+    "buy_after_a_fall": {
+     "n": 507,
+     "right": 0.6095,
+     "net_bps": 6.49,
+     "t_net": 0.84,
+     "worst_bps": -1499.0,
+     "lose_over_3pct": 0.071
+    },
+    "sell_after_a_rise": {
+     "n": 503,
+     "right": 0.5447,
+     "net_bps": -14.99,
+     "t_net": -1.54,
+     "worst_bps": -2348.0,
+     "lose_over_3pct": 0.1034
+    },
+    "with_the_larger_trend": {
+     "n": 389,
+     "right": 0.5604,
+     "net_bps": 2.8,
+     "t_net": 0.31,
+     "worst_bps": -836.0,
+     "lose_over_3pct": 0.0617
+    },
+    "against_the_larger_trend": {
+     "n": 621,
+     "right": 0.5878,
+     "net_bps": -8.6,
+     "t_net": -0.88,
+     "worst_bps": -2348.0,
+     "lose_over_3pct": 0.1031
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 82,
+      "right": 0.561,
+      "net_bps": -2.26,
+      "t_net": -0.15,
+      "worst_bps": -558.0,
+      "lose_over_3pct": 0.0976
+     },
+     "2023": {
+      "n": 94,
+      "right": 0.5957,
+      "net_bps": 17.46,
+      "t_net": 0.0,
+      "worst_bps": -455.0,
+      "lose_over_3pct": 0.0319
+     },
+     "2024": {
+      "n": 68,
+      "right": 0.5147,
+      "net_bps": -0.8,
+      "t_net": 0.0,
+      "worst_bps": -836.0,
+      "lose_over_3pct": 0.1029
+     },
+     "2025": {
+      "n": 73,
+      "right": 0.5342,
+      "net_bps": -7.33,
+      "t_net": 0.0,
+      "worst_bps": -643.0,
+      "lose_over_3pct": 0.0548
+     },
+     "2026": {
+      "n": 72,
+      "right": 0.5833,
+      "net_bps": 3.1,
+      "t_net": 0.0,
+      "worst_bps": -327.0,
+      "lose_over_3pct": 0.0278
+     }
+    }
+   },
+   "DOT": {
+    "first": "2022-02-02",
+    "all": {
+     "n": 837,
+     "right": 0.5484,
+     "net_bps": -5.95,
+     "t_net": -0.73,
+     "worst_bps": -2674.0,
+     "lose_over_3pct": 0.0693
+    },
+    "buy_after_a_fall": {
+     "n": 440,
+     "right": 0.5886,
+     "net_bps": 9.81,
+     "t_net": 0.78,
+     "worst_bps": -2674.0,
+     "lose_over_3pct": 0.0591
+    },
+    "sell_after_a_rise": {
+     "n": 397,
+     "right": 0.5038,
+     "net_bps": -23.41,
+     "t_net": -2.56,
+     "worst_bps": -737.0,
+     "lose_over_3pct": 0.0806
+    },
+    "with_the_larger_trend": {
+     "n": 350,
+     "right": 0.5314,
+     "net_bps": -4.07,
+     "t_net": -0.57,
+     "worst_bps": -972.0,
+     "lose_over_3pct": 0.0686
+    },
+    "against_the_larger_trend": {
+     "n": 487,
+     "right": 0.5606,
+     "net_bps": -7.3,
+     "t_net": -0.72,
+     "worst_bps": -2674.0,
+     "lose_over_3pct": 0.0698
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 62,
+      "right": 0.4516,
+      "net_bps": -59.73,
+      "t_net": -2.39,
+      "worst_bps": -737.0,
+      "lose_over_3pct": 0.129
+     },
+     "2023": {
+      "n": 79,
+      "right": 0.5443,
+      "net_bps": 23.49,
+      "t_net": 0.0,
+      "worst_bps": -423.0,
+      "lose_over_3pct": 0.0127
+     },
+     "2024": {
+      "n": 83,
+      "right": 0.6024,
+      "net_bps": 30.33,
+      "t_net": 0.0,
+      "worst_bps": -972.0,
+      "lose_over_3pct": 0.0723
+     },
+     "2025": {
+      "n": 56,
+      "right": 0.5536,
+      "net_bps": 3.87,
+      "t_net": 0.0,
+      "worst_bps": -453.0,
+      "lose_over_3pct": 0.0536
+     },
+     "2026": {
+      "n": 70,
+      "right": 0.4857,
+      "net_bps": -33.01,
+      "t_net": 0.0,
+      "worst_bps": -625.0,
+      "lose_over_3pct": 0.0857
+     }
+    }
+   },
+   "ETH": {
+    "first": "2022-02-21",
+    "all": {
+     "n": 974,
+     "right": 0.5637,
+     "net_bps": -6.28,
+     "t_net": -1.1,
+     "worst_bps": -1186.0,
+     "lose_over_3pct": 0.0544
+    },
+    "buy_after_a_fall": {
+     "n": 530,
+     "right": 0.5868,
+     "net_bps": 0.12,
+     "t_net": 0.02,
+     "worst_bps": -1186.0,
+     "lose_over_3pct": 0.0528
+    },
+    "sell_after_a_rise": {
+     "n": 444,
+     "right": 0.536,
+     "net_bps": -13.93,
+     "t_net": -2.52,
+     "worst_bps": -742.0,
+     "lose_over_3pct": 0.0563
+    },
+    "with_the_larger_trend": {
+     "n": 369,
+     "right": 0.5989,
+     "net_bps": 3.88,
+     "t_net": 0.86,
+     "worst_bps": -627.0,
+     "lose_over_3pct": 0.0407
+    },
+    "against_the_larger_trend": {
+     "n": 605,
+     "right": 0.5421,
+     "net_bps": -12.48,
+     "t_net": -2.05,
+     "worst_bps": -1186.0,
+     "lose_over_3pct": 0.0628
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 68,
+      "right": 0.6029,
+      "net_bps": 4.2,
+      "t_net": 0.36,
+      "worst_bps": -627.0,
+      "lose_over_3pct": 0.0735
+     },
+     "2023": {
+      "n": 75,
+      "right": 0.5733,
+      "net_bps": -7.66,
+      "t_net": 0.0,
+      "worst_bps": -329.0,
+      "lose_over_3pct": 0.0267
+     },
+     "2024": {
+      "n": 87,
+      "right": 0.6322,
+      "net_bps": 14.14,
+      "t_net": 0.0,
+      "worst_bps": -616.0,
+      "lose_over_3pct": 0.0345
+     },
+     "2025": {
+      "n": 69,
+      "right": 0.5942,
+      "net_bps": -11.07,
+      "t_net": 0.0,
+      "worst_bps": -607.0,
+      "lose_over_3pct": 0.058
+     },
+     "2026": {
+      "n": 70,
+      "right": 0.5857,
+      "net_bps": 17.93,
+      "t_net": 0.0,
+      "worst_bps": -323.0,
+      "lose_over_3pct": 0.0143
+     }
+    }
+   },
+   "LINK": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 822,
+     "right": 0.5584,
+     "net_bps": 0.95,
+     "t_net": 0.14,
+     "worst_bps": -1601.0,
+     "lose_over_3pct": 0.0754
+    },
+    "buy_after_a_fall": {
+     "n": 428,
+     "right": 0.5888,
+     "net_bps": 14.03,
+     "t_net": 1.47,
+     "worst_bps": -1601.0,
+     "lose_over_3pct": 0.0818
+    },
+    "sell_after_a_rise": {
+     "n": 394,
+     "right": 0.5254,
+     "net_bps": -13.27,
+     "t_net": -2.5,
+     "worst_bps": -890.0,
+     "lose_over_3pct": 0.0685
+    },
+    "with_the_larger_trend": {
+     "n": 306,
+     "right": 0.5458,
+     "net_bps": 2.81,
+     "t_net": 0.36,
+     "worst_bps": -890.0,
+     "lose_over_3pct": 0.0556
+    },
+    "against_the_larger_trend": {
+     "n": 516,
+     "right": 0.5659,
+     "net_bps": -0.16,
+     "t_net": -0.02,
+     "worst_bps": -1601.0,
+     "lose_over_3pct": 0.0872
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 68,
+      "right": 0.5294,
+      "net_bps": -11.46,
+      "t_net": -0.79,
+      "worst_bps": -647.0,
+      "lose_over_3pct": 0.0588
+     },
+     "2023": {
+      "n": 72,
+      "right": 0.5694,
+      "net_bps": 7.61,
+      "t_net": 0.0,
+      "worst_bps": -326.0,
+      "lose_over_3pct": 0.0417
+     },
+     "2024": {
+      "n": 58,
+      "right": 0.5345,
+      "net_bps": 28.19,
+      "t_net": 0.0,
+      "worst_bps": -423.0,
+      "lose_over_3pct": 0.0517
+     },
+     "2025": {
+      "n": 54,
+      "right": 0.5741,
+      "net_bps": -5.61,
+      "t_net": 0.0,
+      "worst_bps": -890.0,
+      "lose_over_3pct": 0.1111
+     },
+     "2026": {
+      "n": 54,
+      "right": 0.5185,
+      "net_bps": -4.45,
+      "t_net": 0.0,
+      "worst_bps": -408.0,
+      "lose_over_3pct": 0.0185
+     }
+    }
+   },
+   "LTC": {
+    "first": "2022-02-10",
+    "all": {
+     "n": 908,
+     "right": 0.5771,
+     "net_bps": -11.15,
+     "t_net": -1.55,
+     "worst_bps": -2388.0,
+     "lose_over_3pct": 0.0727
+    },
+    "buy_after_a_fall": {
+     "n": 493,
+     "right": 0.6187,
+     "net_bps": 2.71,
+     "t_net": 0.35,
+     "worst_bps": -2388.0,
+     "lose_over_3pct": 0.0649
+    },
+    "sell_after_a_rise": {
+     "n": 415,
+     "right": 0.5277,
+     "net_bps": -27.63,
+     "t_net": -5.19,
+     "worst_bps": -776.0,
+     "lose_over_3pct": 0.0819
+    },
+    "with_the_larger_trend": {
+     "n": 329,
+     "right": 0.5988,
+     "net_bps": 0.15,
+     "t_net": 0.02,
+     "worst_bps": -2388.0,
+     "lose_over_3pct": 0.0517
+    },
+    "against_the_larger_trend": {
+     "n": 579,
+     "right": 0.5648,
+     "net_bps": -17.58,
+     "t_net": -3.38,
+     "worst_bps": -1208.0,
+     "lose_over_3pct": 0.0846
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 65,
+      "right": 0.5231,
+      "net_bps": -1.94,
+      "t_net": -0.1,
+      "worst_bps": -834.0,
+      "lose_over_3pct": 0.0923
+     },
+     "2023": {
+      "n": 78,
+      "right": 0.6282,
+      "net_bps": -0.5,
+      "t_net": 0.0,
+      "worst_bps": -978.0,
+      "lose_over_3pct": 0.0513
+     },
+     "2024": {
+      "n": 72,
+      "right": 0.5833,
+      "net_bps": 19.54,
+      "t_net": 0.0,
+      "worst_bps": -908.0,
+      "lose_over_3pct": 0.0278
+     },
+     "2025": {
+      "n": 51,
+      "right": 0.5686,
+      "net_bps": -39.39,
+      "t_net": 0.0,
+      "worst_bps": -2388.0,
+      "lose_over_3pct": 0.0784
+     },
+     "2026": {
+      "n": 63,
+      "right": 0.6825,
+      "net_bps": 12.98,
+      "t_net": 0.0,
+      "worst_bps": -358.0,
+      "lose_over_3pct": 0.0159
+     }
+    }
+   },
+   "SOL": {
+    "first": "2022-02-02",
+    "all": {
+     "n": 860,
+     "right": 0.5628,
+     "net_bps": 2.0,
+     "t_net": 0.17,
+     "worst_bps": -1956.0,
+     "lose_over_3pct": 0.0919
+    },
+    "buy_after_a_fall": {
+     "n": 419,
+     "right": 0.5847,
+     "net_bps": 4.71,
+     "t_net": 0.43,
+     "worst_bps": -1956.0,
+     "lose_over_3pct": 0.0907
+    },
+    "sell_after_a_rise": {
+     "n": 441,
+     "right": 0.542,
+     "net_bps": -0.58,
+     "t_net": -0.08,
+     "worst_bps": -1327.0,
+     "lose_over_3pct": 0.093
+    },
+    "with_the_larger_trend": {
+     "n": 330,
+     "right": 0.5909,
+     "net_bps": 27.23,
+     "t_net": 2.98,
+     "worst_bps": -1327.0,
+     "lose_over_3pct": 0.0788
+    },
+    "against_the_larger_trend": {
+     "n": 530,
+     "right": 0.5453,
+     "net_bps": -13.72,
+     "t_net": -1.07,
+     "worst_bps": -1956.0,
+     "lose_over_3pct": 0.1
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 69,
+      "right": 0.6232,
+      "net_bps": 53.23,
+      "t_net": 2.45,
+      "worst_bps": -1327.0,
+      "lose_over_3pct": 0.1594
+     },
+     "2023": {
+      "n": 62,
+      "right": 0.5968,
+      "net_bps": 53.28,
+      "t_net": 0.0,
+      "worst_bps": -496.0,
+      "lose_over_3pct": 0.0806
+     },
+     "2024": {
+      "n": 71,
+      "right": 0.6197,
+      "net_bps": 41.11,
+      "t_net": 0.0,
+      "worst_bps": -640.0,
+      "lose_over_3pct": 0.0282
+     },
+     "2025": {
+      "n": 66,
+      "right": 0.5152,
+      "net_bps": -25.0,
+      "t_net": 0.0,
+      "worst_bps": -1052.0,
+      "lose_over_3pct": 0.0909
+     },
+     "2026": {
+      "n": 62,
+      "right": 0.5968,
+      "net_bps": 11.97,
+      "t_net": 0.0,
+      "worst_bps": -521.0,
+      "lose_over_3pct": 0.0323
+     }
+    }
+   },
+   "XRP": {
+    "first": "2022-02-05",
+    "all": {
+     "n": 965,
+     "right": 0.5575,
+     "net_bps": -11.16,
+     "t_net": -1.39,
+     "worst_bps": -2229.0,
+     "lose_over_3pct": 0.0777
+    },
+    "buy_after_a_fall": {
+     "n": 456,
+     "right": 0.6272,
+     "net_bps": 18.84,
+     "t_net": 2.93,
+     "worst_bps": -1643.0,
+     "lose_over_3pct": 0.057
+    },
+    "sell_after_a_rise": {
+     "n": 509,
+     "right": 0.4951,
+     "net_bps": -38.04,
+     "t_net": -3.43,
+     "worst_bps": -2229.0,
+     "lose_over_3pct": 0.0963
+    },
+    "with_the_larger_trend": {
+     "n": 399,
+     "right": 0.5714,
+     "net_bps": -10.86,
+     "t_net": -1.19,
+     "worst_bps": -2168.0,
+     "lose_over_3pct": 0.0627
+    },
+    "against_the_larger_trend": {
+     "n": 566,
+     "right": 0.5477,
+     "net_bps": -11.37,
+     "t_net": -1.53,
+     "worst_bps": -2229.0,
+     "lose_over_3pct": 0.0883
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 84,
+      "right": 0.4643,
+      "net_bps": -56.52,
+      "t_net": -4.33,
+      "worst_bps": -687.0,
+      "lose_over_3pct": 0.1071
+     },
+     "2023": {
+      "n": 85,
+      "right": 0.6,
+      "net_bps": -6.06,
+      "t_net": 0.0,
+      "worst_bps": -2168.0,
+      "lose_over_3pct": 0.0235
+     },
+     "2024": {
+      "n": 95,
+      "right": 0.7474,
+      "net_bps": 60.52,
+      "t_net": 0.0,
+      "worst_bps": -782.0,
+      "lose_over_3pct": 0.0421
+     },
+     "2025": {
+      "n": 58,
+      "right": 0.4655,
+      "net_bps": -64.34,
+      "t_net": 0.0,
+      "worst_bps": -1632.0,
+      "lose_over_3pct": 0.0862
+     },
+     "2026": {
+      "n": 77,
+      "right": 0.5195,
+      "net_bps": -14.14,
+      "t_net": 0.0,
+      "worst_bps": -399.0,
+      "lose_over_3pct": 0.0649
+     }
+    }
+   },
+   "pooled": {
+    "all": {
+     "n": 10095,
+     "right": 0.5578,
+     "net_bps": -7.06,
+     "t_net": -1.55,
+     "worst_bps": -2995.0,
+     "lose_over_3pct": 0.0738
+    },
+    "with_the_larger_trend": {
+     "n": 3832,
+     "right": 0.572,
+     "net_bps": 1.9,
+     "t_net": 0.82,
+     "worst_bps": -2995.0,
+     "lose_over_3pct": 0.0595
+    },
+    "against_the_larger_trend": {
+     "n": 6263,
+     "right": 0.5491,
+     "net_bps": -12.54,
+     "t_net": -4.56,
+     "worst_bps": -2674.0,
+     "lose_over_3pct": 0.0825
+    },
+    "pooled_without_BTC": {
+     "n": 9035,
+     "right": 0.5593,
+     "net_bps": -7.35,
+     "t_net": -2.63,
+     "worst_bps": -2995.0,
+     "lose_over_3pct": 0.0791
+    }
+   }
+  },
+  "5": {
+   "ADA": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 408,
+     "right": 0.5931,
+     "net_bps": -6.3,
+     "t_net": -0.43,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.1029
+    },
+    "buy_after_a_fall": {
+     "n": 215,
+     "right": 0.6233,
+     "net_bps": 21.88,
+     "t_net": 1.25,
+     "worst_bps": -1783.0,
+     "lose_over_3pct": 0.093
+    },
+    "sell_after_a_rise": {
+     "n": 193,
+     "right": 0.5596,
+     "net_bps": -37.68,
+     "t_net": -3.95,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.114
+    },
+    "with_the_larger_trend": {
+     "n": 151,
+     "right": 0.6159,
+     "net_bps": 1.6,
+     "t_net": 0.08,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.0795
+    },
+    "against_the_larger_trend": {
+     "n": 257,
+     "right": 0.5798,
+     "net_bps": -10.94,
+     "t_net": -0.79,
+     "worst_bps": -1783.0,
+     "lose_over_3pct": 0.1167
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 32,
+      "right": 0.625,
+      "net_bps": 12.15,
+      "t_net": 0.56,
+      "worst_bps": -867.0,
+      "lose_over_3pct": 0.125
+     },
+     "2023": {
+      "n": 41,
+      "right": 0.6098,
+      "net_bps": 16.19,
+      "t_net": 0.0,
+      "worst_bps": -1120.0,
+      "lose_over_3pct": 0.0244
+     },
+     "2024": {
+      "n": 34,
+      "right": 0.5,
+      "net_bps": 39.3,
+      "t_net": 0.0,
+      "worst_bps": -582.0,
+      "lose_over_3pct": 0.0294
+     },
+     "2025": {
+      "n": 18,
+      "right": 0.7222,
+      "net_bps": -121.27,
+      "t_net": 0.0,
+      "worst_bps": -2685.0,
+      "lose_over_3pct": 0.1667
+     },
+     "2026": {
+      "n": 26,
+      "right": 0.6923,
+      "net_bps": 1.4,
+      "t_net": 0.0,
+      "worst_bps": -427.0,
+      "lose_over_3pct": 0.1154
+     }
+    }
+   },
+   "AVAX": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 409,
+     "right": 0.5599,
+     "net_bps": 16.4,
+     "t_net": 1.22,
+     "worst_bps": -1866.0,
+     "lose_over_3pct": 0.0709
+    },
+    "buy_after_a_fall": {
+     "n": 221,
+     "right": 0.6063,
+     "net_bps": 39.07,
+     "t_net": 2.42,
+     "worst_bps": -1866.0,
+     "lose_over_3pct": 0.0814
+    },
+    "sell_after_a_rise": {
+     "n": 188,
+     "right": 0.5053,
+     "net_bps": -10.25,
+     "t_net": -1.06,
+     "worst_bps": -989.0,
+     "lose_over_3pct": 0.0585
+    },
+    "with_the_larger_trend": {
+     "n": 139,
+     "right": 0.518,
+     "net_bps": 29.98,
+     "t_net": 2.37,
+     "worst_bps": -561.0,
+     "lose_over_3pct": 0.0432
+    },
+    "against_the_larger_trend": {
+     "n": 270,
+     "right": 0.5815,
+     "net_bps": 9.41,
+     "t_net": 0.76,
+     "worst_bps": -1866.0,
+     "lose_over_3pct": 0.0852
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 25,
+      "right": 0.48,
+      "net_bps": 20.65,
+      "t_net": 0.76,
+      "worst_bps": -561.0,
+      "lose_over_3pct": 0.04
+     },
+     "2023": {
+      "n": 42,
+      "right": 0.5,
+      "net_bps": 79.4,
+      "t_net": 0.0,
+      "worst_bps": -391.0,
+      "lose_over_3pct": 0.0238
+     },
+     "2024": {
+      "n": 28,
+      "right": 0.5,
+      "net_bps": 12.83,
+      "t_net": 0.0,
+      "worst_bps": -313.0,
+      "lose_over_3pct": 0.0357
+     },
+     "2025": {
+      "n": 15,
+      "right": 0.4667,
+      "net_bps": -33.04,
+      "t_net": 0.0,
+      "worst_bps": -478.0,
+      "lose_over_3pct": 0.0667
+     },
+     "2026": {
+      "n": 29,
+      "right": 0.6207,
+      "net_bps": 15.57,
+      "t_net": 0.0,
+      "worst_bps": -412.0,
+      "lose_over_3pct": 0.069
+     }
+    }
+   },
+   "BCH": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 506,
+     "right": 0.5534,
+     "net_bps": -5.28,
+     "t_net": -0.47,
+     "worst_bps": -1392.0,
+     "lose_over_3pct": 0.0771
+    },
+    "buy_after_a_fall": {
+     "n": 236,
+     "right": 0.6102,
+     "net_bps": 23.87,
+     "t_net": 2.68,
+     "worst_bps": -1392.0,
+     "lose_over_3pct": 0.0551
+    },
+    "sell_after_a_rise": {
+     "n": 270,
+     "right": 0.5037,
+     "net_bps": -30.76,
+     "t_net": -2.62,
+     "worst_bps": -1301.0,
+     "lose_over_3pct": 0.0963
+    },
+    "with_the_larger_trend": {
+     "n": 151,
+     "right": 0.6026,
+     "net_bps": 29.58,
+     "t_net": 2.97,
+     "worst_bps": -945.0,
+     "lose_over_3pct": 0.0464
+    },
+    "against_the_larger_trend": {
+     "n": 355,
+     "right": 0.5324,
+     "net_bps": -20.11,
+     "t_net": -1.47,
+     "worst_bps": -1392.0,
+     "lose_over_3pct": 0.0901
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 35,
+      "right": 0.5429,
+      "net_bps": -5.93,
+      "t_net": -0.34,
+      "worst_bps": -945.0,
+      "lose_over_3pct": 0.0571
+     },
+     "2023": {
+      "n": 27,
+      "right": 0.5556,
+      "net_bps": 19.11,
+      "t_net": 0.0,
+      "worst_bps": -452.0,
+      "lose_over_3pct": 0.0741
+     },
+     "2024": {
+      "n": 45,
+      "right": 0.7111,
+      "net_bps": 87.85,
+      "t_net": 0.0,
+      "worst_bps": -499.0,
+      "lose_over_3pct": 0.0444
+     },
+     "2025": {
+      "n": 17,
+      "right": 0.5294,
+      "net_bps": -2.4,
+      "t_net": 0.0,
+      "worst_bps": -596.0,
+      "lose_over_3pct": 0.0588
+     },
+     "2026": {
+      "n": 27,
+      "right": 0.5926,
+      "net_bps": 9.09,
+      "t_net": 0.0,
+      "worst_bps": -252.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   },
+   "BTC": {
+    "first": "2022-02-04",
+    "all": {
+     "n": 530,
+     "right": 0.5528,
+     "net_bps": 2.9,
+     "t_net": 0.5,
+     "worst_bps": -562.0,
+     "lose_over_3pct": 0.0321
+    },
+    "buy_after_a_fall": {
+     "n": 281,
+     "right": 0.5516,
+     "net_bps": 11.9,
+     "t_net": 1.99,
+     "worst_bps": -545.0,
+     "lose_over_3pct": 0.0356
+    },
+    "sell_after_a_rise": {
+     "n": 249,
+     "right": 0.5542,
+     "net_bps": -7.25,
+     "t_net": -1.29,
+     "worst_bps": -562.0,
+     "lose_over_3pct": 0.0281
+    },
+    "with_the_larger_trend": {
+     "n": 173,
+     "right": 0.5896,
+     "net_bps": 16.17,
+     "t_net": 2.48,
+     "worst_bps": -400.0,
+     "lose_over_3pct": 0.0173
+    },
+    "against_the_larger_trend": {
+     "n": 357,
+     "right": 0.535,
+     "net_bps": -3.53,
+     "t_net": -0.58,
+     "worst_bps": -562.0,
+     "lose_over_3pct": 0.0392
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 39,
+      "right": 0.5641,
+      "net_bps": 32.32,
+      "t_net": 2.21,
+      "worst_bps": -194.0,
+      "lose_over_3pct": 0.0
+     },
+     "2023": {
+      "n": 36,
+      "right": 0.5833,
+      "net_bps": 12.63,
+      "t_net": 0.0,
+      "worst_bps": -400.0,
+      "lose_over_3pct": 0.0278
+     },
+     "2024": {
+      "n": 37,
+      "right": 0.6486,
+      "net_bps": 35.79,
+      "t_net": 0.0,
+      "worst_bps": -366.0,
+      "lose_over_3pct": 0.027
+     },
+     "2025": {
+      "n": 37,
+      "right": 0.4865,
+      "net_bps": -24.01,
+      "t_net": 0.0,
+      "worst_bps": -350.0,
+      "lose_over_3pct": 0.027
+     },
+     "2026": {
+      "n": 24,
+      "right": 0.7083,
+      "net_bps": 26.94,
+      "t_net": 0.0,
+      "worst_bps": -259.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   },
+   "DOGE": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 525,
+     "right": 0.5676,
+     "net_bps": 4.19,
+     "t_net": 0.3,
+     "worst_bps": -2774.0,
+     "lose_over_3pct": 0.1143
+    },
+    "buy_after_a_fall": {
+     "n": 246,
+     "right": 0.622,
+     "net_bps": 23.88,
+     "t_net": 1.68,
+     "worst_bps": -1869.0,
+     "lose_over_3pct": 0.1016
+    },
+    "sell_after_a_rise": {
+     "n": 279,
+     "right": 0.5197,
+     "net_bps": -13.16,
+     "t_net": -1.08,
+     "worst_bps": -2774.0,
+     "lose_over_3pct": 0.1254
+    },
+    "with_the_larger_trend": {
+     "n": 193,
+     "right": 0.5855,
+     "net_bps": 30.27,
+     "t_net": 2.53,
+     "worst_bps": -1869.0,
+     "lose_over_3pct": 0.0674
+    },
+    "against_the_larger_trend": {
+     "n": 332,
+     "right": 0.5572,
+     "net_bps": -10.97,
+     "t_net": -0.68,
+     "worst_bps": -2774.0,
+     "lose_over_3pct": 0.1416
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 43,
+      "right": 0.6279,
+      "net_bps": 62.76,
+      "t_net": 1.85,
+      "worst_bps": -689.0,
+      "lose_over_3pct": 0.1163
+     },
+     "2023": {
+      "n": 50,
+      "right": 0.64,
+      "net_bps": 43.28,
+      "t_net": 0.0,
+      "worst_bps": -399.0,
+      "lose_over_3pct": 0.04
+     },
+     "2024": {
+      "n": 41,
+      "right": 0.4878,
+      "net_bps": 7.11,
+      "t_net": 0.0,
+      "worst_bps": -1869.0,
+      "lose_over_3pct": 0.0976
+     },
+     "2025": {
+      "n": 32,
+      "right": 0.5938,
+      "net_bps": 19.35,
+      "t_net": 0.0,
+      "worst_bps": -457.0,
+      "lose_over_3pct": 0.0312
+     },
+     "2026": {
+      "n": 27,
+      "right": 0.5556,
+      "net_bps": 2.56,
+      "t_net": 0.0,
+      "worst_bps": -306.0,
+      "lose_over_3pct": 0.037
+     }
+    }
+   },
+   "DOT": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 403,
+     "right": 0.5782,
+     "net_bps": 5.53,
+     "t_net": 0.41,
+     "worst_bps": -2564.0,
+     "lose_over_3pct": 0.0993
+    },
+    "buy_after_a_fall": {
+     "n": 233,
+     "right": 0.6094,
+     "net_bps": 22.35,
+     "t_net": 1.55,
+     "worst_bps": -2564.0,
+     "lose_over_3pct": 0.0944
+    },
+    "sell_after_a_rise": {
+     "n": 170,
+     "right": 0.5353,
+     "net_bps": -17.51,
+     "t_net": -1.49,
+     "worst_bps": -715.0,
+     "lose_over_3pct": 0.1059
+    },
+    "with_the_larger_trend": {
+     "n": 154,
+     "right": 0.6039,
+     "net_bps": 10.2,
+     "t_net": 1.0,
+     "worst_bps": -715.0,
+     "lose_over_3pct": 0.0974
+    },
+    "against_the_larger_trend": {
+     "n": 249,
+     "right": 0.5622,
+     "net_bps": 2.64,
+     "t_net": 0.18,
+     "worst_bps": -2564.0,
+     "lose_over_3pct": 0.1004
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 26,
+      "right": 0.5385,
+      "net_bps": 16.24,
+      "t_net": 0.54,
+      "worst_bps": -534.0,
+      "lose_over_3pct": 0.1154
+     },
+     "2023": {
+      "n": 36,
+      "right": 0.7222,
+      "net_bps": 74.76,
+      "t_net": 0.0,
+      "worst_bps": -338.0,
+      "lose_over_3pct": 0.0278
+     },
+     "2024": {
+      "n": 42,
+      "right": 0.6667,
+      "net_bps": 26.36,
+      "t_net": 0.0,
+      "worst_bps": -512.0,
+      "lose_over_3pct": 0.0714
+     },
+     "2025": {
+      "n": 26,
+      "right": 0.5,
+      "net_bps": -13.44,
+      "t_net": 0.0,
+      "worst_bps": -401.0,
+      "lose_over_3pct": 0.1154
+     },
+     "2026": {
+      "n": 24,
+      "right": 0.5,
+      "net_bps": -95.82,
+      "t_net": 0.0,
+      "worst_bps": -715.0,
+      "lose_over_3pct": 0.2083
+     }
+    }
+   },
+   "ETH": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 501,
+     "right": 0.5888,
+     "net_bps": 8.92,
+     "t_net": 1.05,
+     "worst_bps": -1061.0,
+     "lose_over_3pct": 0.0599
+    },
+    "buy_after_a_fall": {
+     "n": 283,
+     "right": 0.6325,
+     "net_bps": 21.89,
+     "t_net": 2.43,
+     "worst_bps": -1061.0,
+     "lose_over_3pct": 0.0671
+    },
+    "sell_after_a_rise": {
+     "n": 218,
+     "right": 0.5321,
+     "net_bps": -7.91,
+     "t_net": -0.95,
+     "worst_bps": -729.0,
+     "lose_over_3pct": 0.0505
+    },
+    "with_the_larger_trend": {
+     "n": 154,
+     "right": 0.6623,
+     "net_bps": 33.29,
+     "t_net": 4.24,
+     "worst_bps": -627.0,
+     "lose_over_3pct": 0.026
+    },
+    "against_the_larger_trend": {
+     "n": 347,
+     "right": 0.5562,
+     "net_bps": -1.89,
+     "t_net": -0.22,
+     "worst_bps": -1061.0,
+     "lose_over_3pct": 0.0749
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 29,
+      "right": 0.6207,
+      "net_bps": 19.53,
+      "t_net": 0.78,
+      "worst_bps": -627.0,
+      "lose_over_3pct": 0.0345
+     },
+     "2023": {
+      "n": 32,
+      "right": 0.6562,
+      "net_bps": 32.41,
+      "t_net": 0.0,
+      "worst_bps": -255.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 32,
+      "right": 0.7812,
+      "net_bps": 103.89,
+      "t_net": 0.0,
+      "worst_bps": -363.0,
+      "lose_over_3pct": 0.0312
+     },
+     "2025": {
+      "n": 35,
+      "right": 0.5714,
+      "net_bps": -21.14,
+      "t_net": 0.0,
+      "worst_bps": -464.0,
+      "lose_over_3pct": 0.0571
+     },
+     "2026": {
+      "n": 26,
+      "right": 0.6923,
+      "net_bps": 36.12,
+      "t_net": 0.0,
+      "worst_bps": -223.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   },
+   "LINK": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 378,
+     "right": 0.5582,
+     "net_bps": -5.39,
+     "t_net": -0.4,
+     "worst_bps": -1332.0,
+     "lose_over_3pct": 0.1138
+    },
+    "buy_after_a_fall": {
+     "n": 192,
+     "right": 0.6302,
+     "net_bps": 20.12,
+     "t_net": 1.09,
+     "worst_bps": -1332.0,
+     "lose_over_3pct": 0.1146
+    },
+    "sell_after_a_rise": {
+     "n": 186,
+     "right": 0.4839,
+     "net_bps": -31.72,
+     "t_net": -2.13,
+     "worst_bps": -925.0,
+     "lose_over_3pct": 0.1129
+    },
+    "with_the_larger_trend": {
+     "n": 131,
+     "right": 0.5802,
+     "net_bps": 6.47,
+     "t_net": 0.48,
+     "worst_bps": -759.0,
+     "lose_over_3pct": 0.084
+    },
+    "against_the_larger_trend": {
+     "n": 247,
+     "right": 0.5466,
+     "net_bps": -11.68,
+     "t_net": -0.61,
+     "worst_bps": -1332.0,
+     "lose_over_3pct": 0.1296
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 29,
+      "right": 0.4138,
+      "net_bps": -8.62,
+      "t_net": -0.36,
+      "worst_bps": -517.0,
+      "lose_over_3pct": 0.1379
+     },
+     "2023": {
+      "n": 28,
+      "right": 0.7857,
+      "net_bps": 58.24,
+      "t_net": 0.0,
+      "worst_bps": -248.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 26,
+      "right": 0.6154,
+      "net_bps": 37.1,
+      "t_net": 0.0,
+      "worst_bps": -550.0,
+      "lose_over_3pct": 0.0385
+     },
+     "2025": {
+      "n": 23,
+      "right": 0.5652,
+      "net_bps": -63.54,
+      "t_net": 0.0,
+      "worst_bps": -759.0,
+      "lose_over_3pct": 0.2174
+     },
+     "2026": {
+      "n": 25,
+      "right": 0.52,
+      "net_bps": -1.44,
+      "t_net": 0.0,
+      "worst_bps": -337.0,
+      "lose_over_3pct": 0.04
+     }
+    }
+   },
+   "LTC": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 478,
+     "right": 0.5523,
+     "net_bps": -16.03,
+     "t_net": -1.58,
+     "worst_bps": -2313.0,
+     "lose_over_3pct": 0.0858
+    },
+    "buy_after_a_fall": {
+     "n": 254,
+     "right": 0.5866,
+     "net_bps": -3.06,
+     "t_net": -0.26,
+     "worst_bps": -2313.0,
+     "lose_over_3pct": 0.0827
+    },
+    "sell_after_a_rise": {
+     "n": 224,
+     "right": 0.5134,
+     "net_bps": -30.75,
+     "t_net": -2.92,
+     "worst_bps": -776.0,
+     "lose_over_3pct": 0.0893
+    },
+    "with_the_larger_trend": {
+     "n": 156,
+     "right": 0.5897,
+     "net_bps": -5.19,
+     "t_net": -0.5,
+     "worst_bps": -2313.0,
+     "lose_over_3pct": 0.0513
+    },
+    "against_the_larger_trend": {
+     "n": 322,
+     "right": 0.5342,
+     "net_bps": -21.29,
+     "t_net": -2.47,
+     "worst_bps": -1141.0,
+     "lose_over_3pct": 0.1025
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 30,
+      "right": 0.6333,
+      "net_bps": 23.1,
+      "t_net": 1.53,
+      "worst_bps": -843.0,
+      "lose_over_3pct": 0.0667
+     },
+     "2023": {
+      "n": 43,
+      "right": 0.5581,
+      "net_bps": 9.91,
+      "t_net": 0.0,
+      "worst_bps": -761.0,
+      "lose_over_3pct": 0.0698
+     },
+     "2024": {
+      "n": 35,
+      "right": 0.5714,
+      "net_bps": 5.69,
+      "t_net": 0.0,
+      "worst_bps": -492.0,
+      "lose_over_3pct": 0.0286
+     },
+     "2025": {
+      "n": 21,
+      "right": 0.5238,
+      "net_bps": -94.57,
+      "t_net": 0.0,
+      "worst_bps": -2313.0,
+      "lose_over_3pct": 0.0952
+     },
+     "2026": {
+      "n": 27,
+      "right": 0.6667,
+      "net_bps": -5.24,
+      "t_net": 0.0,
+      "worst_bps": -285.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   },
+   "SOL": {
+    "first": "2022-02-02",
+    "all": {
+     "n": 433,
+     "right": 0.5889,
+     "net_bps": 24.36,
+     "t_net": 0.99,
+     "worst_bps": -2246.0,
+     "lose_over_3pct": 0.1155
+    },
+    "buy_after_a_fall": {
+     "n": 216,
+     "right": 0.6111,
+     "net_bps": 35.36,
+     "t_net": 1.15,
+     "worst_bps": -2246.0,
+     "lose_over_3pct": 0.1111
+    },
+    "sell_after_a_rise": {
+     "n": 217,
+     "right": 0.5668,
+     "net_bps": 13.4,
+     "t_net": 0.82,
+     "worst_bps": -1001.0,
+     "lose_over_3pct": 0.1198
+    },
+    "with_the_larger_trend": {
+     "n": 156,
+     "right": 0.6282,
+     "net_bps": 69.85,
+     "t_net": 3.56,
+     "worst_bps": -784.0,
+     "lose_over_3pct": 0.1026
+    },
+    "against_the_larger_trend": {
+     "n": 277,
+     "right": 0.5668,
+     "net_bps": -1.27,
+     "t_net": -0.05,
+     "worst_bps": -2246.0,
+     "lose_over_3pct": 0.1227
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 40,
+      "right": 0.625,
+      "net_bps": 117.87,
+      "t_net": 2.33,
+      "worst_bps": -715.0,
+      "lose_over_3pct": 0.175
+     },
+     "2023": {
+      "n": 28,
+      "right": 0.6786,
+      "net_bps": 159.4,
+      "t_net": 0.0,
+      "worst_bps": -398.0,
+      "lose_over_3pct": 0.0357
+     },
+     "2024": {
+      "n": 33,
+      "right": 0.697,
+      "net_bps": 58.77,
+      "t_net": 0.0,
+      "worst_bps": -772.0,
+      "lose_over_3pct": 0.1212
+     },
+     "2025": {
+      "n": 30,
+      "right": 0.4,
+      "net_bps": -32.01,
+      "t_net": 0.0,
+      "worst_bps": -784.0,
+      "lose_over_3pct": 0.1
+     },
+     "2026": {
+      "n": 25,
+      "right": 0.76,
+      "net_bps": 29.59,
+      "t_net": 0.0,
+      "worst_bps": -462.0,
+      "lose_over_3pct": 0.04
+     }
+    }
+   },
+   "XRP": {
+    "first": "2022-02-05",
+    "all": {
+     "n": 551,
+     "right": 0.5971,
+     "net_bps": 5.29,
+     "t_net": 0.43,
+     "worst_bps": -2205.0,
+     "lose_over_3pct": 0.0998
+    },
+    "buy_after_a_fall": {
+     "n": 247,
+     "right": 0.6883,
+     "net_bps": 52.61,
+     "t_net": 4.98,
+     "worst_bps": -1516.0,
+     "lose_over_3pct": 0.0931
+    },
+    "sell_after_a_rise": {
+     "n": 304,
+     "right": 0.523,
+     "net_bps": -33.16,
+     "t_net": -2.61,
+     "worst_bps": -2205.0,
+     "lose_over_3pct": 0.1053
+    },
+    "with_the_larger_trend": {
+     "n": 226,
+     "right": 0.6416,
+     "net_bps": 9.61,
+     "t_net": 1.0,
+     "worst_bps": -2126.0,
+     "lose_over_3pct": 0.0752
+    },
+    "against_the_larger_trend": {
+     "n": 325,
+     "right": 0.5662,
+     "net_bps": 2.28,
+     "t_net": 0.14,
+     "worst_bps": -2205.0,
+     "lose_over_3pct": 0.1169
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 49,
+      "right": 0.6122,
+      "net_bps": 23.44,
+      "t_net": 1.57,
+      "worst_bps": -698.0,
+      "lose_over_3pct": 0.0816
+     },
+     "2023": {
+      "n": 49,
+      "right": 0.6735,
+      "net_bps": -5.74,
+      "t_net": 0.0,
+      "worst_bps": -2126.0,
+      "lose_over_3pct": 0.0408
+     },
+     "2024": {
+      "n": 55,
+      "right": 0.7091,
+      "net_bps": 57.65,
+      "t_net": 0.0,
+      "worst_bps": -478.0,
+      "lose_over_3pct": 0.0727
+     },
+     "2025": {
+      "n": 32,
+      "right": 0.5938,
+      "net_bps": -28.98,
+      "t_net": 0.0,
+      "worst_bps": -948.0,
+      "lose_over_3pct": 0.1562
+     },
+     "2026": {
+      "n": 41,
+      "right": 0.5854,
+      "net_bps": -22.88,
+      "t_net": 0.0,
+      "worst_bps": -607.0,
+      "lose_over_3pct": 0.0488
+     }
+    }
+   },
+   "pooled": {
+    "all": {
+     "n": 5122,
+     "right": 0.5718,
+     "net_bps": 3.06,
+     "t_net": 0.42,
+     "worst_bps": -2774.0,
+     "lose_over_3pct": 0.0871
+    },
+    "with_the_larger_trend": {
+     "n": 1784,
+     "right": 0.6037,
+     "net_bps": 20.92,
+     "t_net": 5.74,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.0628
+    },
+    "against_the_larger_trend": {
+     "n": 3338,
+     "right": 0.5548,
+     "net_bps": -6.49,
+     "t_net": -1.82,
+     "worst_bps": -2774.0,
+     "lose_over_3pct": 0.1001
+    },
+    "pooled_without_BTC": {
+     "n": 4592,
+     "right": 0.574,
+     "net_bps": 3.08,
+     "t_net": 0.66,
+     "worst_bps": -2774.0,
+     "lose_over_3pct": 0.0934
+    }
+   }
+  },
+  "6": {
+   "ADA": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 227,
+     "right": 0.6035,
+     "net_bps": -1.21,
+     "t_net": -0.05,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.1101
+    },
+    "buy_after_a_fall": {
+     "n": 121,
+     "right": 0.6281,
+     "net_bps": 37.21,
+     "t_net": 2.12,
+     "worst_bps": -2046.0,
+     "lose_over_3pct": 0.0744
+    },
+    "sell_after_a_rise": {
+     "n": 106,
+     "right": 0.5755,
+     "net_bps": -45.07,
+     "t_net": -2.45,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.1509
+    },
+    "with_the_larger_trend": {
+     "n": 78,
+     "right": 0.7179,
+     "net_bps": 38.95,
+     "t_net": 2.62,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.0769
+    },
+    "against_the_larger_trend": {
+     "n": 149,
+     "right": 0.5436,
+     "net_bps": -22.23,
+     "t_net": -0.94,
+     "worst_bps": -2046.0,
+     "lose_over_3pct": 0.1275
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 18,
+      "right": 0.8889,
+      "net_bps": 146.32,
+      "t_net": 3.63,
+      "worst_bps": -535.0,
+      "lose_over_3pct": 0.0556
+     },
+     "2023": {
+      "n": 24,
+      "right": 0.75,
+      "net_bps": 44.28,
+      "t_net": 0.0,
+      "worst_bps": -950.0,
+      "lose_over_3pct": 0.0417
+     },
+     "2024": {
+      "n": 20,
+      "right": 0.6,
+      "net_bps": 126.54,
+      "t_net": 0.0,
+      "worst_bps": -152.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 9
+     },
+     "2026": {
+      "n": 7
+     }
+    }
+   },
+   "AVAX": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 208,
+     "right": 0.6346,
+     "net_bps": 54.86,
+     "t_net": 2.4,
+     "worst_bps": -1304.0,
+     "lose_over_3pct": 0.0769
+    },
+    "buy_after_a_fall": {
+     "n": 111,
+     "right": 0.6667,
+     "net_bps": 86.31,
+     "t_net": 4.01,
+     "worst_bps": -1304.0,
+     "lose_over_3pct": 0.0901
+    },
+    "sell_after_a_rise": {
+     "n": 97,
+     "right": 0.5979,
+     "net_bps": 18.86,
+     "t_net": 0.98,
+     "worst_bps": -1095.0,
+     "lose_over_3pct": 0.0619
+    },
+    "with_the_larger_trend": {
+     "n": 79,
+     "right": 0.6582,
+     "net_bps": 76.26,
+     "t_net": 3.12,
+     "worst_bps": -478.0,
+     "lose_over_3pct": 0.0633
+    },
+    "against_the_larger_trend": {
+     "n": 129,
+     "right": 0.6202,
+     "net_bps": 41.75,
+     "t_net": 1.88,
+     "worst_bps": -1304.0,
+     "lose_over_3pct": 0.0853
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 13
+     },
+     "2023": {
+      "n": 25,
+      "right": 0.6,
+      "net_bps": 118.81,
+      "t_net": 0.0,
+      "worst_bps": -280.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 16,
+      "right": 0.75,
+      "net_bps": 114.25,
+      "t_net": 0.0,
+      "worst_bps": -430.0,
+      "lose_over_3pct": 0.0625
+     },
+     "2025": {
+      "n": 7
+     },
+     "2026": {
+      "n": 18,
+      "right": 0.7222,
+      "net_bps": 9.51,
+      "t_net": 0.0,
+      "worst_bps": -321.0,
+      "lose_over_3pct": 0.1111
+     }
+    }
+   },
+   "BCH": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 297,
+     "right": 0.532,
+     "net_bps": -12.97,
+     "t_net": -0.91,
+     "worst_bps": -1185.0,
+     "lose_over_3pct": 0.0943
+    },
+    "buy_after_a_fall": {
+     "n": 138,
+     "right": 0.5725,
+     "net_bps": 16.29,
+     "t_net": 1.09,
+     "worst_bps": -1185.0,
+     "lose_over_3pct": 0.0725
+    },
+    "sell_after_a_rise": {
+     "n": 159,
+     "right": 0.4969,
+     "net_bps": -38.37,
+     "t_net": -1.8,
+     "worst_bps": -1182.0,
+     "lose_over_3pct": 0.1132
+    },
+    "with_the_larger_trend": {
+     "n": 80,
+     "right": 0.6125,
+     "net_bps": 51.28,
+     "t_net": 6.86,
+     "worst_bps": -945.0,
+     "lose_over_3pct": 0.0625
+    },
+    "against_the_larger_trend": {
+     "n": 217,
+     "right": 0.5023,
+     "net_bps": -36.66,
+     "t_net": -2.22,
+     "worst_bps": -1185.0,
+     "lose_over_3pct": 0.106
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 18,
+      "right": 0.4444,
+      "net_bps": -37.13,
+      "t_net": -0.87,
+      "worst_bps": -945.0,
+      "lose_over_3pct": 0.0556
+     },
+     "2023": {
+      "n": 20,
+      "right": 0.55,
+      "net_bps": 3.77,
+      "t_net": 0.0,
+      "worst_bps": -441.0,
+      "lose_over_3pct": 0.1
+     },
+     "2024": {
+      "n": 21,
+      "right": 0.6667,
+      "net_bps": 124.3,
+      "t_net": 0.0,
+      "worst_bps": -386.0,
+      "lose_over_3pct": 0.0952
+     },
+     "2025": {
+      "n": 8
+     },
+     "2026": {
+      "n": 13
+     }
+    }
+   },
+   "BTC": {
+    "first": "2022-02-04",
+    "all": {
+     "n": 282,
+     "right": 0.578,
+     "net_bps": 6.67,
+     "t_net": 0.76,
+     "worst_bps": -462.0,
+     "lose_over_3pct": 0.039
+    },
+    "buy_after_a_fall": {
+     "n": 146,
+     "right": 0.5685,
+     "net_bps": 18.23,
+     "t_net": 1.69,
+     "worst_bps": -447.0,
+     "lose_over_3pct": 0.0342
+    },
+    "sell_after_a_rise": {
+     "n": 136,
+     "right": 0.5882,
+     "net_bps": -5.75,
+     "t_net": -0.86,
+     "worst_bps": -462.0,
+     "lose_over_3pct": 0.0441
+    },
+    "with_the_larger_trend": {
+     "n": 96,
+     "right": 0.5625,
+     "net_bps": 14.05,
+     "t_net": 1.62,
+     "worst_bps": -335.0,
+     "lose_over_3pct": 0.0208
+    },
+    "against_the_larger_trend": {
+     "n": 186,
+     "right": 0.586,
+     "net_bps": 2.86,
+     "t_net": 0.38,
+     "worst_bps": -462.0,
+     "lose_over_3pct": 0.0484
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 20,
+      "right": 0.7,
+      "net_bps": 61.57,
+      "t_net": 3.73,
+      "worst_bps": -166.0,
+      "lose_over_3pct": 0.0
+     },
+     "2023": {
+      "n": 24,
+      "right": 0.5833,
+      "net_bps": 14.54,
+      "t_net": 0.0,
+      "worst_bps": -335.0,
+      "lose_over_3pct": 0.0417
+     },
+     "2024": {
+      "n": 19,
+      "right": 0.5263,
+      "net_bps": 18.38,
+      "t_net": 0.0,
+      "worst_bps": -290.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 18,
+      "right": 0.3889,
+      "net_bps": -35.53,
+      "t_net": 0.0,
+      "worst_bps": -320.0,
+      "lose_over_3pct": 0.0556
+     },
+     "2026": {
+      "n": 15,
+      "right": 0.6,
+      "net_bps": 3.89,
+      "t_net": 0.0,
+      "worst_bps": -256.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   },
+   "DOGE": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 301,
+     "right": 0.6113,
+     "net_bps": 24.33,
+     "t_net": 1.25,
+     "worst_bps": -2580.0,
+     "lose_over_3pct": 0.103
+    },
+    "buy_after_a_fall": {
+     "n": 139,
+     "right": 0.6331,
+     "net_bps": 45.29,
+     "t_net": 2.26,
+     "worst_bps": -1884.0,
+     "lose_over_3pct": 0.1079
+    },
+    "sell_after_a_rise": {
+     "n": 162,
+     "right": 0.5926,
+     "net_bps": 6.34,
+     "t_net": 0.26,
+     "worst_bps": -2580.0,
+     "lose_over_3pct": 0.0988
+    },
+    "with_the_larger_trend": {
+     "n": 107,
+     "right": 0.6355,
+     "net_bps": 73.23,
+     "t_net": 4.97,
+     "worst_bps": -1862.0,
+     "lose_over_3pct": 0.0654
+    },
+    "against_the_larger_trend": {
+     "n": 194,
+     "right": 0.5979,
+     "net_bps": -2.64,
+     "t_net": -0.13,
+     "worst_bps": -2580.0,
+     "lose_over_3pct": 0.1237
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 20,
+      "right": 0.65,
+      "net_bps": 75.7,
+      "t_net": 2.17,
+      "worst_bps": -393.0,
+      "lose_over_3pct": 0.15
+     },
+     "2023": {
+      "n": 30,
+      "right": 0.6,
+      "net_bps": 64.02,
+      "t_net": 0.0,
+      "worst_bps": -352.0,
+      "lose_over_3pct": 0.0333
+     },
+     "2024": {
+      "n": 26,
+      "right": 0.7308,
+      "net_bps": 143.34,
+      "t_net": 0.0,
+      "worst_bps": -1862.0,
+      "lose_over_3pct": 0.0769
+     },
+     "2025": {
+      "n": 17,
+      "right": 0.5294,
+      "net_bps": 26.1,
+      "t_net": 0.0,
+      "worst_bps": -531.0,
+      "lose_over_3pct": 0.0588
+     },
+     "2026": {
+      "n": 14
+     }
+    }
+   },
+   "DOT": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 202,
+     "right": 0.5792,
+     "net_bps": 9.64,
+     "t_net": 0.46,
+     "worst_bps": -2354.0,
+     "lose_over_3pct": 0.0891
+    },
+    "buy_after_a_fall": {
+     "n": 123,
+     "right": 0.6585,
+     "net_bps": 19.59,
+     "t_net": 1.06,
+     "worst_bps": -2354.0,
+     "lose_over_3pct": 0.0894
+    },
+    "sell_after_a_rise": {
+     "n": 79,
+     "right": 0.4557,
+     "net_bps": -5.84,
+     "t_net": -0.31,
+     "worst_bps": -672.0,
+     "lose_over_3pct": 0.0886
+    },
+    "with_the_larger_trend": {
+     "n": 70,
+     "right": 0.6,
+     "net_bps": 8.89,
+     "t_net": 0.68,
+     "worst_bps": -672.0,
+     "lose_over_3pct": 0.0857
+    },
+    "against_the_larger_trend": {
+     "n": 132,
+     "right": 0.5682,
+     "net_bps": 10.05,
+     "t_net": 0.47,
+     "worst_bps": -2354.0,
+     "lose_over_3pct": 0.0909
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 8
+     },
+     "2023": {
+      "n": 16,
+      "right": 0.9375,
+      "net_bps": 141.61,
+      "t_net": 0.0,
+      "worst_bps": -248.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 20,
+      "right": 0.7,
+      "net_bps": 66.76,
+      "t_net": 0.0,
+      "worst_bps": -200.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 10
+     },
+     "2026": {
+      "n": 16,
+      "right": 0.4375,
+      "net_bps": -106.17,
+      "t_net": 0.0,
+      "worst_bps": -672.0,
+      "lose_over_3pct": 0.25
+     }
+    }
+   },
+   "ETH": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 272,
+     "right": 0.6103,
+     "net_bps": 20.54,
+     "t_net": 1.69,
+     "worst_bps": -978.0,
+     "lose_over_3pct": 0.0551
+    },
+    "buy_after_a_fall": {
+     "n": 156,
+     "right": 0.6154,
+     "net_bps": 41.4,
+     "t_net": 3.54,
+     "worst_bps": -978.0,
+     "lose_over_3pct": 0.0513
+    },
+    "sell_after_a_rise": {
+     "n": 116,
+     "right": 0.6034,
+     "net_bps": -7.52,
+     "t_net": -0.82,
+     "worst_bps": -716.0,
+     "lose_over_3pct": 0.0603
+    },
+    "with_the_larger_trend": {
+     "n": 79,
+     "right": 0.6709,
+     "net_bps": 50.11,
+     "t_net": 4.42,
+     "worst_bps": -393.0,
+     "lose_over_3pct": 0.038
+    },
+    "against_the_larger_trend": {
+     "n": 193,
+     "right": 0.5855,
+     "net_bps": 8.43,
+     "t_net": 0.71,
+     "worst_bps": -978.0,
+     "lose_over_3pct": 0.0622
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 16,
+      "right": 0.5,
+      "net_bps": 4.06,
+      "t_net": 0.2,
+      "worst_bps": -339.0,
+      "lose_over_3pct": 0.125
+     },
+     "2023": {
+      "n": 19,
+      "right": 0.6842,
+      "net_bps": 54.27,
+      "t_net": 0.0,
+      "worst_bps": -137.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 16,
+      "right": 0.8125,
+      "net_bps": 163.28,
+      "t_net": 0.0,
+      "worst_bps": -222.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 17,
+      "right": 0.5882,
+      "net_bps": -27.08,
+      "t_net": 0.0,
+      "worst_bps": -393.0,
+      "lose_over_3pct": 0.0588
+     },
+     "2026": {
+      "n": 11
+     }
+    }
+   },
+   "LINK": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 214,
+     "right": 0.5748,
+     "net_bps": 18.38,
+     "t_net": 0.95,
+     "worst_bps": -1171.0,
+     "lose_over_3pct": 0.1075
+    },
+    "buy_after_a_fall": {
+     "n": 115,
+     "right": 0.6,
+     "net_bps": 39.92,
+     "t_net": 1.85,
+     "worst_bps": -1171.0,
+     "lose_over_3pct": 0.113
+    },
+    "sell_after_a_rise": {
+     "n": 99,
+     "right": 0.5455,
+     "net_bps": -6.65,
+     "t_net": -0.47,
+     "worst_bps": -807.0,
+     "lose_over_3pct": 0.101
+    },
+    "with_the_larger_trend": {
+     "n": 75,
+     "right": 0.64,
+     "net_bps": 67.96,
+     "t_net": 3.0,
+     "worst_bps": -540.0,
+     "lose_over_3pct": 0.0533
+    },
+    "against_the_larger_trend": {
+     "n": 139,
+     "right": 0.5396,
+     "net_bps": -8.38,
+     "t_net": -0.43,
+     "worst_bps": -1171.0,
+     "lose_over_3pct": 0.1367
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 14
+     },
+     "2023": {
+      "n": 18,
+      "right": 0.7222,
+      "net_bps": 103.04,
+      "t_net": 0.0,
+      "worst_bps": -174.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 20,
+      "right": 0.75,
+      "net_bps": 130.6,
+      "t_net": 0.0,
+      "worst_bps": -231.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 10
+     },
+     "2026": {
+      "n": 13
+     }
+    }
+   },
+   "LTC": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 276,
+     "right": 0.6087,
+     "net_bps": 11.41,
+     "t_net": 0.82,
+     "worst_bps": -2090.0,
+     "lose_over_3pct": 0.0688
+    },
+    "buy_after_a_fall": {
+     "n": 146,
+     "right": 0.6301,
+     "net_bps": 5.33,
+     "t_net": 0.29,
+     "worst_bps": -2090.0,
+     "lose_over_3pct": 0.089
+    },
+    "sell_after_a_rise": {
+     "n": 130,
+     "right": 0.5846,
+     "net_bps": 18.24,
+     "t_net": 1.29,
+     "worst_bps": -542.0,
+     "lose_over_3pct": 0.0462
+    },
+    "with_the_larger_trend": {
+     "n": 87,
+     "right": 0.6667,
+     "net_bps": 20.25,
+     "t_net": 0.78,
+     "worst_bps": -2090.0,
+     "lose_over_3pct": 0.046
+    },
+    "against_the_larger_trend": {
+     "n": 189,
+     "right": 0.582,
+     "net_bps": 7.34,
+     "t_net": 0.43,
+     "worst_bps": -1141.0,
+     "lose_over_3pct": 0.0794
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 20,
+      "right": 0.65,
+      "net_bps": 62.48,
+      "t_net": 2.61,
+      "worst_bps": -845.0,
+      "lose_over_3pct": 0.05
+     },
+     "2023": {
+      "n": 22,
+      "right": 0.6364,
+      "net_bps": 3.81,
+      "t_net": 0.0,
+      "worst_bps": -677.0,
+      "lose_over_3pct": 0.0909
+     },
+     "2024": {
+      "n": 22,
+      "right": 0.6818,
+      "net_bps": 58.74,
+      "t_net": 0.0,
+      "worst_bps": -216.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 11
+     },
+     "2026": {
+      "n": 12
+     }
+    }
+   },
+   "SOL": {
+    "first": "2022-02-24",
+    "all": {
+     "n": 241,
+     "right": 0.6141,
+     "net_bps": 41.75,
+     "t_net": 1.75,
+     "worst_bps": -1202.0,
+     "lose_over_3pct": 0.1328
+    },
+    "buy_after_a_fall": {
+     "n": 116,
+     "right": 0.6379,
+     "net_bps": 60.29,
+     "t_net": 2.72,
+     "worst_bps": -1202.0,
+     "lose_over_3pct": 0.1207
+    },
+    "sell_after_a_rise": {
+     "n": 125,
+     "right": 0.592,
+     "net_bps": 24.55,
+     "t_net": 1.39,
+     "worst_bps": -792.0,
+     "lose_over_3pct": 0.144
+    },
+    "with_the_larger_trend": {
+     "n": 93,
+     "right": 0.6237,
+     "net_bps": 76.13,
+     "t_net": 3.01,
+     "worst_bps": -792.0,
+     "lose_over_3pct": 0.1075
+    },
+    "against_the_larger_trend": {
+     "n": 148,
+     "right": 0.6081,
+     "net_bps": 20.16,
+     "t_net": 0.92,
+     "worst_bps": -1202.0,
+     "lose_over_3pct": 0.1486
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 27,
+      "right": 0.6296,
+      "net_bps": 73.4,
+      "t_net": 1.21,
+      "worst_bps": -792.0,
+      "lose_over_3pct": 0.2222
+     },
+     "2023": {
+      "n": 18,
+      "right": 0.7222,
+      "net_bps": 227.37,
+      "t_net": 0.0,
+      "worst_bps": -127.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 15,
+      "right": 0.5333,
+      "net_bps": 67.31,
+      "t_net": 0.0,
+      "worst_bps": -453.0,
+      "lose_over_3pct": 0.1333
+     },
+     "2025": {
+      "n": 19,
+      "right": 0.5789,
+      "net_bps": 19.89,
+      "t_net": 0.0,
+      "worst_bps": -784.0,
+      "lose_over_3pct": 0.0526
+     },
+     "2026": {
+      "n": 14
+     }
+    }
+   },
+   "XRP": {
+    "first": "2022-02-12",
+    "all": {
+     "n": 320,
+     "right": 0.6281,
+     "net_bps": 19.13,
+     "t_net": 1.03,
+     "worst_bps": -2102.0,
+     "lose_over_3pct": 0.1031
+    },
+    "buy_after_a_fall": {
+     "n": 148,
+     "right": 0.723,
+     "net_bps": 73.23,
+     "t_net": 3.29,
+     "worst_bps": -1360.0,
+     "lose_over_3pct": 0.0946
+    },
+    "sell_after_a_rise": {
+     "n": 172,
+     "right": 0.5465,
+     "net_bps": -27.42,
+     "t_net": -1.45,
+     "worst_bps": -2102.0,
+     "lose_over_3pct": 0.1105
+    },
+    "with_the_larger_trend": {
+     "n": 117,
+     "right": 0.6838,
+     "net_bps": 47.94,
+     "t_net": 2.4,
+     "worst_bps": -1399.0,
+     "lose_over_3pct": 0.0427
+    },
+    "against_the_larger_trend": {
+     "n": 203,
+     "right": 0.5961,
+     "net_bps": 2.52,
+     "t_net": 0.12,
+     "worst_bps": -2102.0,
+     "lose_over_3pct": 0.1379
+    },
+    "with_trend_by_year": {
+     "2022": {
+      "n": 19,
+      "right": 0.6842,
+      "net_bps": 48.25,
+      "t_net": 7.44,
+      "worst_bps": -473.0,
+      "lose_over_3pct": 0.0526
+     },
+     "2023": {
+      "n": 33,
+      "right": 0.8182,
+      "net_bps": 102.88,
+      "t_net": 0.0,
+      "worst_bps": -231.0,
+      "lose_over_3pct": 0.0
+     },
+     "2024": {
+      "n": 30,
+      "right": 0.7,
+      "net_bps": 86.79,
+      "t_net": 0.0,
+      "worst_bps": -464.0,
+      "lose_over_3pct": 0.0667
+     },
+     "2025": {
+      "n": 18,
+      "right": 0.5,
+      "net_bps": -38.21,
+      "t_net": 0.0,
+      "worst_bps": -1399.0,
+      "lose_over_3pct": 0.0556
+     },
+     "2026": {
+      "n": 17,
+      "right": 0.5882,
+      "net_bps": -36.39,
+      "t_net": 0.0,
+      "worst_bps": -358.0,
+      "lose_over_3pct": 0.0588
+     }
+    }
+   },
+   "pooled": {
+    "all": {
+     "n": 2840,
+     "right": 0.5975,
+     "net_bps": 16.65,
+     "t_net": 1.56,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.0884
+    },
+    "with_the_larger_trend": {
+     "n": 961,
+     "right": 0.6431,
+     "net_bps": 48.36,
+     "t_net": 8.64,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.0593
+    },
+    "against_the_larger_trend": {
+     "n": 1879,
+     "right": 0.5742,
+     "net_bps": 0.43,
+     "t_net": 0.08,
+     "worst_bps": -2580.0,
+     "lose_over_3pct": 0.1032
+    },
+    "pooled_without_BTC": {
+     "n": 2558,
+     "right": 0.5997,
+     "net_bps": 17.75,
+     "t_net": 3.1,
+     "worst_bps": -2685.0,
+     "lose_over_3pct": 0.0938
+    }
+   }
+  }
+ }
+}

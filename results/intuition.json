@@ -1,0 +1,1106 @@
+{
+ "stop_A": {
+  "title": "Fast break, entered inside the minute",
+  "n": 84666,
+  "gross_bps": 0.801,
+  "t": 8.99,
+  "beliefs": {
+   "Length of the trend that was broken (bars)": [
+    {
+     "bucket": "5-9",
+     "n": 33525,
+     "gross_bps": 0.969,
+     "t": 7.45,
+     "win_gross": 0.267,
+     "win_net": 0.1376
+    },
+    {
+     "bucket": "10-19",
+     "n": 31642,
+     "gross_bps": 1.186,
+     "t": 7.42,
+     "win_gross": 0.2842,
+     "win_net": 0.1615
+    },
+    {
+     "bucket": "20-39",
+     "n": 17471,
+     "gross_bps": -0.033,
+     "t": -0.17,
+     "win_gross": 0.2666,
+     "win_net": 0.1457
+    },
+    {
+     "bucket": "40-79",
+     "n": 2013,
+     "gross_bps": -0.84,
+     "t": -1.3,
+     "win_gross": 0.2777,
+     "win_net": 0.1535
+    },
+    {
+     "bucket": "80+",
+     "n": 15,
+     "gross_bps": 4.939,
+     "t": 0.45,
+     "win_gross": 0.2667,
+     "win_net": 0.2667
+    }
+   ],
+   "4-hour and 24-hour trend": [
+    {
+     "bucket": "against both",
+     "n": 23947,
+     "gross_bps": 0.939,
+     "t": 4.89,
+     "win_gross": 0.2876,
+     "win_net": 0.1625
+    },
+    {
+     "bucket": "mixed",
+     "n": 37239,
+     "gross_bps": 0.758,
+     "t": 6.46,
+     "win_gross": 0.2741,
+     "win_net": 0.1446
+    },
+    {
+     "bucket": "with both",
+     "n": 23480,
+     "gross_bps": 0.73,
+     "t": 4.18,
+     "win_gross": 0.2586,
+     "win_net": 0.1407
+    }
+   ],
+   "How directional the last 4 hours were": [
+    {
+     "bucket": "choppy",
+     "n": 28222,
+     "gross_bps": 0.895,
+     "t": 6.65,
+     "win_gross": 0.2736,
+     "win_net": 0.1425
+    },
+    {
+     "bucket": "middle",
+     "n": 28222,
+     "gross_bps": 0.778,
+     "t": 5.56,
+     "win_gross": 0.2733,
+     "win_net": 0.1447
+    },
+    {
+     "bucket": "trending",
+     "n": 28222,
+     "gross_bps": 0.73,
+     "t": 3.97,
+     "win_gross": 0.2739,
+     "win_net": 0.1585
+    }
+   ],
+   "Volatility (ATR as a share of price)": [
+    {
+     "bucket": "lowest fifth",
+     "n": 16934,
+     "gross_bps": 1.119,
+     "t": 12.45,
+     "win_gross": 0.3028,
+     "win_net": 0.1008
+    },
+    {
+     "bucket": "2nd",
+     "n": 16933,
+     "gross_bps": 1.012,
+     "t": 8.36,
+     "win_gross": 0.2752,
+     "win_net": 0.1321
+    },
+    {
+     "bucket": "3rd",
+     "n": 16933,
+     "gross_bps": 0.882,
+     "t": 5.9,
+     "win_gross": 0.2694,
+     "win_net": 0.1491
+    },
+    {
+     "bucket": "4th",
+     "n": 16933,
+     "gross_bps": 0.653,
+     "t": 3.57,
+     "win_gross": 0.2591,
+     "win_net": 0.1634
+    },
+    {
+     "bucket": "highest fifth",
+     "n": 16933,
+     "gross_bps": 0.34,
+     "t": 0.98,
+     "win_gross": 0.2616,
+     "win_net": 0.1976
+    }
+   ],
+   "Volume of the signal bar against the last 20": [
+    {
+     "bucket": "low",
+     "n": 28222,
+     "gross_bps": 0.788,
+     "t": 5.67,
+     "win_gross": 0.275,
+     "win_net": 0.1424
+    },
+    {
+     "bucket": "middle",
+     "n": 28222,
+     "gross_bps": 0.765,
+     "t": 4.65,
+     "win_gross": 0.2698,
+     "win_net": 0.1506
+    },
+    {
+     "bucket": "spike",
+     "n": 28222,
+     "gross_bps": 0.85,
+     "t": 5.36,
+     "win_gross": 0.2761,
+     "win_net": 0.1528
+    }
+   ],
+   "Session (UTC)": [
+    {
+     "bucket": "00-08 Asia",
+     "n": 28193,
+     "gross_bps": 0.882,
+     "t": 5.79,
+     "win_gross": 0.2773,
+     "win_net": 0.1429
+    },
+    {
+     "bucket": "08-13 Europe",
+     "n": 17504,
+     "gross_bps": 0.789,
+     "t": 4.35,
+     "win_gross": 0.2796,
+     "win_net": 0.1444
+    },
+    {
+     "bucket": "13-21 US",
+     "n": 28770,
+     "gross_bps": 0.796,
+     "t": 4.86,
+     "win_gross": 0.2664,
+     "win_net": 0.1576
+    },
+    {
+     "bucket": "21-24",
+     "n": 10199,
+     "gross_bps": 0.614,
+     "t": 2.52,
+     "win_gross": 0.2733,
+     "win_net": 0.1462
+    }
+   ],
+   "Result of the previous signal": [
+    {
+     "bucket": "previous signal lost",
+     "n": 77977,
+     "gross_bps": 0.908,
+     "t": 9.67,
+     "win_gross": 0.2748,
+     "win_net": 0.1494
+    },
+    {
+     "bucket": "previous signal won",
+     "n": 6688,
+     "gross_bps": -0.443,
+     "t": -1.62,
+     "win_gross": 0.2594,
+     "win_net": 0.1391
+    }
+   ],
+   "Year": [
+    {
+     "bucket": "2020",
+     "n": 11561,
+     "gross_bps": 1.5,
+     "t": 4.64,
+     "win_gross": 0.3141,
+     "win_net": 0.1714
+    },
+    {
+     "bucket": "2021",
+     "n": 12116,
+     "gross_bps": 1.031,
+     "t": 3.07,
+     "win_gross": 0.2663,
+     "win_net": 0.1836
+    },
+    {
+     "bucket": "2022",
+     "n": 13059,
+     "gross_bps": 0.568,
+     "t": 2.63,
+     "win_gross": 0.265,
+     "win_net": 0.1509
+    },
+    {
+     "bucket": "2023",
+     "n": 11181,
+     "gross_bps": 0.781,
+     "t": 4.43,
+     "win_gross": 0.2777,
+     "win_net": 0.1205
+    },
+    {
+     "bucket": "2024",
+     "n": 12814,
+     "gross_bps": 0.466,
+     "t": 2.56,
+     "win_gross": 0.2644,
+     "win_net": 0.1427
+    },
+    {
+     "bucket": "2025",
+     "n": 12391,
+     "gross_bps": 0.596,
+     "t": 3.51,
+     "win_gross": 0.2745,
+     "win_net": 0.1378
+    },
+    {
+     "bucket": "2026",
+     "n": 11544,
+     "gross_bps": 0.735,
+     "t": 3.88,
+     "win_gross": 0.2558,
+     "win_net": 0.1318
+    }
+   ]
+  }
+ },
+ "stop_B": {
+  "title": "Pullback thrust, entered inside the minute",
+  "n": 218040,
+  "gross_bps": -0.202,
+  "t": -2.8,
+  "beliefs": {
+   "Which wave of the run": [
+    {
+     "bucket": "1st",
+     "n": 83360,
+     "gross_bps": 0.234,
+     "t": 2.08,
+     "win_gross": 0.3266,
+     "win_net": 0.1676
+    },
+    {
+     "bucket": "2nd",
+     "n": 67361,
+     "gross_bps": -0.139,
+     "t": -1.1,
+     "win_gross": 0.3205,
+     "win_net": 0.1657
+    },
+    {
+     "bucket": "3rd",
+     "n": 34567,
+     "gross_bps": -0.453,
+     "t": -2.44,
+     "win_gross": 0.3034,
+     "win_net": 0.1607
+    },
+    {
+     "bucket": "4th or later",
+     "n": 32752,
+     "gross_bps": -1.175,
+     "t": -5.75,
+     "win_gross": 0.2855,
+     "win_net": 0.1569
+    }
+   ],
+   "4-hour and 24-hour trend": [
+    {
+     "bucket": "against both",
+     "n": 58388,
+     "gross_bps": -0.604,
+     "t": -5.08,
+     "win_gross": 0.3163,
+     "win_net": 0.1609
+    },
+    {
+     "bucket": "mixed",
+     "n": 97546,
+     "gross_bps": -0.299,
+     "t": -3.23,
+     "win_gross": 0.3152,
+     "win_net": 0.1583
+    },
+    {
+     "bucket": "with both",
+     "n": 62106,
+     "gross_bps": 0.33,
+     "t": 1.9,
+     "win_gross": 0.3129,
+     "win_net": 0.1769
+    }
+   ],
+   "How directional the last 4 hours were": [
+    {
+     "bucket": "choppy",
+     "n": 72680,
+     "gross_bps": -0.065,
+     "t": -0.64,
+     "win_gross": 0.3172,
+     "win_net": 0.154
+    },
+    {
+     "bucket": "middle",
+     "n": 72680,
+     "gross_bps": 0.042,
+     "t": 0.38,
+     "win_gross": 0.3206,
+     "win_net": 0.1643
+    },
+    {
+     "bucket": "trending",
+     "n": 72680,
+     "gross_bps": -0.582,
+     "t": -3.73,
+     "win_gross": 0.3068,
+     "win_net": 0.1746
+    }
+   ],
+   "Volatility (ATR as a share of price)": [
+    {
+     "bucket": "lowest fifth",
+     "n": 43608,
+     "gross_bps": 0.333,
+     "t": 5.72,
+     "win_gross": 0.3279,
+     "win_net": 0.0948
+    },
+    {
+     "bucket": "2nd",
+     "n": 43608,
+     "gross_bps": 0.176,
+     "t": 2.02,
+     "win_gross": 0.3118,
+     "win_net": 0.134
+    },
+    {
+     "bucket": "3rd",
+     "n": 43608,
+     "gross_bps": 0.299,
+     "t": 2.6,
+     "win_gross": 0.314,
+     "win_net": 0.1652
+    },
+    {
+     "bucket": "4th",
+     "n": 43608,
+     "gross_bps": 0.23,
+     "t": 1.48,
+     "win_gross": 0.3102,
+     "win_net": 0.1952
+    },
+    {
+     "bucket": "highest fifth",
+     "n": 43608,
+     "gross_bps": -2.046,
+     "t": -7.18,
+     "win_gross": 0.3104,
+     "win_net": 0.2322
+    }
+   ],
+   "Volume of the signal bar against the last 20": [
+    {
+     "bucket": "low",
+     "n": 72680,
+     "gross_bps": -0.156,
+     "t": -1.42,
+     "win_gross": 0.3127,
+     "win_net": 0.1537
+    },
+    {
+     "bucket": "middle",
+     "n": 72680,
+     "gross_bps": -0.572,
+     "t": -4.56,
+     "win_gross": 0.311,
+     "win_net": 0.1653
+    },
+    {
+     "bucket": "spike",
+     "n": 72680,
+     "gross_bps": 0.123,
+     "t": 0.89,
+     "win_gross": 0.3209,
+     "win_net": 0.1739
+    }
+   ],
+   "Session (UTC)": [
+    {
+     "bucket": "00-08 Asia",
+     "n": 74430,
+     "gross_bps": 0.093,
+     "t": 0.84,
+     "win_gross": 0.3173,
+     "win_net": 0.1544
+    },
+    {
+     "bucket": "08-13 Europe",
+     "n": 46473,
+     "gross_bps": -0.449,
+     "t": -2.67,
+     "win_gross": 0.3095,
+     "win_net": 0.1533
+    },
+    {
+     "bucket": "13-21 US",
+     "n": 69268,
+     "gross_bps": -0.437,
+     "t": -3.27,
+     "win_gross": 0.3135,
+     "win_net": 0.1806
+    },
+    {
+     "bucket": "21-24",
+     "n": 27869,
+     "gross_bps": 0.01,
+     "t": 0.05,
+     "win_gross": 0.3204,
+     "win_net": 0.1686
+    }
+   ],
+   "Result of the previous signal": [
+    {
+     "bucket": "previous signal lost",
+     "n": 200834,
+     "gross_bps": -0.25,
+     "t": -3.33,
+     "win_gross": 0.3137,
+     "win_net": 0.1638
+    },
+    {
+     "bucket": "previous signal won",
+     "n": 17195,
+     "gross_bps": 0.344,
+     "t": 1.37,
+     "win_gross": 0.3284,
+     "win_net": 0.1704
+    }
+   ],
+   "Year": [
+    {
+     "bucket": "2020",
+     "n": 33373,
+     "gross_bps": -0.753,
+     "t": -3.25,
+     "win_gross": 0.3087,
+     "win_net": 0.1608
+    },
+    {
+     "bucket": "2021",
+     "n": 30969,
+     "gross_bps": -1.229,
+     "t": -4.59,
+     "win_gross": 0.3075,
+     "win_net": 0.2057
+    },
+    {
+     "bucket": "2022",
+     "n": 29093,
+     "gross_bps": 0.431,
+     "t": 1.98,
+     "win_gross": 0.3064,
+     "win_net": 0.1742
+    },
+    {
+     "bucket": "2023",
+     "n": 31788,
+     "gross_bps": 0.318,
+     "t": 2.32,
+     "win_gross": 0.3156,
+     "win_net": 0.1353
+    },
+    {
+     "bucket": "2024",
+     "n": 31739,
+     "gross_bps": 0.048,
+     "t": 0.3,
+     "win_gross": 0.3182,
+     "win_net": 0.1704
+    },
+    {
+     "bucket": "2025",
+     "n": 32394,
+     "gross_bps": -0.174,
+     "t": -1.39,
+     "win_gross": 0.3262,
+     "win_net": 0.1492
+    },
+    {
+     "bucket": "2026",
+     "n": 28684,
+     "gross_bps": 0.024,
+     "t": 0.17,
+     "win_gross": 0.3214,
+     "win_net": 0.1561
+    }
+   ]
+  }
+ },
+ "close_A": {
+  "title": "Fast break, entered at the next open",
+  "n": 97539,
+  "gross_bps": -0.261,
+  "t": -3.22,
+  "beliefs": {
+   "Length of the trend that was broken (bars)": [
+    {
+     "bucket": "5-9",
+     "n": 37773,
+     "gross_bps": -0.06,
+     "t": -0.48,
+     "win_gross": 0.2525,
+     "win_net": 0.1306
+    },
+    {
+     "bucket": "10-19",
+     "n": 38105,
+     "gross_bps": -0.077,
+     "t": -0.57,
+     "win_gross": 0.271,
+     "win_net": 0.1472
+    },
+    {
+     "bucket": "20-39",
+     "n": 19543,
+     "gross_bps": -0.824,
+     "t": -4.62,
+     "win_gross": 0.2563,
+     "win_net": 0.1372
+    },
+    {
+     "bucket": "40-79",
+     "n": 2098,
+     "gross_bps": -1.942,
+     "t": -2.87,
+     "win_gross": 0.2726,
+     "win_net": 0.1435
+    },
+    {
+     "bucket": "80+",
+     "n": 20,
+     "gross_bps": -4.449,
+     "t": -0.81,
+     "win_gross": 0.25,
+     "win_net": 0.25
+    }
+   ],
+   "4-hour and 24-hour trend": [
+    {
+     "bucket": "against both",
+     "n": 27609,
+     "gross_bps": -0.278,
+     "t": -1.61,
+     "win_gross": 0.2735,
+     "win_net": 0.1514
+    },
+    {
+     "bucket": "mixed",
+     "n": 43904,
+     "gross_bps": -0.316,
+     "t": -2.99,
+     "win_gross": 0.2602,
+     "win_net": 0.1354
+    },
+    {
+     "bucket": "with both",
+     "n": 26026,
+     "gross_bps": -0.151,
+     "t": -0.91,
+     "win_gross": 0.2486,
+     "win_net": 0.1309
+    }
+   ],
+   "How directional the last 4 hours were": [
+    {
+     "bucket": "choppy",
+     "n": 32513,
+     "gross_bps": -0.201,
+     "t": -1.63,
+     "win_gross": 0.258,
+     "win_net": 0.1314
+    },
+    {
+     "bucket": "middle",
+     "n": 32513,
+     "gross_bps": -0.32,
+     "t": -2.57,
+     "win_gross": 0.2587,
+     "win_net": 0.134
+    },
+    {
+     "bucket": "trending",
+     "n": 32513,
+     "gross_bps": -0.262,
+     "t": -1.55,
+     "win_gross": 0.266,
+     "win_net": 0.1507
+    }
+   ],
+   "Volatility (ATR as a share of price)": [
+    {
+     "bucket": "lowest fifth",
+     "n": 19508,
+     "gross_bps": 0.126,
+     "t": 1.63,
+     "win_gross": 0.2674,
+     "win_net": 0.0857
+    },
+    {
+     "bucket": "2nd",
+     "n": 19508,
+     "gross_bps": -0.102,
+     "t": -0.92,
+     "win_gross": 0.2499,
+     "win_net": 0.1132
+    },
+    {
+     "bucket": "3rd",
+     "n": 19507,
+     "gross_bps": -0.392,
+     "t": -3.05,
+     "win_gross": 0.2553,
+     "win_net": 0.1349
+    },
+    {
+     "bucket": "4th",
+     "n": 19508,
+     "gross_bps": -0.147,
+     "t": -0.83,
+     "win_gross": 0.2594,
+     "win_net": 0.1585
+    },
+    {
+     "bucket": "highest fifth",
+     "n": 19508,
+     "gross_bps": -0.791,
+     "t": -2.52,
+     "win_gross": 0.2723,
+     "win_net": 0.2013
+    }
+   ],
+   "Volume of the signal bar against the last 20": [
+    {
+     "bucket": "low",
+     "n": 32513,
+     "gross_bps": -0.075,
+     "t": -0.55,
+     "win_gross": 0.2479,
+     "win_net": 0.1246
+    },
+    {
+     "bucket": "middle",
+     "n": 32513,
+     "gross_bps": -0.31,
+     "t": -2.38,
+     "win_gross": 0.2605,
+     "win_net": 0.1372
+    },
+    {
+     "bucket": "spike",
+     "n": 32513,
+     "gross_bps": -0.398,
+     "t": -2.59,
+     "win_gross": 0.2742,
+     "win_net": 0.1543
+    }
+   ],
+   "Session (UTC)": [
+    {
+     "bucket": "00-08 Asia",
+     "n": 33561,
+     "gross_bps": -0.019,
+     "t": -0.14,
+     "win_gross": 0.2633,
+     "win_net": 0.1344
+    },
+    {
+     "bucket": "08-13 Europe",
+     "n": 20627,
+     "gross_bps": -0.102,
+     "t": -0.64,
+     "win_gross": 0.2686,
+     "win_net": 0.1343
+    },
+    {
+     "bucket": "13-21 US",
+     "n": 30734,
+     "gross_bps": -0.503,
+     "t": -3.25,
+     "win_gross": 0.2567,
+     "win_net": 0.148
+    },
+    {
+     "bucket": "21-24",
+     "n": 12617,
+     "gross_bps": -0.577,
+     "t": -2.56,
+     "win_gross": 0.2523,
+     "win_net": 0.1347
+    }
+   ],
+   "Result of the previous signal": [
+    {
+     "bucket": "previous signal lost",
+     "n": 96193,
+     "gross_bps": -0.257,
+     "t": -3.15,
+     "win_gross": 0.261,
+     "win_net": 0.1388
+    },
+    {
+     "bucket": "previous signal won",
+     "n": 1109,
+     "gross_bps": -1.144,
+     "t": -1.53,
+     "win_gross": 0.2381,
+     "win_net": 0.1253
+    }
+   ],
+   "Year": [
+    {
+     "bucket": "2020",
+     "n": 15851,
+     "gross_bps": -0.018,
+     "t": -0.07,
+     "win_gross": 0.2802,
+     "win_net": 0.1522
+    },
+    {
+     "bucket": "2021",
+     "n": 12494,
+     "gross_bps": -0.302,
+     "t": -0.92,
+     "win_gross": 0.2648,
+     "win_net": 0.1803
+    },
+    {
+     "bucket": "2022",
+     "n": 13417,
+     "gross_bps": -0.394,
+     "t": -1.89,
+     "win_gross": 0.2619,
+     "win_net": 0.1456
+    },
+    {
+     "bucket": "2023",
+     "n": 13869,
+     "gross_bps": 0.024,
+     "t": 0.16,
+     "win_gross": 0.2576,
+     "win_net": 0.1109
+    },
+    {
+     "bucket": "2024",
+     "n": 14169,
+     "gross_bps": -0.72,
+     "t": -4.14,
+     "win_gross": 0.2486,
+     "win_net": 0.1322
+    },
+    {
+     "bucket": "2025",
+     "n": 14806,
+     "gross_bps": -0.341,
+     "t": -2.29,
+     "win_gross": 0.2595,
+     "win_net": 0.1268
+    },
+    {
+     "bucket": "2026",
+     "n": 12933,
+     "gross_bps": -0.092,
+     "t": -0.51,
+     "win_gross": 0.251,
+     "win_net": 0.1255
+    }
+   ]
+  }
+ },
+ "close_B": {
+  "title": "Pullback thrust, entered at the next open",
+  "n": 146639,
+  "gross_bps": -1.561,
+  "t": -17.54,
+  "beliefs": {
+   "Which wave of the run": [
+    {
+     "bucket": "1st",
+     "n": 61918,
+     "gross_bps": -1.287,
+     "t": -9.42,
+     "win_gross": 0.2951,
+     "win_net": 0.1587
+    },
+    {
+     "bucket": "2nd",
+     "n": 51127,
+     "gross_bps": -1.485,
+     "t": -10.17,
+     "win_gross": 0.2919,
+     "win_net": 0.155
+    },
+    {
+     "bucket": "3rd",
+     "n": 20891,
+     "gross_bps": -1.989,
+     "t": -8.17,
+     "win_gross": 0.2747,
+     "win_net": 0.1472
+    },
+    {
+     "bucket": "4th or later",
+     "n": 12703,
+     "gross_bps": -2.499,
+     "t": -7.65,
+     "win_gross": 0.2588,
+     "win_net": 0.1494
+    }
+   ],
+   "4-hour and 24-hour trend": [
+    {
+     "bucket": "against both",
+     "n": 39002,
+     "gross_bps": -2.036,
+     "t": -13.88,
+     "win_gross": 0.2898,
+     "win_net": 0.1509
+    },
+    {
+     "bucket": "mixed",
+     "n": 66288,
+     "gross_bps": -1.563,
+     "t": -13.72,
+     "win_gross": 0.2869,
+     "win_net": 0.1499
+    },
+    {
+     "bucket": "with both",
+     "n": 41349,
+     "gross_bps": -1.11,
+     "t": -5.11,
+     "win_gross": 0.2879,
+     "win_net": 0.167
+    }
+   ],
+   "How directional the last 4 hours were": [
+    {
+     "bucket": "choppy",
+     "n": 48880,
+     "gross_bps": -1.39,
+     "t": -10.95,
+     "win_gross": 0.2874,
+     "win_net": 0.1446
+    },
+    {
+     "bucket": "middle",
+     "n": 48879,
+     "gross_bps": -1.233,
+     "t": -9.23,
+     "win_gross": 0.2914,
+     "win_net": 0.1537
+    },
+    {
+     "bucket": "trending",
+     "n": 48880,
+     "gross_bps": -2.059,
+     "t": -10.66,
+     "win_gross": 0.2851,
+     "win_net": 0.1667
+    }
+   ],
+   "Volatility (ATR as a share of price)": [
+    {
+     "bucket": "lowest fifth",
+     "n": 29328,
+     "gross_bps": -0.667,
+     "t": -9.97,
+     "win_gross": 0.2795,
+     "win_net": 0.0839
+    },
+    {
+     "bucket": "2nd",
+     "n": 29328,
+     "gross_bps": -0.905,
+     "t": -8.82,
+     "win_gross": 0.2797,
+     "win_net": 0.1242
+    },
+    {
+     "bucket": "3rd",
+     "n": 29327,
+     "gross_bps": -0.91,
+     "t": -6.4,
+     "win_gross": 0.2905,
+     "win_net": 0.1546
+    },
+    {
+     "bucket": "4th",
+     "n": 29328,
+     "gross_bps": -1.19,
+     "t": -6.26,
+     "win_gross": 0.2918,
+     "win_net": 0.1851
+    },
+    {
+     "bucket": "highest fifth",
+     "n": 29328,
+     "gross_bps": -4.133,
+     "t": -11.62,
+     "win_gross": 0.2983,
+     "win_net": 0.227
+    }
+   ],
+   "Volume of the signal bar against the last 20": [
+    {
+     "bucket": "low",
+     "n": 48880,
+     "gross_bps": -1.038,
+     "t": -8.11,
+     "win_gross": 0.2848,
+     "win_net": 0.1374
+    },
+    {
+     "bucket": "middle",
+     "n": 48879,
+     "gross_bps": -1.416,
+     "t": -9.23,
+     "win_gross": 0.2877,
+     "win_net": 0.1551
+    },
+    {
+     "bucket": "spike",
+     "n": 48880,
+     "gross_bps": -2.23,
+     "t": -12.58,
+     "win_gross": 0.2914,
+     "win_net": 0.1725
+    }
+   ],
+   "Session (UTC)": [
+    {
+     "bucket": "00-08 Asia",
+     "n": 50767,
+     "gross_bps": -1.092,
+     "t": -8.17,
+     "win_gross": 0.2904,
+     "win_net": 0.1461
+    },
+    {
+     "bucket": "08-13 Europe",
+     "n": 31181,
+     "gross_bps": -1.66,
+     "t": -7.98,
+     "win_gross": 0.2817,
+     "win_net": 0.1445
+    },
+    {
+     "bucket": "13-21 US",
+     "n": 45534,
+     "gross_bps": -1.993,
+     "t": -11.78,
+     "win_gross": 0.2893,
+     "win_net": 0.1713
+    },
+    {
+     "bucket": "21-24",
+     "n": 19157,
+     "gross_bps": -1.617,
+     "t": -6.45,
+     "win_gross": 0.2886,
+     "win_net": 0.1569
+    }
+   ],
+   "Result of the previous signal": [
+    {
+     "bucket": "previous signal lost",
+     "n": 144827,
+     "gross_bps": -1.531,
+     "t": -17.03,
+     "win_gross": 0.2883,
+     "win_net": 0.1553
+    },
+    {
+     "bucket": "previous signal won",
+     "n": 1497,
+     "gross_bps": -4.254,
+     "t": -7.4,
+     "win_gross": 0.2612,
+     "win_net": 0.1383
+    }
+   ],
+   "Year": [
+    {
+     "bucket": "2020",
+     "n": 23480,
+     "gross_bps": -2.889,
+     "t": -10.47,
+     "win_gross": 0.2643,
+     "win_net": 0.1437
+    },
+    {
+     "bucket": "2021",
+     "n": 20350,
+     "gross_bps": -3.08,
+     "t": -9.07,
+     "win_gross": 0.2867,
+     "win_net": 0.1959
+    },
+    {
+     "bucket": "2022",
+     "n": 18799,
+     "gross_bps": -0.799,
+     "t": -2.9,
+     "win_gross": 0.2876,
+     "win_net": 0.1684
+    },
+    {
+     "bucket": "2023",
+     "n": 21610,
+     "gross_bps": -0.73,
+     "t": -4.39,
+     "win_gross": 0.287,
+     "win_net": 0.1281
+    },
+    {
+     "bucket": "2024",
+     "n": 21092,
+     "gross_bps": -1.002,
+     "t": -5.01,
+     "win_gross": 0.2933,
+     "win_net": 0.1622
+    },
+    {
+     "bucket": "2025",
+     "n": 22222,
+     "gross_bps": -1.164,
+     "t": -7.47,
+     "win_gross": 0.3005,
+     "win_net": 0.1414
+    },
+    {
+     "bucket": "2026",
+     "n": 19086,
+     "gross_bps": -1.079,
+     "t": -6.23,
+     "win_gross": 0.2994,
+     "win_net": 0.1503
+    }
+   ]
+  }
+ }
+}

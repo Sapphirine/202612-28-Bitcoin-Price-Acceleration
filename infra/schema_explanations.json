@@ -1,0 +1,7 @@
+[
+  {"name": "signal_id", "type": "STRING"},
+  {"name": "text", "type": "STRING"},
+  {"name": "llm", "type": "STRING"},
+  {"name": "llm_ms", "type": "INT64"},
+  {"name": "written_at", "type": "TIMESTAMP"}
+]

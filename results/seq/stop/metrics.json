@@ -1,0 +1,240 @@
+{
+ "mode": "stop",
+ "device": "cuda",
+ "gpu": "NVIDIA L4",
+ "label_bps": 10.0,
+ "n": {
+  "train": 217693,
+  "val": 44785,
+  "test": 40228
+ },
+ "pos_rate": {
+  "train": 0.1648,
+  "val": 0.1461,
+  "test": 0.1491
+ },
+ "variants": {
+  "seq": {
+   "auc": {
+    "train": 0.5863,
+    "val": 0.6013,
+    "test": 0.601
+   },
+   "best_epoch": 5,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.45526,
+     "val_auc": 0.5934,
+     "seconds": 12.7
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.44496,
+     "val_auc": 0.5965,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.44341,
+     "val_auc": 0.6012,
+     "seconds": 12.0
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.44327,
+     "val_auc": 0.5998,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 5,
+     "train_loss": 0.44237,
+     "val_auc": 0.6013,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 6,
+     "train_loss": 0.44201,
+     "val_auc": 0.6003,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 7,
+     "train_loss": 0.44161,
+     "val_auc": 0.5998,
+     "seconds": 12.2
+    },
+    {
+     "epoch": 8,
+     "train_loss": 0.44107,
+     "val_auc": 0.5996,
+     "seconds": 12.0
+    },
+    {
+     "epoch": 9,
+     "train_loss": 0.44069,
+     "val_auc": 0.6008,
+     "seconds": 12.1
+    }
+   ],
+   "params": 162625,
+   "train_seconds": 116.6
+  },
+  "tab": {
+   "auc": {
+    "train": 0.6242,
+    "val": 0.6123,
+    "test": 0.599
+   },
+   "best_epoch": 9,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.5686,
+     "val_auc": 0.5909,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.44138,
+     "val_auc": 0.605,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.43929,
+     "val_auc": 0.6025,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.43813,
+     "val_auc": 0.6094,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 5,
+     "train_loss": 0.43757,
+     "val_auc": 0.6114,
+     "seconds": 2.4
+    },
+    {
+     "epoch": 6,
+     "train_loss": 0.43685,
+     "val_auc": 0.6098,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 7,
+     "train_loss": 0.43641,
+     "val_auc": 0.6113,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 8,
+     "train_loss": 0.4358,
+     "val_auc": 0.6109,
+     "seconds": 2.0
+    },
+    {
+     "epoch": 9,
+     "train_loss": 0.43549,
+     "val_auc": 0.6123,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 10,
+     "train_loss": 0.43519,
+     "val_auc": 0.6118,
+     "seconds": 2.4
+    },
+    {
+     "epoch": 11,
+     "train_loss": 0.43491,
+     "val_auc": 0.6118,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 12,
+     "train_loss": 0.43463,
+     "val_auc": 0.6117,
+     "seconds": 1.9
+    },
+    {
+     "epoch": 13,
+     "train_loss": 0.43454,
+     "val_auc": 0.6118,
+     "seconds": 1.9
+    }
+   ],
+   "params": 21569,
+   "train_seconds": 26.5
+  },
+  "seq+tab": {
+   "auc": {
+    "train": 0.6204,
+    "val": 0.6156,
+    "test": 0.606
+   },
+   "best_epoch": 5,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.48317,
+     "val_auc": 0.6041,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.43997,
+     "val_auc": 0.611,
+     "seconds": 12.2
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.43837,
+     "val_auc": 0.6066,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.43723,
+     "val_auc": 0.6144,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 5,
+     "train_loss": 0.43668,
+     "val_auc": 0.6156,
+     "seconds": 12.2
+    },
+    {
+     "epoch": 6,
+     "train_loss": 0.43602,
+     "val_auc": 0.6123,
+     "seconds": 12.3
+    },
+    {
+     "epoch": 7,
+     "train_loss": 0.43538,
+     "val_auc": 0.6131,
+     "seconds": 12.2
+    },
+    {
+     "epoch": 8,
+     "train_loss": 0.43477,
+     "val_auc": 0.6114,
+     "seconds": 12.1
+    },
+    {
+     "epoch": 9,
+     "train_loss": 0.43423,
+     "val_auc": 0.6136,
+     "seconds": 12.2
+    }
+   ],
+   "params": 184065,
+   "train_seconds": 115.3
+  }
+ }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTC breakout monitor</title>
+<script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+  :root { --bg:#0e1420; --panel:#161e2e; --line:#26324a; --ink:#e7ecf5; --muted:#8a96ad; --up:#2fbf8f; --down:#f0616d;
+          --accent:#f2a33a; --blue:#5b9cf6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 Inter, system-ui, "Segoe UI", sans-serif; }
+  header { display:flex; align-items:baseline; gap:16px; padding:14px 20px 6px; flex-wrap:wrap; }
+  h1 { font-size:19px; margin:0; font-weight:650; }
+  .sub { color:var(--muted); font-size:13px; }
+  .spacer { flex:1; }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .seg button { background:transparent; color:var(--muted); border:0; padding:6px 12px; cursor:pointer; font:inherit; }
+  .seg button.on { background:var(--line); color:var(--ink); }
+  .cards { display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:10px; padding:8px 20px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 12px; min-width:0; }
+  .card .k { color:var(--muted); font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .card .v { font-size:21px; font-weight:650; margin-top:2px; white-space:nowrap; }
+  .card .n { color:var(--muted); font-size:12px; }
+  main { display:grid; grid-template-columns:minmax(0,1.9fr) minmax(320px,1fr); gap:12px; padding:6px 20px 20px; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; min-width:0; }
+  .panel h2 { font-size:13px; font-weight:600; color:var(--muted); margin:0; padding:10px 14px; border-bottom:1px solid var(--line);
+              display:flex; gap:10px; align-items:center; }
+  #chart { height:520px; }
+  #list { height:520px; overflow:auto; }
+  .sig { padding:10px 14px; border-bottom:1px solid var(--line); }
+  .sig .top { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .tag { font-size:11px; padding:2px 7px; border-radius:20px; border:1px solid var(--line); color:var(--muted); white-space:nowrap; }
+  .tag.long { color:var(--up); border-color:#1f6f57; } .tag.short { color:var(--down); border-color:#8a3340; }
+  .tag.take { color:#101622; background:var(--accent); border-color:var(--accent); font-weight:650; }
+  .sig .time { font-variant-numeric:tabular-nums; font-weight:600; }
+  .sig .res { margin-left:auto; font-variant-numeric:tabular-nums; font-weight:600; }
+  .sig .note { color:#c5cee0; margin-top:5px; font-size:13px; }
+  .sig .meta { color:var(--muted); font-size:12px; margin-top:3px; }
+  .pos { color:var(--up); } .neg { color:var(--down); } .mut { color:var(--muted); }
+  .ask { display:flex; gap:8px; padding:10px 14px; }
+  .ask input { flex:1; background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font:inherit; }
+  .ask button { background:var(--blue); color:#08101f; border:0; border-radius:8px; padding:8px 14px; font:inherit; font-weight:650; cursor:pointer; }
+  #answer { padding:0 14px 12px; color:#c5cee0; min-height:20px; white-space:pre-wrap; }
+  .legend { color:var(--muted); font-size:12px; font-weight:400; margin-left:auto; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px; background:var(--up); }
+  .dot.stale { background:var(--down); }
+  @media (max-width: 1100px) { main { grid-template-columns:1fr; } .cards { grid-template-columns:repeat(3, minmax(0,1fr)); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Real-Time Detection of Bitcoin Price Acceleration</h1>
+  <span class="sub" id="inst"></span>
+  <span class="sub"><span class="dot" id="dot"></span><span id="feed">connecting</span></span>
+  <span class="spacer"></span>
+  <a class="sub" href="/research" style="color:#5b9cf6; text-decoration:none">research signals (1-4 hours) →</a>
+  <span class="sub">entry</span>
+  <span class="seg" id="mode"><button data-m="stop" class="on">inside the minute</button><button data-m="trend">at the bar close</button></span>
+  <span class="seg" id="range"><button data-r="120">2 h</button><button data-r="240" class="on">4 h</button><button data-r="720">12 h</button></span>
+</header>
+<section class="cards">
+  <div class="card"><div class="k">Last price (USDT)</div><div class="v" id="c-price">–</div><div class="n" id="c-chg">&nbsp;</div></div>
+  <div class="card"><div class="k">Signals, last 24 h</div><div class="v" id="c-sig">–</div><div class="n" id="c-take">&nbsp;</div></div>
+  <div class="card"><div class="k">Detection latency (median)</div><div class="v" id="c-lat">–</div><div class="n" id="c-lat95">&nbsp;</div></div>
+  <div class="card"><div class="k">Rule entries: avg result after fee</div><div class="v" id="c-all">–</div><div class="n" id="c-allw">&nbsp;</div></div>
+  <div class="card"><div class="k">Model's picks: avg result after fee</div><div class="v" id="c-tk">–</div><div class="n" id="c-tkw">&nbsp;</div></div>
+  <div class="card"><div class="k">Paper position (rule)</div><div class="v" id="c-pos">–</div><div class="n" id="c-posn">&nbsp;</div></div>
+</section>
+<main>
+  <div class="panel">
+    <h2>1-minute candles with MA20 <span class="legend">▲▼ signal &nbsp;·&nbsp; orange = in the model's top 10% &nbsp;·&nbsp; grey = rule entry the model ranks lower &nbsp;·&nbsp; times are local</span></h2>
+    <div id="chart"></div>
+    <div class="ask"><input id="q" placeholder="Ask about the alerts, e.g. “How did the model's picks do in the last 6 hours?”"><button id="go">Ask</button></div>
+    <div id="answer"></div>
+  </div>
+  <div class="panel">
+    <h2>Signals <span class="legend" id="count"></span></h2>
+    <div id="list"></div>
+  </div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let mode = "stop", minutes = 240, state = null;
+const tz = new Date().getTimezoneOffset() * 60;
+const chart = LightweightCharts.createChart($("chart"), {
+  layout: { background: { color: "#161e2e" }, textColor: "#8a96ad" },
+  grid: { vertLines: { color: "#1d2740" }, horzLines: { color: "#1d2740" } },
+  timeScale: { timeVisible: true, secondsVisible: false, borderColor: "#26324a" },
+  rightPriceScale: { borderColor: "#26324a" }, crosshair: { mode: 0 } });
+const candles = chart.addCandlestickSeries({ upColor: "#2fbf8f", downColor: "#f0616d", wickUpColor: "#2fbf8f",
+  wickDownColor: "#f0616d", borderVisible: false });
+const ma = chart.addLineSeries({ color: "#5b9cf6", lineWidth: 2, priceLineVisible: false, lastValueVisible: false });
+new ResizeObserver(() => chart.applyOptions({ width: $("chart").clientWidth })).observe($("chart"));
+const t = ms => Math.floor(ms / 1000) - tz;
+const hhmm = ms => new Date(ms).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false });
+const fmt = (x, d = 1) => x == null ? "–" : x.toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
+const signed = (x, d = 1) => x == null ? "–" : (x >= 0 ? "+" : "") + fmt(x, d);
+let fitted = false;
+
+function render() {
+  if (!state) return;
+  const rows = state.candles.map(c => ({ time: t(c[0]), open: c[1], high: c[2], low: c[3], close: c[4] }));
+  const p = state.partial;
+  if (p && (!rows.length || t(p.ts) > rows[rows.length - 1].time))
+    rows.push({ time: t(p.ts), open: p.open, high: p.high, low: p.low, close: p.close });
+  candles.setData(rows);
+  const line = [];
+  for (let i = 19; i < rows.length; i++) {
+    let s = 0; for (let j = i - 19; j <= i; j++) s += rows[j].close;
+    line.push({ time: rows[i].time, value: s / 20 });
+  }
+  ma.setData(line);
+  const first = rows.length ? rows[0].time : 0;
+  const sigs = state.signals.filter(s => s.mode === mode);
+  const offset = mode === "stop" ? 60000 : 0;            // a stop entry is filled in the bar after bar_ts
+  const marks = sigs.filter(s => t(s.bar_ts + offset) >= first).map(s => ({
+    time: t(s.bar_ts + offset), position: s.dir > 0 ? "belowBar" : "aboveBar", shape: s.dir > 0 ? "arrowUp" : "arrowDown",
+    color: s.take ? "#f2a33a" : "#5d6b86", text: s.prob == null ? "" : Math.round(100 * s.prob) + "%" }))
+    .sort((a, b) => a.time - b.time);
+  candles.setMarkers(marks);
+  if (!fitted && rows.length) { chart.timeScale().fitContent(); fitted = true; }
+
+  const last = rows.length ? rows[rows.length - 1].close : null, open0 = rows.length ? rows[0].open : null;
+  $("inst").textContent = state.inst + " perpetual swap · OKX";
+  $("c-price").textContent = fmt(last, 1);
+  $("c-chg").innerHTML = last && open0 ? `<span class="${last >= open0 ? "pos" : "neg"}">${signed(100 * (last / open0 - 1), 2)}%</span> over the window` : "&nbsp;";
+  const lag = state.feed_lag_ms;
+  $("dot").className = "dot" + (lag == null || lag > 15000 ? " stale" : "");
+  $("feed").textContent = lag == null ? "no live feed" : (lag > 15000 ? "feed delayed " + Math.round(lag / 1000) + " s" : "live · updated " + hhmm(state.now_ms));
+  const st = state.stats[mode], fee = 1e4 * state.fee_round_trip;
+  $("c-sig").textContent = st.signals;
+  $("c-take").textContent = st.rule + " rule entries · " + st.taken + " model picks";
+  $("c-lat").textContent = st.latency_p50_ms == null ? "–" : (st.latency_p50_ms / 1000).toFixed(2) + " s";
+  $("c-lat95").textContent = st.latency_p95_ms == null ? "" : "95th percentile " + (st.latency_p95_ms / 1000).toFixed(2) + " s";
+  const card = (v, n, gross, closed, win) => {
+    $(v).innerHTML = gross == null ? "–" : `<span class="${gross - fee >= 0 ? "pos" : "neg"}">${signed(gross - fee)} bps</span>`;
+    $(n).textContent = closed ? `${closed} closed · ${signed(gross)} before the ${fmt(fee, 0)} bps fee · ${Math.round(100 * win)}% beat it` : "no closed trades yet";
+  };
+  card("c-all", "c-allw", st.rule_gross_bps, st.rule_closed, st.rule_win_rate);
+  card("c-tk", "c-tkw", st.taken_gross_bps, st.taken_closed, st.taken_win_rate);
+  const open = sigs.find(s => s.gross_ret == null && (s.etype === "A" || s.etype === "B") && state.now_ms - s.bar_ts < 242 * 60000);
+  const fill = open && (open.entry_px || (rows.find(r => r.time === t(open.bar_ts + 60000)) || {}).open);
+  if (open && fill && last) {
+    const pnl = 1e4 * open.dir * (last / fill - 1);
+    $("c-pos").innerHTML = `<span class="${open.dir > 0 ? "pos" : "neg"}">${open.dir > 0 ? "LONG" : "SHORT"}</span>`;
+    $("c-posn").innerHTML = `since ${hhmm(open.bar_ts + 60000).slice(0, 5)} at ${fmt(fill, 1)} · <span class="${pnl >= 0 ? "pos" : "neg"}">${signed(pnl)} bps</span> · leaves when a close crosses the MA20`;
+  } else { $("c-pos").textContent = "FLAT"; $("c-posn").textContent = "waiting for the next rule entry"; }
+  $("count").textContent = sigs.length + " in the last 24 h";
+  $("list").innerHTML = sigs.slice(0, 120).map(s => {
+    const res = s.gross_ret == null ? `<span class="mut">open</span>` :
+      `<span class="${s.gross_ret >= 0 ? "pos" : "neg"}">${signed(1e4 * s.gross_ret)} bps</span>`;
+    const kind = { A: "fast break", B: "pullback thrust · wave " + s.wave, X: "MA20 cross", H: "trend holding · " + s.age + " min" }[s.etype];
+    return `<div class="sig"><div class="top"><span class="time">${hhmm(s.bar_ts + offset)}</span>
+      <span class="tag ${s.dir > 0 ? "long" : "short"}">${s.dir > 0 ? "LONG" : "SHORT"}</span>
+      <span class="tag">${kind}</span>
+      <span class="tag ${s.take ? "take" : ""}">${s.prob == null ? "not scored" : "p " + Math.round(100 * s.prob) + "%" + (s.take ? " · top 10%" : "")}</span>
+      <span class="res">${res}</span></div>
+      ${s.take ? `<div class="note">${s.note ? s.note.replace(/</g, "&lt;") : '<span class="mut">explanation pending…</span>'}</div>` : ""}
+      <div class="meta">entry ${fmt(s.entry_px, 1)} · detected ${((s.detect_ms - s.exchange_ms) / 1000).toFixed(2)} s after the exchange update${s.bars_held == null ? "" : " · held " + s.bars_held + " min"}</div></div>`;
+  }).join("") || '<div class="sig mut">No signals yet in this window.</div>';
+}
+
+async function refresh() {
+  try { state = await (await fetch("/api/state?minutes=" + minutes)).json(); render(); }
+  catch (e) { $("feed").textContent = "backend unreachable"; $("dot").className = "dot stale"; }
+}
+for (const b of $("mode").children) b.onclick = () => { mode = b.dataset.m; for (const x of $("mode").children) x.classList.toggle("on", x === b); render(); };
+for (const b of $("range").children) b.onclick = () => { minutes = +b.dataset.r; fitted = false; for (const x of $("range").children) x.classList.toggle("on", x === b); refresh(); };
+async function ask() {
+  const q = $("q").value.trim(); if (!q) return;
+  $("answer").textContent = "Thinking…";
+  try { const r = await (await fetch("/api/ask?q=" + encodeURIComponent(q))).json(); $("answer").textContent = r.answer || r.error; }
+  catch (e) { $("answer").textContent = "The question could not be answered right now."; }
+}
+$("go").onclick = ask; $("q").addEventListener("keydown", e => { if (e.key === "Enter") ask(); });
+refresh(); setInterval(refresh, 4000);
+</script>
+</body>
+</html>

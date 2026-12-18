@@ -1,0 +1,196 @@
+{
+ "vocab": 63,
+ "context": 256,
+ "parameters": 842240,
+ "best_step": 12000,
+ "device": "cuda",
+ "gpu": "NVIDIA L4",
+ "train_seconds": 946.3,
+ "tokenizer": {
+  "rng_edges": [
+   0.6545763672428528,
+   1.1100643076622756
+  ],
+  "vol_edges": [
+   0.4778458767817557,
+   1.0037402056409181
+  ],
+  "ret_edges": [
+   -2.0,
+   -1.0,
+   -0.25,
+   0.25,
+   1.0,
+   2.0
+  ]
+ },
+ "tokens": {
+  "train": 2630580,
+  "val": 525600,
+  "test": 492066
+ },
+ "history": [
+  {
+   "step": 1000,
+   "train_ce": 3.4142,
+   "val_ce": 3.3011,
+   "seconds": 79.8
+  },
+  {
+   "step": 2000,
+   "train_ce": 3.2539,
+   "val_ce": 3.2841,
+   "seconds": 158.8
+  },
+  {
+   "step": 3000,
+   "train_ce": 3.2413,
+   "val_ce": 3.2772,
+   "seconds": 237.5
+  },
+  {
+   "step": 4000,
+   "train_ce": 3.2359,
+   "val_ce": 3.2752,
+   "seconds": 316.3
+  },
+  {
+   "step": 5000,
+   "train_ce": 3.2311,
+   "val_ce": 3.2718,
+   "seconds": 395.0
+  },
+  {
+   "step": 6000,
+   "train_ce": 3.2289,
+   "val_ce": 3.2701,
+   "seconds": 473.7
+  },
+  {
+   "step": 7000,
+   "train_ce": 3.2258,
+   "val_ce": 3.2697,
+   "seconds": 552.3
+  },
+  {
+   "step": 8000,
+   "train_ce": 3.2243,
+   "val_ce": 3.2682,
+   "seconds": 631.1
+  },
+  {
+   "step": 9000,
+   "train_ce": 3.2218,
+   "val_ce": 3.2679,
+   "seconds": 709.9
+  },
+  {
+   "step": 10000,
+   "train_ce": 3.2211,
+   "val_ce": 3.267,
+   "seconds": 788.7
+  },
+  {
+   "step": 11000,
+   "train_ce": 3.2202,
+   "val_ce": 3.2665,
+   "seconds": 867.5
+  },
+  {
+   "step": 12000,
+   "train_ce": 3.2201,
+   "val_ce": 3.2663,
+   "seconds": 946.3
+  }
+ ],
+ "results": {
+  "val": [
+   {
+    "name": "token frequencies (no context)",
+    "tokens": 525504,
+    "token_ce": 3.5588,
+    "token_perplexity": 35.12,
+    "token_top1_acc": 0.0884,
+    "size_ce": 1.1901,
+    "size_top1_acc": 0.4799,
+    "direction_ce": 0.6932,
+    "direction_acc": 0.4995,
+    "direction_acc_se": 0.0008,
+    "direction_acc_top_decile_confidence": 0.4995,
+    "bars_with_a_move": 388436
+   },
+   {
+    "name": "Markov chain (previous candle)",
+    "tokens": 525504,
+    "token_ce": 3.4619,
+    "token_perplexity": 31.88,
+    "token_top1_acc": 0.0956,
+    "size_ce": 1.1763,
+    "size_top1_acc": 0.4799,
+    "direction_ce": 0.6929,
+    "direction_acc": 0.5056,
+    "direction_acc_se": 0.0008,
+    "direction_acc_top_decile_confidence": 0.5319,
+    "bars_with_a_move": 388436
+   },
+   {
+    "name": "CandleGPT (255 candles of context)",
+    "tokens": 525504,
+    "token_ce": 3.2663,
+    "token_perplexity": 26.21,
+    "token_top1_acc": 0.1135,
+    "size_ce": 1.1428,
+    "size_top1_acc": 0.4869,
+    "direction_ce": 0.693,
+    "direction_acc": 0.5139,
+    "direction_acc_se": 0.0008,
+    "direction_acc_top_decile_confidence": 0.5525,
+    "bars_with_a_move": 388436
+   }
+  ],
+  "test": [
+   {
+    "name": "token frequencies (no context)",
+    "tokens": 491904,
+    "token_ce": 3.5291,
+    "token_perplexity": 34.09,
+    "token_top1_acc": 0.1027,
+    "size_ce": 1.185,
+    "size_top1_acc": 0.4793,
+    "direction_ce": 0.6931,
+    "direction_acc": 0.5011,
+    "direction_acc_se": 0.0008,
+    "direction_acc_top_decile_confidence": 0.5011,
+    "bars_with_a_move": 356371
+   },
+   {
+    "name": "Markov chain (previous candle)",
+    "tokens": 491904,
+    "token_ce": 3.428,
+    "token_perplexity": 30.81,
+    "token_top1_acc": 0.109,
+    "size_ce": 1.1683,
+    "size_top1_acc": 0.4793,
+    "direction_ce": 0.6929,
+    "direction_acc": 0.5072,
+    "direction_acc_se": 0.0008,
+    "direction_acc_top_decile_confidence": 0.5279,
+    "bars_with_a_move": 356371
+   },
+   {
+    "name": "CandleGPT (255 candles of context)",
+    "tokens": 491904,
+    "token_ce": 3.2311,
+    "token_perplexity": 25.31,
+    "token_top1_acc": 0.1251,
+    "size_ce": 1.1342,
+    "size_top1_acc": 0.4916,
+    "direction_ce": 0.6931,
+    "direction_acc": 0.5157,
+    "direction_acc_se": 0.0008,
+    "direction_acc_top_decile_confidence": 0.549,
+    "bars_with_a_move": 356371
+   }
+  ]
+ }
+}

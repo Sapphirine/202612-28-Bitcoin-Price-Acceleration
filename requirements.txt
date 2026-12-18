@@ -1,0 +1,16 @@
+# core library, Spark jobs and analysis
+pyspark>=3.5
+pandas>=2.0
+numpy>=1.26
+pyarrow>=15
+scikit-learn>=1.4
+matplotlib>=3.8
+# PyTorch models
+torch>=2.3
+# live pipeline
+websockets>=12
+google-cloud-pubsub>=2.20
+google-cloud-bigquery>=3.20
+google-genai>=1.0
+# tests
+pytest>=8

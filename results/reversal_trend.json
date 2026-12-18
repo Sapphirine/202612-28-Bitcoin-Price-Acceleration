@@ -1,0 +1,320 @@
+{
+ "fee_bps": 10.0,
+ "moves_minutes": [
+  120,
+  240,
+  480
+ ],
+ "larger_trend": "sign of the return of the 30 days before the trade",
+ "levels": {
+  "4": {
+   "BTC": {
+    "first": "2020-02-10",
+    "all": {
+     "n": 1459,
+     "right": 0.5497,
+     "net_bps": 0.93,
+     "t_net": 0.23,
+     "worst_bps": -2326.0,
+     "lose_over_3pct": 0.0322
+    },
+    "buy_after_a_fall": {
+     "n": 782,
+     "right": 0.5767,
+     "net_bps": 7.06,
+     "t_net": 0.98,
+     "worst_bps": -2326.0,
+     "lose_over_3pct": 0.0371
+    },
+    "sell_after_a_rise": {
+     "n": 677,
+     "right": 0.5185,
+     "net_bps": -6.16,
+     "t_net": -1.97,
+     "worst_bps": -614.0,
+     "lose_over_3pct": 0.0266
+    },
+    "with_the_larger_trend": {
+     "n": 551,
+     "right": 0.5826,
+     "net_bps": 17.35,
+     "t_net": 3.71,
+     "worst_bps": -538.0,
+     "lose_over_3pct": 0.0218
+    },
+    "against_the_larger_trend": {
+     "n": 908,
+     "right": 0.5297,
+     "net_bps": -9.03,
+     "t_net": -1.38,
+     "worst_bps": -2326.0,
+     "lose_over_3pct": 0.0385
+    },
+    "with_trend_by_year": {
+     "2020": {
+      "n": 86,
+      "right": 0.6047,
+      "net_bps": 31.67,
+      "t_net": 2.59,
+      "worst_bps": -538.0,
+      "lose_over_3pct": 0.0233
+     },
+     "2021": {
+      "n": 70,
+      "right": 0.5571,
+      "net_bps": 62.57,
+      "t_net": 0.0,
+      "worst_bps": -528.0,
+      "lose_over_3pct": 0.0429
+     },
+     "2022": {
+      "n": 83,
+      "right": 0.5181,
+      "net_bps": 7.75,
+      "t_net": 0.0,
+      "worst_bps": -279.0,
+      "lose_over_3pct": 0.0
+     },
+     "2023": {
+      "n": 82,
+      "right": 0.5732,
+      "net_bps": 4.94,
+      "t_net": 0.0,
+      "worst_bps": -484.0,
+      "lose_over_3pct": 0.0122
+     },
+     "2024": {
+      "n": 95,
+      "right": 0.6842,
+      "net_bps": 27.57,
+      "t_net": 0.0,
+      "worst_bps": -408.0,
+      "lose_over_3pct": 0.0421
+     },
+     "2025": {
+      "n": 70,
+      "right": 0.5,
+      "net_bps": -23.65,
+      "t_net": 0.0,
+      "worst_bps": -329.0,
+      "lose_over_3pct": 0.0143
+     },
+     "2026": {
+      "n": 65,
+      "right": 0.6154,
+      "net_bps": 6.82,
+      "t_net": 0.0,
+      "worst_bps": -323.0,
+      "lose_over_3pct": 0.0154
+     }
+    }
+   }
+  },
+  "5": {
+   "BTC": {
+    "first": "2020-02-11",
+    "all": {
+     "n": 748,
+     "right": 0.5682,
+     "net_bps": 9.59,
+     "t_net": 1.46,
+     "worst_bps": -1727.0,
+     "lose_over_3pct": 0.0401
+    },
+    "buy_after_a_fall": {
+     "n": 409,
+     "right": 0.577,
+     "net_bps": 20.33,
+     "t_net": 2.03,
+     "worst_bps": -1727.0,
+     "lose_over_3pct": 0.044
+    },
+    "sell_after_a_rise": {
+     "n": 339,
+     "right": 0.5575,
+     "net_bps": -3.37,
+     "t_net": -0.67,
+     "worst_bps": -673.0,
+     "lose_over_3pct": 0.0354
+    },
+    "with_the_larger_trend": {
+     "n": 257,
+     "right": 0.5798,
+     "net_bps": 22.53,
+     "t_net": 2.99,
+     "worst_bps": -673.0,
+     "lose_over_3pct": 0.0311
+    },
+    "against_the_larger_trend": {
+     "n": 491,
+     "right": 0.5621,
+     "net_bps": 2.81,
+     "t_net": 0.46,
+     "worst_bps": -1727.0,
+     "lose_over_3pct": 0.0448
+    },
+    "with_trend_by_year": {
+     "2020": {
+      "n": 44,
+      "right": 0.5909,
+      "net_bps": 10.1,
+      "t_net": 0.52,
+      "worst_bps": -673.0,
+      "lose_over_3pct": 0.0682
+     },
+     "2021": {
+      "n": 37,
+      "right": 0.5405,
+      "net_bps": 73.64,
+      "t_net": 0.0,
+      "worst_bps": -642.0,
+      "lose_over_3pct": 0.0541
+     },
+     "2022": {
+      "n": 42,
+      "right": 0.5476,
+      "net_bps": 25.8,
+      "t_net": 0.0,
+      "worst_bps": -194.0,
+      "lose_over_3pct": 0.0
+     },
+     "2023": {
+      "n": 36,
+      "right": 0.5833,
+      "net_bps": 12.63,
+      "t_net": 0.0,
+      "worst_bps": -400.0,
+      "lose_over_3pct": 0.0278
+     },
+     "2024": {
+      "n": 37,
+      "right": 0.6486,
+      "net_bps": 35.79,
+      "t_net": 0.0,
+      "worst_bps": -366.0,
+      "lose_over_3pct": 0.027
+     },
+     "2025": {
+      "n": 37,
+      "right": 0.4865,
+      "net_bps": -24.01,
+      "t_net": 0.0,
+      "worst_bps": -350.0,
+      "lose_over_3pct": 0.027
+     },
+     "2026": {
+      "n": 24,
+      "right": 0.7083,
+      "net_bps": 26.94,
+      "t_net": 0.0,
+      "worst_bps": -259.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   }
+  },
+  "6": {
+   "BTC": {
+    "first": "2020-02-11",
+    "all": {
+     "n": 411,
+     "right": 0.6131,
+     "net_bps": 21.54,
+     "t_net": 1.86,
+     "worst_bps": -1727.0,
+     "lose_over_3pct": 0.0389
+    },
+    "buy_after_a_fall": {
+     "n": 227,
+     "right": 0.5991,
+     "net_bps": 37.18,
+     "t_net": 2.81,
+     "worst_bps": -1727.0,
+     "lose_over_3pct": 0.0352
+    },
+    "sell_after_a_rise": {
+     "n": 184,
+     "right": 0.6304,
+     "net_bps": 2.24,
+     "t_net": 0.38,
+     "worst_bps": -835.0,
+     "lose_over_3pct": 0.0435
+    },
+    "with_the_larger_trend": {
+     "n": 151,
+     "right": 0.5828,
+     "net_bps": 38.19,
+     "t_net": 4.18,
+     "worst_bps": -835.0,
+     "lose_over_3pct": 0.0199
+    },
+    "against_the_larger_trend": {
+     "n": 260,
+     "right": 0.6308,
+     "net_bps": 11.87,
+     "t_net": 0.98,
+     "worst_bps": -1727.0,
+     "lose_over_3pct": 0.05
+    },
+    "with_trend_by_year": {
+     "2020": {
+      "n": 30,
+      "right": 0.6,
+      "net_bps": 16.01,
+      "t_net": 0.41,
+      "worst_bps": -835.0,
+      "lose_over_3pct": 0.0333
+     },
+     "2021": {
+      "n": 23,
+      "right": 0.6087,
+      "net_bps": 161.64,
+      "t_net": 0.0,
+      "worst_bps": -264.0,
+      "lose_over_3pct": 0.0
+     },
+     "2022": {
+      "n": 22,
+      "right": 0.7273,
+      "net_bps": 65.97,
+      "t_net": 0.0,
+      "worst_bps": -166.0,
+      "lose_over_3pct": 0.0
+     },
+     "2023": {
+      "n": 24,
+      "right": 0.5833,
+      "net_bps": 14.54,
+      "t_net": 0.0,
+      "worst_bps": -335.0,
+      "lose_over_3pct": 0.0417
+     },
+     "2024": {
+      "n": 19,
+      "right": 0.5263,
+      "net_bps": 18.38,
+      "t_net": 0.0,
+      "worst_bps": -290.0,
+      "lose_over_3pct": 0.0
+     },
+     "2025": {
+      "n": 18,
+      "right": 0.3889,
+      "net_bps": -35.53,
+      "t_net": 0.0,
+      "worst_bps": -320.0,
+      "lose_over_3pct": 0.0556
+     },
+     "2026": {
+      "n": 15,
+      "right": 0.6,
+      "net_bps": 3.89,
+      "t_net": 0.0,
+      "worst_bps": -256.0,
+      "lose_over_3pct": 0.0
+     }
+    }
+   }
+  }
+ }
+}

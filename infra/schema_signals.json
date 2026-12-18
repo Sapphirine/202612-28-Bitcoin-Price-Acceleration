@@ -1,0 +1,19 @@
+[
+  {"name": "signal_id", "type": "STRING"},
+  {"name": "inst", "type": "STRING"},
+  {"name": "mode", "type": "STRING", "description": "stop = filled inside the bar, trend = decided at the bar close and filled at the next open"},
+  {"name": "bar_ts", "type": "INT64", "description": "open time of the last finished bar before the fill, ms"},
+  {"name": "dir", "type": "INT64"},
+  {"name": "etype", "type": "STRING"},
+  {"name": "wave", "type": "INT64"},
+  {"name": "entry_px", "type": "FLOAT64"},
+  {"name": "atr", "type": "FLOAT64"},
+  {"name": "prob", "type": "FLOAT64", "description": "model probability that the move follows through"},
+  {"name": "threshold", "type": "FLOAT64"},
+  {"name": "take", "type": "BOOL"},
+  {"name": "model", "type": "STRING"},
+  {"name": "features", "type": "JSON"},
+  {"name": "exchange_ms", "type": "INT64", "description": "collector receive time of the candle update that triggered the signal"},
+  {"name": "detect_ms", "type": "INT64", "description": "time the Spark job produced the signal"},
+  {"name": "detected_at", "type": "TIMESTAMP"}
+]

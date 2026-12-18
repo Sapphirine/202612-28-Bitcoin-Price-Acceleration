@@ -1,0 +1,363 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.72in,columnsep=0.26in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\captionsetup{font=small,labelfont=bf}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.1ex plus .3ex}{0.5ex}
+\titlespacing*{\subsection}{0pt}{0.9ex plus .2ex}{0.3ex}
+\setlength{\parskip}{0.25ex}
+\graphicspath{{../results/figures/}}
+\input{numbers.tex}
+
+\title{\vspace{-1.2em}\textbf{Real-Time Detection of Bitcoin Price Acceleration}\\[0.3ex]
+\large What a trader's playbook is worth after fees, from one second to four hours}
+\author{Yuqi Zhang (yz5072)\\ Columbia University, EECS E6893 Big Data Analytics, Fall 2026, project 202612-28}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent A discretionary rule for trading breakouts on one-minute Bitcoin candles is turned into code, tested on
+seven years of history with Spark, given to machine-learning models, and run live on Google Cloud, where a
+breakout is detected and scored in under a second. The first result is negative: models separate large moves
+from small ones (AUC 0.60 to 0.64) but not up from down, and every policy loses about the taker fee. I then
+ask at which time scale the same playbook pays. The exchange's tick archive (\BtcFills{} billion fills for
+Bitcoin, \AllFills{} billion for \NInstWord{} instruments) is reduced on Dataproc to one-second and one-minute series.
+On \Episodes{} fast moves in five years, following the move is right \FollowRight{}\% of the time when about
+\FollowNeeded{}\% is needed. Written in units of each bar's volatility, the same setups are then evaluated on
+bars of 1 minute to 4 hours: the fee is 1.75 units of a one-minute bar and 0.1 units of a four-hour bar, and
+results turn positive only from one hour up. A walk-forward model's most confident four-hour signals earn
+\PbFourNet{} bps per trade after fees on all \NInstWord{} instruments ($t=\PbFourT{}$), winning one trade in
+three; on forty instruments it never saw the ranking holds but only the most confident 1\% stays profitable.
+The most reliable effect found is a reversal: fading a 5-sigma
+move of 2 to 8 hours in the direction of the 30-day trend earns \RevWithNet{} bps per trade after fees on
+\NInstWord{} instruments (\RevWithRight{}\% right, $t=\RevWithT{}$), and nothing against that trend.
+\end{abstract}
+
+\section{Introduction}
+Short-horizon traders describe what they do in words: the price ``breaks out with force'', a pullback ``holds'',
+a move ``weakens''. Such rules are specific enough to be programmed and common enough to matter, yet they are
+rarely tested at scale with realistic costs. This project takes one such rule, used by hand on one-minute
+candles of the BTC-USDT perpetual swap on OKX, and asks two questions. Can the breakouts that follow through
+be detected in real time? And is the answer good enough to pay the fee of market orders, 5 bps per side, 10 bps
+for a round trip?
+
+The project has a systems part and an analytics part. The systems part is a pipeline on Google Cloud: a
+collector, Spark batch jobs on Dataproc that build events and features and train MLlib models, a Spark
+Structured Streaming job that detects and scores breakouts from live candle updates, and a dashboard. The
+analytics part grew as the first answers came in. The one-minute models could not beat the fee, so the question
+became where, between one second and four hours, the trader's playbook has value, and which of its parts.
+
+The contributions are: (1) a live system whose batch and streaming paths share one feature function, with a
+median detection latency of \LatP{} ms; (2) a reduction of \AllFills{} billion ticks to second and minute
+series with taker order flow; (3) a scale-free formulation of the playbook, evaluated on five bar sizes with
+walk-forward models; and (4) an account of which effects survive fees and out-of-sample tests, with the
+negative results reported in full.
+
+\section{Related work}
+Two regularities frame the study. Returns over a few days or weeks tend to reverse~\cite{jegadeesh1990,lehmann1990},
+and returns over months tend to continue~\cite{moskowitz2012}; both have been documented for
+cryptocurrencies~\cite{liu2021}. Heavy tails and volatility clustering~\cite{cont2001} explain why a model can
+predict the size of the next move without its direction. For labelling I follow the triple-barrier and
+meta-labelling ideas of L\'opez de Prado~\cite{lopezdeprado2018}: an outcome is the first barrier a path
+touches, and a second model decides whether a rule's signal should be taken. Because many variants are tried,
+single $t$-statistics are read with the caution urged by Harvey et al.~\cite{harvey2016} and Bailey and
+L\'opez de Prado~\cite{bailey2014}: settings are chosen on one period and judged on another, and on instruments
+that played no part in the design. The system is built on Spark~\cite{zaharia2016}, MLlib~\cite{meng2016} and
+Structured Streaming~\cite{armbrust2018}; the tree models outside Spark use LightGBM~\cite{ke2017}, and the
+sequence models are Transformers~\cite{vaswani2017}.
+
+\section{Data}
+\textbf{Candles.} 3.65 million one-minute candles of BTC-USDT-SWAP from January 2020 to December 2026, from the
+exchange's public REST interface, with no missing minutes after regularisation.
+
+\textbf{Ticks.} The exchange publishes every fill of every day as a compressed file. For Bitcoin, 1,802 daily
+files from January 2022 to December 2026 hold \BtcFills{} billion fills. Each day is reduced to per-second
+open, high, low and close, volume bought and sold by takers, counts of fills and of taker orders, the volume
+of large orders, and the last price of every 100 ms. The archive cuts its days at 16:00 UTC, which a first
+version of the reducer missed; after the fix the reduced series equals the exchange's own one-second candles on
+every second of a 120-day comparison. \NOtherCap{} more swaps (\OtherList{}) are
+reduced to one-minute bars with taker flow, \AllFills{} billion fills in all.
+
+\textbf{Costs.} All results are after a round-trip fee of 10 bps, the regular taker tier for perpetual swaps.
+Returns are on notional, without leverage; 10 bps is 1\% of the margin at ten times leverage.
+
+\section{System}
+Figure~\ref{fig:arch} shows the pipeline. History goes from the exchange to Cloud Storage and through a Spark
+batch job (\texttt{build\_events.py}) that turns candles into events, features and outcomes. Three MLlib
+models (logistic regression, random forest, gradient-boosted trees) are trained on the events; a Transformer
+and a small GPT over candle tokens are trained on a GPU node. Live candle updates arrive over a WebSocket, are
+published to Pub/Sub, and are consumed by a Structured Streaming job that keeps a window of recent candles,
+applies the same feature function, scores a breakout with the exported model and writes the signal, its
+features and, later, its outcome to BigQuery. A Cloud Run dashboard shows the signals with a short explanation
+generated from the features.
+
+\begin{figure}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{c}
+\fbox{\parbox{0.92\columnwidth}{\centering OKX REST $\rightarrow$ Cloud Storage $\rightarrow$ \textbf{Spark batch} (events, features, outcomes)\\
+$\downarrow$\\ \textbf{MLlib} LR / RF / GBT \quad Transformer, candle GPT (GPU)\\ $\downarrow$ model and threshold}}\\[0.6ex]
+\fbox{\parbox{0.92\columnwidth}{\centering OKX WebSocket $\rightarrow$ Pub/Sub $\rightarrow$ \textbf{Spark Structured Streaming}\\
+detect $\rightarrow$ score $\rightarrow$ explain $\rightarrow$ BigQuery $\rightarrow$ Cloud Run dashboard}}\\[0.6ex]
+\fbox{\parbox{0.92\columnwidth}{\centering Tick archive (\AllFills{} B fills) $\rightarrow$ \textbf{Dataproc, 16 cores} $\rightarrow$ second and minute series\\
+$\rightarrow$ walk-forward models, score cards, reversal tests}}
+\end{tabular}
+\caption{The pipeline. One function builds the features in the batch job and in the streaming job.}
+\label{fig:arch}
+\end{figure}
+
+Two design choices mattered. First, one function, \texttt{btcx.features.build\_events}, produces events and
+features in both paths. Unit tests check that a month processed alone, the whole history processed at once and
+the live engine fed one update at a time give the same events, so training and serving cannot drift apart.
+Second, the heavy studies run as driver-only jobs on one large Dataproc node with results written to Cloud
+Storage as they appear, so a failed stage does not lose the earlier ones. An early version wrote feature
+columns into a memory-mapped file and needed more than 17 minutes for a step that takes 9 after building the
+arrays in memory and saving once.
+
+\textbf{Latency.} Over a live run of four hours (\LatN{} signals), from the moment the collector receives the
+candle update that completes a breakout to the scored signal, the median is \LatP{} ms and the 90th percentile
+\LatPp{} ms. Ten signals arrived about 32 s late; the constant delay points to a 30-second timeout in the
+pull path, not to load.
+
+\textbf{Paper trading.} The two lines that survive the fee (Studies 3 and 4) run as paper trades on all
+\NInstWord{} instruments. A small service reads finished candles every minute, evaluates the reversal rule and,
+every four hours, scores the bar with a model fitted without taker flow, which exchange candles do not carry
+(walk-forward: \LiveNet{} bps per trade for the most confident 5\%, $t=\LiveT{}$; \LiveNetTwo{} bps for the
+top 2\%, $t=\LiveTTwo{}$). The rules are pure functions: the tests replay history through them and require
+the trades of the back-tests, and at start the service recomputes the latest 1,320 research rows from exchange
+candles; features and scores agree to five decimals.
+
+\section{Study 1: the one-minute rule}
+The rule enters when the price, after staying on one side of its 20-minute average, breaks through with a fast
+move, or pulls back after a break, holds the average and thrusts again; it leaves when the close crosses
+back. In seven years it produces 595,757 trades with a mean result of $-0.5$ bps before fees.
+
+A model is asked whether a trade will earn more than the fee. Trained on 2020 to 2024, tuned on 2025 and
+tested on 2026, the best MLlib model (gradient-boosted trees) reaches a test AUC of 0.61 on entries inside the
+minute and 0.64 on decision points at the bar close; a Transformer on the last 120 bars with the same features
+reaches 0.61 and 0.64. Yet the model's best 5\% of entries earn $+1.1$ bps before fees and $-8.9$ after
+(Table~\ref{tab:one}). The model has learned when the next move will be large (high volatility, high volume),
+which raises the chance of a result beyond the fee in either direction; it has not learned the direction. A
+GPT over candle tokens lowers the perplexity of the next candle from 34 to 25, almost all of it through the
+size of the candle; it calls the direction right 51.6\% of the time (54.9\% for its most confident tenth),
+far from what a 10 bps fee requires at this scale.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Policy, test year 2026 & Trades & Gross & Net \\
+\midrule
+Rule, every entry at the bar close & 21,151 & $-0.3$ & $-10.3$ \\
+Model's best 5\% (bar close) & 5,277 & $-0.5$ & $-10.5$ \\
+Rule, every entry inside the minute & 18,314 & $+0.6$ & $-9.4$ \\
+Model's best 5\% (inside the minute) & 1,496 & $+1.1$ & $-8.9$ \\
+Model's best 2\% (inside the minute) & 680 & $+2.0$ & $-8.0$ \\
+\bottomrule
+\end{tabular}
+\caption{One-minute rule and models, bps per trade before and after the 10 bps fee.}
+\label{tab:one}
+\end{table}
+
+\section{Study 2: one-second resolution}
+A trader who watches the screen reacts within seconds, so the next test uses seconds. A \emph{fast move} is a
+3-sigma move within 3 to 10 seconds after 20 calm seconds; there are \Episodes{} of them in 1,802 days, about
+490 a day. The unit of price is the one-minute volatility of the last hour (median 4.5 bps). The outcome is
+which comes first after entering one second later: 6 units with the move or 6 units against it. To pay the
+fee the trade must be right about \FollowNeeded{}\% of the time.
+
+Following every fast move is right \FollowRight{}\% of the time (Figure~\ref{fig:cues}). No cue a trader
+would name changes this by more than three points: a compressed range before the move, a break of the
+15-minute, 1-hour or 4-hour range, heavy or one-sided volume, a move with or against the trend. Breaks of the
+1-hour and 4-hour range are right 48.3\% and 47.6\% of the time; they are slightly more likely to fail.
+
+Gradient-boosted trees with \SecFeatures{} features (returns over 1 second to 24 hours, the shape of the move,
+taker order flow, large orders) are trained walk-forward: each half-year block is scored by a model that saw
+only earlier data, with a four-hour gap. The AUC for direction is \SecAucD{}, and the most confident 0.1\% of signals are right
+\SecTopRight{}\% of the time; for the asymmetric targets (6 units before 2 against, 12 before 3) the AUC is
+\SecAucT{}. A model of whether a followed move will earn more
+than the fee reaches \SecAucW{}, again by predicting size. \SecPolicy{} Waiting costs little (0.03 bps for
+0.1 s, 0.08 bps for 1 s), so the result is not an artefact of reaction time.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{seconds_cues.png}
+\caption{Five years of fast moves at one-second resolution: the share that runs on by six units before it
+comes back by six, for every cue.}
+\label{fig:cues}
+\end{figure}
+
+\section{Study 3: one playbook on every scale}
+The setups of the playbook do not depend on the size of the bar: a thrust, a firm break that is not one bar,
+a pullback in a rise that holds and turns up, a run that goes on, a change of trend, the bounce after a violent
+fall, the edge of a flat range. I write them once, in units of the bar's own volatility (\PbFeatures{} features:
+normalised returns over 1 to 1,000 bars, straightness of the path, position in and breaks of recent ranges,
+distance from and slope of moving averages, depth and age of a pullback, bar shape, volume and, where ticks
+are available, taker flow), and
+evaluate them on bars of 1, 5, 15, 60 and 240 minutes. The short side is the long side of the mirrored market,
+so one model serves both. A trade is managed the way the trader describes: stop when wrong (2 units), leave
+when the move weakens (a close 3 units below the best close).
+
+What depends on the scale is the fee. Ten bps is 1.75 units of a one-minute bar, 0.74 of a five-minute bar,
+0.42 at 15 minutes, 0.20 at one hour and 0.10 at four hours. Figure~\ref{fig:setups} shows the named setups
+on each scale in 2023 to 2026. On 1- and 5-minute bars every one of them loses the fee almost exactly: before
+fees they are worth nothing. From one hour up some are positive, but so is ``any bar'' on the long side: much
+of it is the market's drift in those years, not the setup.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{setups_by_scale.png}
+\caption{Named setups on five bar sizes, 2023--2026, long and short together, after fees.}
+\label{fig:setups}
+\end{figure}
+
+A single model then learns from all scales and both sides. Each test year from 2023 is scored by a model
+trained on earlier years; rows whose trade could reach into the test year are removed, and thresholds are
+quantiles of the scores in the months before the test year. With a target and a stop three units away, the
+share of right trades is the win rate. Figure~\ref{fig:scales} compares what the fee requires with what the
+model's most confident 2\% of bars achieved on Bitcoin: 54\% against a required 65\% on 5-minute bars, 57\%
+against 58\% at 15 minutes, and \PbHourRight{}\% against 54\% at one hour, where the trade earns \PbHourNet{} bps
+after fees ($t=\PbHourT{}$, about \PbHourN{} trades a year, positive in each of the four test years, on both
+sides). Simple trend rules with the same exit lose 5 to 13 bps, so this is not the market's drift.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{playbook_scales.png}
+\caption{Bitcoin, walk-forward 2023--2026: win rate needed to pay the fee and win rate of the model's most
+confident signals, by bar size.}
+\label{fig:scales}
+\end{figure}
+
+\textbf{Other instruments.} \PbPooled{}
+
+\textbf{Instruments the model never saw.} The yearly models without taker flow were then frozen and run on
+\NewInstWord{} further swaps, the most traded today among those not used for training: nothing is fitted and
+no threshold is moved. The most confident 5\% earn $\NewNetFive{}$ bps per trade ($t=\NewTFive{}$) against
+\LiveNet{} on the training instruments; the top 1\% earn $\NewNetOne{}$ bps ($t=\NewTOne{}$) and are
+positive on \NewPosOne{} of \NewInst{} instruments. Against random bars with the same mix of sides the
+signals add \NewAboveFive{} bps there and \TrainAboveFive{} bps on the training instruments, so the ranking
+transfers. The profit does not: these instruments fell for most of the period (a random long loses
+\NewLongEvery{} bps) and \NewLongShare{}\% of the signals are longs. A model trained on a wider set
+(\WideInst{} instruments in three groups, each scored only by models that saw neither it nor its year)
+gives the same picture in two runs: \WideFive{} bps for the top 5\% ($t=\WideTFive{}$),
+\WideMajFive{} bps on the eleven large instruments ($t\approx 2$), and \WideOne{} bps for the top 1\%
+($t$ of \WideTOne{}).
+
+\section{Study 4: reversal after an extreme move}
+The playbook contains one statement about reversal: after a violent move a pullback follows. Over seven years
+the return of the next block is negatively correlated with the last one at every horizon from 2 minutes to a
+day, and fading a move is right 54 to 63\% of the time. To pay fees the move must be extreme. I define $z$ as
+the return over the last $k$ minutes divided by the standard deviation of $k$-minute returns in the previous
+30 days, and fade when $|z|$ exceeds a threshold, holding for $k/2$ minutes. A grid of 1,512 settings was
+ranked on 2020--2022 only; its rank correlation with 2023--2026 is 0.74, and the result grows with the size of
+the move in both periods (Figure~\ref{fig:rev}), but it is two to six times smaller after 2022.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{reversal.png}
+\caption{Fading a move of 1 to 8 hours, by its size, on the years used to choose settings and on later years.}
+\label{fig:rev}
+\end{figure}
+
+The year-by-year results showed why: buying after a fall paid in rising years and selling after a rise paid in
+falling years. A reversal at this scale is a pullback inside a larger trend. Conditioning on the sign of the
+previous 30 days' return, the fade of a 5-sigma move of 2 to 8 hours on Bitcoin earns $+22.5$ bps after fees
+with the larger trend (257 trades in seven years, 58\% right, $t=3.0$) and $+2.8$ against it; the gap has the
+same sign for trend windows of 3 to 180 days. The idea came from the Bitcoin data, so the test that counts is
+on other instruments (Figure~\ref{fig:revtrend}): \RevAssets{}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{reversal_trend.png}
+\caption{Fading a 5-sigma move with and against the 30-day trend, by instrument, 2022--2026.}
+\label{fig:revtrend}
+\end{figure}
+
+\textbf{Risk.} The trade has a fat left tail. On Bitcoin, 48\% of the fades go against the entry by more than
+1\% before the exit, and a third of those still end right, so a stop closer than 1\% removes the edge
+(Table~\ref{tab:risk}); the worst trade with the trend lost 6.7\%. With a position equal to the account the
+seven-year drawdown is 12\%; at ten times it is 89\%. This is a trade for a small position, not for leverage.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Stop & Stopped & Right & Net bps & Worst \\
+\midrule
+none & -- & 58.5\% & $+25.8$ & $-6.7\%$ \\
+0.5\% & 70\% & 27.7\% & $+0.4$ & $-0.5\%$ \\
+1.0\% & 51\% & 41.2\% & $+0.7$ & $-1.0\%$ \\
+2.0\% & 25\% & 54.2\% & $+13.4$ & $-2.0\%$ \\
+5.0\% & 5\% & 59.7\% & $+22.9$ & $-5.0\%$ \\
+\bottomrule
+\end{tabular}
+\caption{Bitcoin, 2020--2026: fade of a 5-sigma move with the 30-day trend, for several stops. The trend
+filter is applied before entry (282 trades without a stop); a stopped trade may be re-entered while the move
+is still extreme.}
+\label{tab:risk}
+\end{table}
+
+\section{Discussion}
+The picture is consistent across four studies. Below 15 minutes the playbook has no value before fees:
+breakouts, pullbacks and continuations are right half the time whatever the cue, in \Episodes{} fast moves and
+in every model. The fee is not what turns a small edge into a loss; there is no edge to begin with. What the
+models learn at these scales is volatility. From one hour up the fee is a fifth of a unit or less and two
+effects appear: trend-style entries on four-hour bars with a small positive expectancy across instruments, and
+a reversal of extreme moves that is really the continuation of a larger trend. A third, a one-hour model with
+a 65\% win rate on Bitcoin, did not pass the transfer test.
+
+Three cautions apply. Many variants were tried, and although settings were fixed on earlier data and checked
+on later years and other instruments, the reported $t$-statistics should be discounted. The instruments move
+together, so \NInstWord{} of them are fewer than \NInstWord{} independent tests. And the effects weakened after 2022;
+2025 was a losing year for the reversal on most instruments. The study also has limits: one exchange, market
+orders only, no order-book depth, and fills assumed at the next open or at the stop price.
+
+\textbf{What it is worth.} Combining the four-hour signals (a stop costs 1\% of the account) with the fade
+with the trend (half the account per trade) on Bitcoin alone gives about \AccBtcRet{}\% a year from 2023 to
+2026 with a \AccBtcDd{}\% drawdown, from some 70 trades a year. On all \NInstWord{} instruments at a
+quarter of that size the same test gives \AccAllRet{}\% a year with a \AccAllDd{}\% drawdown from about
+\AccAllN{} trades a year. Size only trades return against drawdown; funding payments, slippage on small
+instruments and losses on open positions are not in these figures.
+
+\section{Conclusion}
+The system detects a breakout on live data in under a second, and seven years of history say that at that
+scale the detection is not worth trading with market orders. The same playbook becomes testable, and partly
+profitable after fees, when its setups are measured in units of volatility on bars of an hour or more: trend
+entries on four-hour bars chosen by a model, and, most reliably over five years though not in the last two,
+buying a violent fall in a rising market and selling a violent rise in a falling one.
+Further work would add order-book and positioning data, and limit orders, which change the fee from 10 bps
+to 4.
+
+\section{Contributions}
+Yuqi Zhang is the only member of the group and is responsible for all parts of the project. An AI assistant
+was used to brainstorm ideas and to help write code.
+
+\begin{thebibliography}{99}\small
+\bibitem{jegadeesh1990} N.~Jegadeesh. Evidence of predictable behavior of security returns. \emph{Journal of Finance}, 45(3):881--898, 1990.
+\bibitem{lehmann1990} B.~N. Lehmann. Fads, martingales, and market efficiency. \emph{Quarterly Journal of Economics}, 105(1):1--28, 1990.
+\bibitem{moskowitz2012} T.~J. Moskowitz, Y.~H. Ooi, and L.~H. Pedersen. Time series momentum. \emph{Journal of Financial Economics}, 104(2):228--250, 2012.
+\bibitem{liu2021} Y.~Liu and A.~Tsyvinski. Risks and returns of cryptocurrency. \emph{Review of Financial Studies}, 34(6):2689--2727, 2021.
+\bibitem{cont2001} R.~Cont. Empirical properties of asset returns: stylized facts and statistical issues. \emph{Quantitative Finance}, 1(2):223--236, 2001.
+\bibitem{lopezdeprado2018} M.~L\'opez de Prado. \emph{Advances in Financial Machine Learning}. Wiley, 2018.
+\bibitem{harvey2016} C.~R. Harvey, Y.~Liu, and H.~Zhu. \ldots and the cross-section of expected returns. \emph{Review of Financial Studies}, 29(1):5--68, 2016.
+\bibitem{bailey2014} D.~H. Bailey and M.~L\'opez de Prado. The deflated Sharpe ratio: correcting for selection bias, backtest overfitting, and non-normality. \emph{Journal of Portfolio Management}, 40(5):94--107, 2014.
+\bibitem{zaharia2016} M.~Zaharia et al. Apache Spark: a unified engine for big data processing. \emph{Communications of the ACM}, 59(11):56--65, 2016.
+\bibitem{meng2016} X.~Meng et al. MLlib: machine learning in Apache Spark. \emph{Journal of Machine Learning Research}, 17(34):1--7, 2016.
+\bibitem{armbrust2018} M.~Armbrust et al. Structured Streaming: a declarative API for real-time applications in Apache Spark. In \emph{Proc.\ ACM SIGMOD}, pages 601--613, 2018.
+\bibitem{ke2017} G.~Ke et al. LightGBM: a highly efficient gradient boosting decision tree. In \emph{Advances in Neural Information Processing Systems 30}, 2017.
+\bibitem{vaswani2017} A.~Vaswani et al. Attention is all you need. In \emph{Advances in Neural Information Processing Systems 30}, 2017.
+\end{thebibliography}
+
+\end{document}

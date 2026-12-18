@@ -1,0 +1,17 @@
+[
+  {"name": "inst", "type": "STRING"},
+  {"name": "ts", "type": "INT64", "description": "candle open time, ms since epoch (UTC)"},
+  {"name": "open", "type": "FLOAT64"},
+  {"name": "high", "type": "FLOAT64"},
+  {"name": "low", "type": "FLOAT64"},
+  {"name": "close", "type": "FLOAT64"},
+  {"name": "vol", "type": "FLOAT64"},
+  {"name": "vol_ccy", "type": "FLOAT64"},
+  {"name": "vol_quote", "type": "FLOAT64"},
+  {"name": "confirm", "type": "INT64", "description": "1 = last update of the minute"},
+  {"name": "recv_ms", "type": "INT64", "description": "collector receive time, ms since epoch"},
+  {"name": "subscription_name", "type": "STRING"},
+  {"name": "message_id", "type": "STRING"},
+  {"name": "publish_time", "type": "TIMESTAMP"},
+  {"name": "attributes", "type": "JSON"}
+]

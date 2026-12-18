@@ -1,0 +1,356 @@
+{
+ "fee_bps": 10.0,
+ "candidates": 24191,
+ "first": "2022-01-31 00:46:00",
+ "last": "2026-12-07 02:15:00",
+ "scored_years": [
+  2024,
+  2025,
+  2026
+ ],
+ "features": {
+  "order_flow": 30,
+  "price_and_volume": 110
+ },
+ "scopes": {
+  "moves of 2 to 8 hours, 5 sd": {
+   "candidates": 853,
+   "inputs": {
+    "size of the move only": {
+     "rank_correlation": {
+      "2024": 0.131,
+      "2025": 0.088,
+      "2026": 0.005
+     },
+     "all": {
+      "n": 282,
+      "per_year": 96.2,
+      "right": 0.5567,
+      "gross_bps": 20.96,
+      "net_bps": 10.96,
+      "t_net": 1.27,
+      "worst_bps": -533.0,
+      "max_drawdown_bps": 1615.0
+     },
+     "upper_half": {
+      "n": 175,
+      "per_year": 59.7,
+      "right": 0.6171,
+      "gross_bps": 31.75,
+      "net_bps": 21.75,
+      "t_net": 1.83,
+      "worst_bps": -545.0,
+      "max_drawdown_bps": 964.0
+     }
+    },
+    "plus price and volume": {
+     "rank_correlation": {
+      "2024": 0.172,
+      "2025": 0.133,
+      "2026": 0.177
+     },
+     "all": {
+      "n": 282,
+      "per_year": 96.2,
+      "right": 0.5567,
+      "gross_bps": 20.96,
+      "net_bps": 10.96,
+      "t_net": 1.27,
+      "worst_bps": -533.0,
+      "max_drawdown_bps": 1615.0
+     },
+     "upper_half": {
+      "n": 153,
+      "per_year": 52.2,
+      "right": 0.6078,
+      "gross_bps": 36.45,
+      "net_bps": 26.45,
+      "t_net": 2.1,
+      "worst_bps": -372.0,
+      "max_drawdown_bps": 872.0
+     }
+    },
+    "plus order flow": {
+     "rank_correlation": {
+      "2024": 0.19,
+      "2025": 0.137,
+      "2026": 0.222
+     },
+     "all": {
+      "n": 282,
+      "per_year": 96.2,
+      "right": 0.5567,
+      "gross_bps": 20.96,
+      "net_bps": 10.96,
+      "t_net": 1.27,
+      "worst_bps": -533.0,
+      "max_drawdown_bps": 1615.0
+     },
+     "upper_half": {
+      "n": 157,
+      "per_year": 53.5,
+      "right": 0.5924,
+      "gross_bps": 37.26,
+      "net_bps": 27.26,
+      "t_net": 2.09,
+      "worst_bps": -548.0,
+      "max_drawdown_bps": 872.0
+     }
+    },
+    "order flow only": {
+     "rank_correlation": {
+      "2024": 0.046,
+      "2025": 0.065,
+      "2026": 0.138
+     },
+     "all": {
+      "n": 282,
+      "per_year": 96.2,
+      "right": 0.5567,
+      "gross_bps": 20.96,
+      "net_bps": 10.96,
+      "t_net": 1.27,
+      "worst_bps": -533.0,
+      "max_drawdown_bps": 1615.0
+     },
+     "upper_half": {
+      "n": 182,
+      "per_year": 62.1,
+      "right": 0.6429,
+      "gross_bps": 41.95,
+      "net_bps": 31.95,
+      "t_net": 2.77,
+      "worst_bps": -533.0,
+      "max_drawdown_bps": 964.0
+     }
+    }
+   }
+  },
+  "moves of 2 to 8 hours, 4 sd and more": {
+   "candidates": 2600,
+   "inputs": {
+    "size of the move only": {
+     "rank_correlation": {
+      "2024": 0.12,
+      "2025": 0.073,
+      "2026": 0.099
+     },
+     "all": {
+      "n": 579,
+      "per_year": 197.5,
+      "right": 0.5492,
+      "gross_bps": 5.64,
+      "net_bps": -4.36,
+      "t_net": -0.75,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 5857.0
+     },
+     "upper_half": {
+      "n": 356,
+      "per_year": 121.4,
+      "right": 0.5787,
+      "gross_bps": 14.55,
+      "net_bps": 4.55,
+      "t_net": 0.55,
+      "worst_bps": -651.0,
+      "max_drawdown_bps": 2430.0
+     }
+    },
+    "plus price and volume": {
+     "rank_correlation": {
+      "2024": 0.164,
+      "2025": 0.111,
+      "2026": 0.151
+     },
+     "all": {
+      "n": 579,
+      "per_year": 197.5,
+      "right": 0.5492,
+      "gross_bps": 5.64,
+      "net_bps": -4.36,
+      "t_net": -0.75,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 5857.0
+     },
+     "upper_half": {
+      "n": 334,
+      "per_year": 113.9,
+      "right": 0.6018,
+      "gross_bps": 16.51,
+      "net_bps": 6.51,
+      "t_net": 0.74,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 1953.0
+     }
+    },
+    "plus order flow": {
+     "rank_correlation": {
+      "2024": 0.181,
+      "2025": 0.071,
+      "2026": 0.17
+     },
+     "all": {
+      "n": 579,
+      "per_year": 197.5,
+      "right": 0.5492,
+      "gross_bps": 5.64,
+      "net_bps": -4.36,
+      "t_net": -0.75,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 5857.0
+     },
+     "upper_half": {
+      "n": 323,
+      "per_year": 110.2,
+      "right": 0.582,
+      "gross_bps": 10.34,
+      "net_bps": 0.34,
+      "t_net": 0.04,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 3731.0
+     }
+    },
+    "order flow only": {
+     "rank_correlation": {
+      "2024": 0.051,
+      "2025": 0.044,
+      "2026": 0.164
+     },
+     "all": {
+      "n": 579,
+      "per_year": 197.5,
+      "right": 0.5492,
+      "gross_bps": 5.64,
+      "net_bps": -4.36,
+      "t_net": -0.75,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 5857.0
+     },
+     "upper_half": {
+      "n": 361,
+      "per_year": 123.1,
+      "right": 0.5679,
+      "gross_bps": 6.76,
+      "net_bps": -3.24,
+      "t_net": -0.4,
+      "worst_bps": -651.0,
+      "max_drawdown_bps": 3149.0
+     }
+    }
+   }
+  },
+  "every candidate (30 minutes to 8 hours, 3 sd and more)": {
+   "candidates": 24191,
+   "inputs": {
+    "size of the move only": {
+     "rank_correlation": {
+      "2024": 0.088,
+      "2025": 0.023,
+      "2026": 0.034
+     },
+     "all": {
+      "n": 3924,
+      "per_year": 1338.2,
+      "right": 0.5349,
+      "gross_bps": 0.94,
+      "net_bps": -9.06,
+      "t_net": -7.58,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 37111.0
+     },
+     "upper_half": {
+      "n": 2233,
+      "per_year": 761.5,
+      "right": 0.5383,
+      "gross_bps": 1.97,
+      "net_bps": -8.03,
+      "t_net": -4.44,
+      "worst_bps": -700.0,
+      "max_drawdown_bps": 19962.0
+     }
+    },
+    "plus price and volume": {
+     "rank_correlation": {
+      "2024": 0.062,
+      "2025": 0.042,
+      "2026": 0.076
+     },
+     "all": {
+      "n": 3924,
+      "per_year": 1338.2,
+      "right": 0.5349,
+      "gross_bps": 0.94,
+      "net_bps": -9.06,
+      "t_net": -7.58,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 37111.0
+     },
+     "upper_half": {
+      "n": 2340,
+      "per_year": 798.0,
+      "right": 0.5509,
+      "gross_bps": 1.87,
+      "net_bps": -8.13,
+      "t_net": -4.8,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 20014.0
+     }
+    },
+    "plus order flow": {
+     "rank_correlation": {
+      "2024": 0.075,
+      "2025": 0.046,
+      "2026": 0.069
+     },
+     "all": {
+      "n": 3924,
+      "per_year": 1338.2,
+      "right": 0.5349,
+      "gross_bps": 0.94,
+      "net_bps": -9.06,
+      "t_net": -7.58,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 37111.0
+     },
+     "upper_half": {
+      "n": 2366,
+      "per_year": 806.9,
+      "right": 0.5537,
+      "gross_bps": 1.65,
+      "net_bps": -8.35,
+      "t_net": -4.83,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 20669.0
+     }
+    },
+    "order flow only": {
+     "rank_correlation": {
+      "2024": 0.037,
+      "2025": 0.049,
+      "2026": 0.058
+     },
+     "all": {
+      "n": 3924,
+      "per_year": 1338.2,
+      "right": 0.5349,
+      "gross_bps": 0.94,
+      "net_bps": -9.06,
+      "t_net": -7.58,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 37111.0
+     },
+     "upper_half": {
+      "n": 2449,
+      "per_year": 835.2,
+      "right": 0.5406,
+      "gross_bps": 2.17,
+      "net_bps": -7.83,
+      "t_net": -4.51,
+      "worst_bps": -826.0,
+      "max_drawdown_bps": 20176.0
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.log
+.ipynb_checkpoints/
+infra/.gpu_region
+results/local/
+*.parquet
+*.npy

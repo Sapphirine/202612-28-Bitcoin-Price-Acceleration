@@ -1,0 +1,456 @@
+{
+ "fee_bps": 10.0,
+ "from": "2023-01-01",
+ "sizing": {
+  "line 2": "a stop costs `risk` of the account",
+  "line 1": "position = `weight` x account",
+  "cap": "open positions together at most `cap` x account"
+ },
+ "trades_available": {
+  "line 1": 1407,
+  "line 2": 1616
+ },
+ "scenarios": [
+  {
+   "instruments": "BTC only",
+   "lines": "both lines",
+   "risk": 0.005,
+   "weight": 0.25,
+   "cap": 10.0,
+   "trades": 285,
+   "skipped_for_the_cap": 0,
+   "per_year": 72.6,
+   "final_multiple": 1.219,
+   "yearly_growth": 0.0517,
+   "max_drawdown": 0.0905,
+   "worst_trade_share_of_account": -0.0102,
+   "average_open_position_over_account": 0.304,
+   "by_year": {
+    "2023": -0.0158,
+    "2024": 0.0524,
+    "2025": -0.0029,
+    "2026": 0.1802
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "both lines",
+   "risk": 0.01,
+   "weight": 0.5,
+   "cap": 10.0,
+   "trades": 285,
+   "skipped_for_the_cap": 0,
+   "per_year": 72.6,
+   "final_multiple": 1.417,
+   "yearly_growth": 0.0928,
+   "max_drawdown": 0.174,
+   "worst_trade_share_of_account": -0.0205,
+   "average_open_position_over_account": 0.606,
+   "by_year": {
+    "2023": -0.0318,
+    "2024": 0.1026,
+    "2025": -0.0111,
+    "2026": 0.3424
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "both lines",
+   "risk": 0.02,
+   "weight": 1.0,
+   "cap": 10.0,
+   "trades": 285,
+   "skipped_for_the_cap": 0,
+   "per_year": 72.6,
+   "final_multiple": 1.595,
+   "yearly_growth": 0.1262,
+   "max_drawdown": 0.3143,
+   "worst_trade_share_of_account": -0.041,
+   "average_open_position_over_account": 1.085,
+   "by_year": {
+    "2023": -0.0664,
+    "2024": 0.1983,
+    "2025": -0.0643,
+    "2026": 0.5238
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "line 1 only",
+   "risk": 0.005,
+   "weight": 0.25,
+   "cap": 10.0,
+   "trades": 134,
+   "skipped_for_the_cap": 0,
+   "per_year": 34.1,
+   "final_multiple": 1.038,
+   "yearly_growth": 0.0096,
+   "max_drawdown": 0.0315,
+   "worst_trade_share_of_account": -0.0102,
+   "average_open_position_over_account": 0.25,
+   "by_year": {
+    "2023": 0.0112,
+    "2024": 0.0333,
+    "2025": -0.0221,
+    "2026": 0.0162
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "line 1 only",
+   "risk": 0.01,
+   "weight": 0.5,
+   "cap": 10.0,
+   "trades": 134,
+   "skipped_for_the_cap": 0,
+   "per_year": 34.1,
+   "final_multiple": 1.077,
+   "yearly_growth": 0.019,
+   "max_drawdown": 0.0623,
+   "worst_trade_share_of_account": -0.0205,
+   "average_open_position_over_account": 0.5,
+   "by_year": {
+    "2023": 0.0222,
+    "2024": 0.067,
+    "2025": -0.044,
+    "2026": 0.0325
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "line 1 only",
+   "risk": 0.02,
+   "weight": 1.0,
+   "cap": 10.0,
+   "trades": 134,
+   "skipped_for_the_cap": 0,
+   "per_year": 34.1,
+   "final_multiple": 1.152,
+   "yearly_growth": 0.0367,
+   "max_drawdown": 0.122,
+   "worst_trade_share_of_account": -0.041,
+   "average_open_position_over_account": 1.0,
+   "by_year": {
+    "2023": 0.0434,
+    "2024": 0.1355,
+    "2025": -0.0871,
+    "2026": 0.0654
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "line 2 only",
+   "risk": 0.005,
+   "weight": 0.25,
+   "cap": 10.0,
+   "trades": 151,
+   "skipped_for_the_cap": 0,
+   "per_year": 38.8,
+   "final_multiple": 1.174,
+   "yearly_growth": 0.0421,
+   "max_drawdown": 0.0829,
+   "worst_trade_share_of_account": -0.0056,
+   "average_open_position_over_account": 0.292,
+   "by_year": {
+    "2023": -0.0268,
+    "2024": 0.0185,
+    "2025": 0.0197,
+    "2026": 0.1614
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "line 2 only",
+   "risk": 0.01,
+   "weight": 0.5,
+   "cap": 10.0,
+   "trades": 151,
+   "skipped_for_the_cap": 0,
+   "per_year": 38.8,
+   "final_multiple": 1.317,
+   "yearly_growth": 0.0734,
+   "max_drawdown": 0.1601,
+   "worst_trade_share_of_account": -0.011,
+   "average_open_position_over_account": 0.582,
+   "by_year": {
+    "2023": -0.053,
+    "2024": 0.0336,
+    "2025": 0.0345,
+    "2026": 0.3007
+   }
+  },
+  {
+   "instruments": "BTC only",
+   "lines": "line 2 only",
+   "risk": 0.02,
+   "weight": 1.0,
+   "cap": 10.0,
+   "trades": 151,
+   "skipped_for_the_cap": 0,
+   "per_year": 38.8,
+   "final_multiple": 1.387,
+   "yearly_growth": 0.0878,
+   "max_drawdown": 0.2902,
+   "worst_trade_share_of_account": -0.021,
+   "average_open_position_over_account": 0.946,
+   "by_year": {
+    "2023": -0.1056,
+    "2024": 0.0563,
+    "2025": 0.0254,
+    "2026": 0.4322
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "both lines",
+   "risk": 0.0025,
+   "weight": 0.1,
+   "cap": 2.0,
+   "trades": 3022,
+   "skipped_for_the_cap": 1,
+   "per_year": 769.3,
+   "final_multiple": 3.091,
+   "yearly_growth": 0.3328,
+   "max_drawdown": 0.2163,
+   "worst_trade_share_of_account": -0.0269,
+   "average_open_position_over_account": 0.5,
+   "by_year": {
+    "2023": 0.2982,
+    "2024": 0.2968,
+    "2025": 0.2195,
+    "2026": 0.5058
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "both lines",
+   "risk": 0.005,
+   "weight": 0.25,
+   "cap": 4.0,
+   "trades": 3021,
+   "skipped_for_the_cap": 2,
+   "per_year": 769.0,
+   "final_multiple": 8.342,
+   "yearly_growth": 0.716,
+   "max_drawdown": 0.4391,
+   "worst_trade_share_of_account": -0.0674,
+   "average_open_position_over_account": 1.087,
+   "by_year": {
+    "2023": 0.7851,
+    "2024": 0.7351,
+    "2025": 0.3148,
+    "2026": 1.0484
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "both lines",
+   "risk": 0.01,
+   "weight": 0.5,
+   "cap": 4.0,
+   "trades": 2802,
+   "skipped_for_the_cap": 221,
+   "per_year": 713.3,
+   "final_multiple": 15.09,
+   "yearly_growth": 0.9955,
+   "max_drawdown": 0.742,
+   "worst_trade_share_of_account": -0.1347,
+   "average_open_position_over_account": 1.875,
+   "by_year": {
+    "2023": 1.5301,
+    "2024": 0.914,
+    "2025": 0.4269,
+    "2026": 1.1837
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "both lines",
+   "risk": 0.02,
+   "weight": 1.0,
+   "cap": 8.0,
+   "trades": 2806,
+   "skipped_for_the_cap": 217,
+   "per_year": 714.3,
+   "final_multiple": 23.343,
+   "yearly_growth": 1.2299,
+   "max_drawdown": 0.9458,
+   "worst_trade_share_of_account": -0.2695,
+   "average_open_position_over_account": 3.671,
+   "by_year": {
+    "2023": 3.3526,
+    "2024": 1.0906,
+    "2025": -0.101,
+    "2026": 1.8535
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 1 only",
+   "risk": 0.0025,
+   "weight": 0.1,
+   "cap": 2.0,
+   "trades": 1407,
+   "skipped_for_the_cap": 0,
+   "per_year": 358.2,
+   "final_multiple": 1.271,
+   "yearly_growth": 0.063,
+   "max_drawdown": 0.1929,
+   "worst_trade_share_of_account": -0.0269,
+   "average_open_position_over_account": 0.353,
+   "by_year": {
+    "2023": 0.1824,
+    "2024": 0.1915,
+    "2025": -0.0938,
+    "2026": -0.0044
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 1 only",
+   "risk": 0.005,
+   "weight": 0.25,
+   "cap": 4.0,
+   "trades": 1407,
+   "skipped_for_the_cap": 0,
+   "per_year": 358.2,
+   "final_multiple": 1.727,
+   "yearly_growth": 0.1493,
+   "max_drawdown": 0.4271,
+   "worst_trade_share_of_account": -0.0674,
+   "average_open_position_over_account": 0.885,
+   "by_year": {
+    "2023": 0.5012,
+    "2024": 0.524,
+    "2025": -0.2318,
+    "2026": -0.0171
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 1 only",
+   "risk": 0.01,
+   "weight": 0.5,
+   "cap": 4.0,
+   "trades": 1323,
+   "skipped_for_the_cap": 84,
+   "per_year": 336.8,
+   "final_multiple": 1.855,
+   "yearly_growth": 0.1703,
+   "max_drawdown": 0.6662,
+   "worst_trade_share_of_account": -0.1347,
+   "average_open_position_over_account": 1.513,
+   "by_year": {
+    "2023": 0.865,
+    "2024": 0.7709,
+    "2025": -0.4225,
+    "2026": -0.0275
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 1 only",
+   "risk": 0.02,
+   "weight": 1.0,
+   "cap": 8.0,
+   "trades": 1323,
+   "skipped_for_the_cap": 84,
+   "per_year": 336.8,
+   "final_multiple": 1.675,
+   "yearly_growth": 0.1404,
+   "max_drawdown": 0.9234,
+   "worst_trade_share_of_account": -0.2695,
+   "average_open_position_over_account": 3.035,
+   "by_year": {
+    "2023": 2.1486,
+    "2024": 1.4722,
+    "2025": -0.7484,
+    "2026": -0.1446
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 2 only",
+   "risk": 0.0025,
+   "weight": 0.1,
+   "cap": 2.0,
+   "trades": 1616,
+   "skipped_for_the_cap": 0,
+   "per_year": 415.1,
+   "final_multiple": 2.436,
+   "yearly_growth": 0.257,
+   "max_drawdown": 0.1929,
+   "worst_trade_share_of_account": -0.0028,
+   "average_open_position_over_account": 0.43,
+   "by_year": {
+    "2023": 0.0988,
+    "2024": 0.0924,
+    "2025": 0.3428,
+    "2026": 0.5114
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 2 only",
+   "risk": 0.005,
+   "weight": 0.25,
+   "cap": 4.0,
+   "trades": 1616,
+   "skipped_for_the_cap": 0,
+   "per_year": 415.1,
+   "final_multiple": 4.861,
+   "yearly_growth": 0.5011,
+   "max_drawdown": 0.3499,
+   "worst_trade_share_of_account": -0.0057,
+   "average_open_position_over_account": 0.863,
+   "by_year": {
+    "2023": 0.1934,
+    "2024": 0.1572,
+    "2025": 0.6932,
+    "2026": 1.0789
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 2 only",
+   "risk": 0.01,
+   "weight": 0.5,
+   "cap": 4.0,
+   "trades": 1588,
+   "skipped_for_the_cap": 28,
+   "per_year": 407.9,
+   "final_multiple": 10.427,
+   "yearly_growth": 0.8262,
+   "max_drawdown": 0.5808,
+   "worst_trade_share_of_account": -0.012,
+   "average_open_position_over_account": 1.676,
+   "by_year": {
+    "2023": 0.3695,
+    "2024": 0.1976,
+    "2025": 1.2899,
+    "2026": 1.7762
+   }
+  },
+  {
+   "instruments": "all instruments",
+   "lines": "line 2 only",
+   "risk": 0.02,
+   "weight": 1.0,
+   "cap": 8.0,
+   "trades": 1598,
+   "skipped_for_the_cap": 18,
+   "per_year": 410.5,
+   "final_multiple": 14.569,
+   "yearly_growth": 0.9901,
+   "max_drawdown": 0.8599,
+   "worst_trade_share_of_account": -0.0276,
+   "average_open_position_over_account": 3.272,
+   "by_year": {
+    "2023": 0.4945,
+    "2024": -0.029,
+    "2025": 1.632,
+    "2026": 2.8144
+   }
+  }
+ ]
+}

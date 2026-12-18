@@ -1,0 +1,12 @@
+# Shared settings for the deployment scripts (source this file).
+export PROJECT="${PROJECT:-e6893-btc-yz5072}"
+export REGION="${REGION:-us-east1}"
+export ZONE="${ZONE:-us-east1-b}"
+export BUCKET="${BUCKET:-${PROJECT}-data}"
+export DATASET="${DATASET:-btc}"
+export TOPIC="${TOPIC:-okx-candles}"
+export SUB_SPARK="${SUB_SPARK:-okx-candles-spark}"
+export SUB_BQ="${SUB_BQ:-okx-candles-bq}"
+export INST="${INST:-BTC-USDT-SWAP}"
+export COLLECTOR_SA="collector@${PROJECT}.iam.gserviceaccount.com"
+export CLUSTER="${CLUSTER:-btcx}"

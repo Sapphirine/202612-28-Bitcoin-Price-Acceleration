@@ -1,0 +1,4442 @@
+{
+ "fee_bps": 10.0,
+ "instruments": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "XRP",
+  "DOGE",
+  "ADA",
+  "LTC",
+  "BCH",
+  "LINK",
+  "AVAX",
+  "DOT"
+ ],
+ "judged_on": [
+  "BTC"
+ ],
+ "features": 91,
+ "rows": 4973892,
+ "learned_from": [
+  "ETH",
+  "SOL",
+  "XRP",
+  "DOGE",
+  "ADA",
+  "LTC",
+  "BCH",
+  "LINK",
+  "AVAX",
+  "DOT"
+ ],
+ "validation_days": 180,
+ "seeds": [
+  7,
+  1,
+  2
+ ],
+ "test_years": [
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "years_scored": 3.93,
+ "exit": "stop 2 units, leave on a close 3 units below the best close, at most 100 bars",
+ "scales": {
+  "15": {
+   "levels": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 3043,
+      "per_year": 774.2,
+      "right": 0.2892,
+      "beats_fee": 0.258,
+      "gross_bps": 0.74,
+      "net_bps": -9.26,
+      "t_net": -4.9,
+      "net_in_risk": -0.2377,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 31909.0,
+      "bars_held": 18.4,
+      "long_share": 0.483
+     },
+     "long": {
+      "n": 1471,
+      "per_year": 374.3,
+      "right": 0.2842,
+      "beats_fee": 0.2604,
+      "gross_bps": 2.61,
+      "net_bps": -7.39,
+      "t_net": -2.34,
+      "net_in_risk": -0.2008,
+      "worst_bps": -237.0,
+      "max_drawdown_bps": 13465.0,
+      "bars_held": 19.3,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 1572,
+      "per_year": 400.0,
+      "right": 0.2939,
+      "beats_fee": 0.2557,
+      "gross_bps": -1.01,
+      "net_bps": -11.01,
+      "t_net": -5.06,
+      "net_in_risk": -0.2722,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 19090.0,
+      "bars_held": 17.6,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 520,
+       "per_year": 520.0,
+       "right": 0.2538,
+       "beats_fee": 0.2192,
+       "gross_bps": 0.97,
+       "net_bps": -9.03,
+       "t_net": -2.32,
+       "net_in_risk": -0.3295,
+       "worst_bps": -370.0,
+       "max_drawdown_bps": 7133.0,
+       "bars_held": 18.2,
+       "long_share": 0.662
+      },
+      "2024": {
+       "n": 1016,
+       "per_year": 1016.0,
+       "right": 0.3061,
+       "beats_fee": 0.2756,
+       "gross_bps": 2.59,
+       "net_bps": -7.41,
+       "t_net": -2.13,
+       "net_in_risk": -0.1763,
+       "worst_bps": -211.0,
+       "max_drawdown_bps": 8734.0,
+       "bars_held": 17.3,
+       "long_share": 0.333
+      },
+      "2025": {
+       "n": 795,
+       "per_year": 795.0,
+       "right": 0.2843,
+       "beats_fee": 0.2516,
+       "gross_bps": -1.06,
+       "net_bps": -11.06,
+       "t_net": -3.42,
+       "net_in_risk": -0.2712,
+       "worst_bps": -169.0,
+       "max_drawdown_bps": 11309.0,
+       "bars_held": 18.2,
+       "long_share": 0.472
+      },
+      "2026": {
+       "n": 712,
+       "per_year": 712.0,
+       "right": 0.2963,
+       "beats_fee": 0.2683,
+       "gross_bps": -0.05,
+       "net_bps": -10.05,
+       "t_net": -2.33,
+       "net_in_risk": -0.2207,
+       "worst_bps": -237.0,
+       "max_drawdown_bps": 9022.0,
+       "bars_held": 20.4,
+       "long_share": 0.581
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -10.84,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.23,
+       "net_bps": -9.69,
+       "right": 0.282
+      },
+      "break of the 20-bar high": {
+       "share": 0.069,
+       "net_bps": -8.13,
+       "right": 0.243
+      },
+      "other": {
+       "share": 0.655,
+       "net_bps": -9.39,
+       "right": 0.296
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.046,
+       "net_bps": -6.84,
+       "right": 0.293
+      }
+     }
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 1912,
+      "per_year": 486.5,
+      "right": 0.3007,
+      "beats_fee": 0.273,
+      "gross_bps": 2.2,
+      "net_bps": -7.8,
+      "t_net": -2.78,
+      "net_in_risk": -0.216,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 20020.0,
+      "bars_held": 19.2,
+      "long_share": 0.459
+     },
+     "long": {
+      "n": 878,
+      "per_year": 223.4,
+      "right": 0.2847,
+      "beats_fee": 0.262,
+      "gross_bps": 3.55,
+      "net_bps": -6.45,
+      "t_net": -1.47,
+      "net_in_risk": -0.2185,
+      "worst_bps": -214.0,
+      "max_drawdown_bps": 8495.0,
+      "bars_held": 20.2,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 1034,
+      "per_year": 263.1,
+      "right": 0.3143,
+      "beats_fee": 0.2824,
+      "gross_bps": 1.06,
+      "net_bps": -8.94,
+      "t_net": -2.82,
+      "net_in_risk": -0.2139,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 11946.0,
+      "bars_held": 18.4,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 253,
+       "per_year": 253.0,
+       "right": 0.2648,
+       "beats_fee": 0.2372,
+       "gross_bps": 0.76,
+       "net_bps": -9.24,
+       "t_net": -1.31,
+       "net_in_risk": -0.3189,
+       "worst_bps": -370.0,
+       "max_drawdown_bps": 4064.0,
+       "bars_held": 18.7,
+       "long_share": 0.7
+      },
+      "2024": {
+       "n": 681,
+       "per_year": 681.0,
+       "right": 0.3098,
+       "beats_fee": 0.2805,
+       "gross_bps": 1.81,
+       "net_bps": -8.19,
+       "t_net": -2.03,
+       "net_in_risk": -0.2236,
+       "worst_bps": -211.0,
+       "max_drawdown_bps": 6733.0,
+       "bars_held": 17.3,
+       "long_share": 0.307
+      },
+      "2025": {
+       "n": 538,
+       "per_year": 538.0,
+       "right": 0.2937,
+       "beats_fee": 0.2639,
+       "gross_bps": 1.27,
+       "net_bps": -8.73,
+       "t_net": -1.97,
+       "net_in_risk": -0.2173,
+       "worst_bps": -169.0,
+       "max_drawdown_bps": 7391.0,
+       "bars_held": 18.7,
+       "long_share": 0.45
+      },
+      "2026": {
+       "n": 440,
+       "per_year": 440.0,
+       "right": 0.3159,
+       "beats_fee": 0.2932,
+       "gross_bps": 4.78,
+       "net_bps": -5.22,
+       "t_net": -0.65,
+       "net_in_risk": -0.1435,
+       "worst_bps": -214.0,
+       "max_drawdown_bps": 5809.0,
+       "bars_held": 23.1,
+       "long_share": 0.568
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -10.92,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.242,
+       "net_bps": -1.97,
+       "right": 0.331
+      },
+      "break of the 20-bar high": {
+       "share": 0.073,
+       "net_bps": -13.48,
+       "right": 0.252
+      },
+      "other": {
+       "share": 0.641,
+       "net_bps": -10.13,
+       "right": 0.292
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.045,
+       "net_bps": 3.39,
+       "right": 0.337
+      }
+     }
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 1007,
+      "per_year": 256.2,
+      "right": 0.2939,
+      "beats_fee": 0.2671,
+      "gross_bps": 4.29,
+      "net_bps": -5.71,
+      "t_net": -1.38,
+      "net_in_risk": -0.1598,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 8604.0,
+      "bars_held": 20.3,
+      "long_share": 0.457
+     },
+     "long": {
+      "n": 460,
+      "per_year": 117.0,
+      "right": 0.2587,
+      "beats_fee": 0.237,
+      "gross_bps": -1.29,
+      "net_bps": -11.29,
+      "t_net": -1.89,
+      "net_in_risk": -0.25,
+      "worst_bps": -228.0,
+      "max_drawdown_bps": 5938.0,
+      "bars_held": 20.7,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 547,
+      "per_year": 139.2,
+      "right": 0.3236,
+      "beats_fee": 0.2925,
+      "gross_bps": 8.99,
+      "net_bps": -1.01,
+      "t_net": -0.18,
+      "net_in_risk": -0.084,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 4823.0,
+      "bars_held": 19.9,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 124,
+       "per_year": 124.0,
+       "right": 0.2097,
+       "beats_fee": 0.1855,
+       "gross_bps": -15.47,
+       "net_bps": -25.47,
+       "t_net": -3.6,
+       "net_in_risk": -0.4316,
+       "worst_bps": -370.0,
+       "max_drawdown_bps": 3158.0,
+       "bars_held": 17.2,
+       "long_share": 0.742
+      },
+      "2024": {
+       "n": 345,
+       "per_year": 345.0,
+       "right": 0.3246,
+       "beats_fee": 0.3014,
+       "gross_bps": 7.24,
+       "net_bps": -2.76,
+       "t_net": -0.48,
+       "net_in_risk": -0.1231,
+       "worst_bps": -186.0,
+       "max_drawdown_bps": 2485.0,
+       "bars_held": 17.2,
+       "long_share": 0.249
+      },
+      "2025": {
+       "n": 291,
+       "per_year": 291.0,
+       "right": 0.2955,
+       "beats_fee": 0.2646,
+       "gross_bps": 7.58,
+       "net_bps": -2.42,
+       "t_net": -0.34,
+       "net_in_risk": -0.1289,
+       "worst_bps": -169.0,
+       "max_drawdown_bps": 3958.0,
+       "bars_held": 21.0,
+       "long_share": 0.443
+      },
+      "2026": {
+       "n": 247,
+       "per_year": 247.0,
+       "right": 0.2915,
+       "beats_fee": 0.2632,
+       "gross_bps": 6.22,
+       "net_bps": -3.78,
+       "t_net": -0.33,
+       "net_in_risk": -0.1111,
+       "worst_bps": -228.0,
+       "max_drawdown_bps": 3914.0,
+       "bars_held": 25.3,
+       "long_share": 0.619
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -10.93,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.211,
+       "net_bps": -3.02,
+       "right": 0.292
+      },
+      "break of the 20-bar high": {
+       "share": 0.081,
+       "net_bps": -23.81,
+       "right": 0.232
+      },
+      "other": {
+       "share": 0.665,
+       "net_bps": -6.2,
+       "right": 0.296
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.043,
+       "net_bps": 23.21,
+       "right": 0.395
+      }
+     }
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 555,
+      "per_year": 141.2,
+      "right": 0.2865,
+      "beats_fee": 0.2667,
+      "gross_bps": 4.64,
+      "net_bps": -5.36,
+      "t_net": -0.97,
+      "net_in_risk": -0.1324,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 5041.0,
+      "bars_held": 20.5,
+      "long_share": 0.452
+     },
+     "long": {
+      "n": 251,
+      "per_year": 63.9,
+      "right": 0.2151,
+      "beats_fee": 0.1992,
+      "gross_bps": -6.73,
+      "net_bps": -16.73,
+      "t_net": -1.9,
+      "net_in_risk": -0.3306,
+      "worst_bps": -212.0,
+      "max_drawdown_bps": 4554.0,
+      "bars_held": 20.2,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 304,
+      "per_year": 77.3,
+      "right": 0.3454,
+      "beats_fee": 0.3224,
+      "gross_bps": 14.02,
+      "net_bps": 4.02,
+      "t_net": 0.63,
+      "net_in_risk": 0.0312,
+      "worst_bps": -370.0,
+      "max_drawdown_bps": 2179.0,
+      "bars_held": 20.8,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 63,
+       "per_year": 63.0,
+       "right": 0.254,
+       "beats_fee": 0.254,
+       "gross_bps": -3.42,
+       "net_bps": -13.42,
+       "t_net": -0.83,
+       "net_in_risk": -0.2061,
+       "worst_bps": -370.0,
+       "max_drawdown_bps": 1544.0,
+       "bars_held": 18.6,
+       "long_share": 0.841
+      },
+      "2024": {
+       "n": 204,
+       "per_year": 204.0,
+       "right": 0.2941,
+       "beats_fee": 0.2745,
+       "gross_bps": 4.13,
+       "net_bps": -5.87,
+       "t_net": -0.87,
+       "net_in_risk": -0.1509,
+       "worst_bps": -158.0,
+       "max_drawdown_bps": 2799.0,
+       "bars_held": 17.3,
+       "long_share": 0.245
+      },
+      "2025": {
+       "n": 154,
+       "per_year": 154.0,
+       "right": 0.2532,
+       "beats_fee": 0.2403,
+       "gross_bps": 8.6,
+       "net_bps": -1.4,
+       "t_net": -0.13,
+       "net_in_risk": -0.1557,
+       "worst_bps": -169.0,
+       "max_drawdown_bps": 2313.0,
+       "bars_held": 19.3,
+       "long_share": 0.409
+      },
+      "2026": {
+       "n": 134,
+       "per_year": 134.0,
+       "right": 0.3284,
+       "beats_fee": 0.291,
+       "gross_bps": 4.64,
+       "net_bps": -5.36,
+       "t_net": -0.36,
+       "net_in_risk": -0.0429,
+       "worst_bps": -212.0,
+       "max_drawdown_bps": 2235.0,
+       "bars_held": 27.8,
+       "long_share": 0.634
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -10.95,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.159,
+       "net_bps": -13.51,
+       "right": 0.273
+      },
+      "break of the 20-bar high": {
+       "share": 0.095,
+       "net_bps": -29.86,
+       "right": 0.245
+      },
+      "other": {
+       "share": 0.701,
+       "net_bps": -4.22,
+       "right": 0.288
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.045,
+       "net_bps": 57.55,
+       "right": 0.4
+      }
+     }
+    }
+   ],
+   "barrier": [
+    {
+     "top": 0.1,
+     "n": 27062,
+     "right": 0.5163,
+     "right_needed": 0.5818,
+     "net_bps": -7.94
+    },
+    {
+     "top": 0.05,
+     "n": 13531,
+     "right": 0.5292,
+     "right_needed": 0.5818,
+     "net_bps": -6.63
+    },
+    {
+     "top": 0.02,
+     "n": 5413,
+     "right": 0.5433,
+     "right_needed": 0.5818,
+     "net_bps": -4.81
+    },
+    {
+     "top": 0.01,
+     "n": 2707,
+     "right": 0.5504,
+     "right_needed": 0.5818,
+     "net_bps": -3.98
+    }
+   ],
+   "unit_bps": 20.5,
+   "every_bar": {
+    "long": {
+     "net_bps": -8.96,
+     "right": 0.2853
+    },
+    "short": {
+     "net_bps": -12.59,
+     "right": 0.2796
+    }
+   },
+   "rank_correlation": 0.0459,
+   "barrier_policy": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 4174,
+      "per_year": 1062.0,
+      "right": 0.5196,
+      "beats_fee": 0.5177,
+      "gross_bps": 2.37,
+      "net_bps": -7.63,
+      "t_net": -7.2,
+      "net_in_risk": -0.2118,
+      "worst_bps": -239.0,
+      "max_drawdown_bps": 33770.0,
+      "bars_held": 14.2,
+      "long_share": 0.434
+     },
+     "long": {
+      "n": 1810,
+      "per_year": 460.5,
+      "right": 0.5309,
+      "beats_fee": 0.5298,
+      "gross_bps": 4.12,
+      "net_bps": -5.88,
+      "t_net": -3.82,
+      "net_in_risk": -0.1863,
+      "worst_bps": -239.0,
+      "max_drawdown_bps": 11700.0,
+      "bars_held": 14.6,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 2364,
+      "per_year": 601.5,
+      "right": 0.511,
+      "beats_fee": 0.5085,
+      "gross_bps": 1.03,
+      "net_bps": -8.97,
+      "t_net": -6.48,
+      "net_in_risk": -0.2314,
+      "worst_bps": -225.0,
+      "max_drawdown_bps": 22241.0,
+      "bars_held": 13.9,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 913,
+       "per_year": 913.0,
+       "right": 0.5225,
+       "beats_fee": 0.5192,
+       "gross_bps": 3.96,
+       "net_bps": -6.04,
+       "t_net": -2.6,
+       "net_in_risk": -0.2428,
+       "worst_bps": -185.0,
+       "max_drawdown_bps": 7571.0,
+       "bars_held": 14.5,
+       "long_share": 0.589
+      },
+      "2024": {
+       "n": 1106,
+       "per_year": 1106.0,
+       "right": 0.5145,
+       "beats_fee": 0.5118,
+       "gross_bps": 1.24,
+       "net_bps": -8.76,
+       "t_net": -3.93,
+       "net_in_risk": -0.1877,
+       "worst_bps": -239.0,
+       "max_drawdown_bps": 9819.0,
+       "bars_held": 13.8,
+       "long_share": 0.25
+      },
+      "2025": {
+       "n": 1150,
+       "per_year": 1150.0,
+       "right": 0.513,
+       "beats_fee": 0.5122,
+       "gross_bps": 1.33,
+       "net_bps": -8.67,
+       "t_net": -4.76,
+       "net_in_risk": -0.22,
+       "worst_bps": -224.0,
+       "max_drawdown_bps": 10197.0,
+       "bars_held": 14.6,
+       "long_share": 0.398
+      },
+      "2026": {
+       "n": 1005,
+       "per_year": 1005.0,
+       "right": 0.5303,
+       "beats_fee": 0.5294,
+       "gross_bps": 3.37,
+       "net_bps": -6.63,
+       "t_net": -3.11,
+       "net_in_risk": -0.2008,
+       "worst_bps": -214.0,
+       "max_drawdown_bps": 7510.0,
+       "bars_held": 13.8,
+       "long_share": 0.534
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 2708,
+      "per_year": 689.0,
+      "right": 0.5273,
+      "beats_fee": 0.5251,
+      "gross_bps": 3.12,
+      "net_bps": -6.88,
+      "t_net": -5.59,
+      "net_in_risk": -0.1931,
+      "worst_bps": -224.0,
+      "max_drawdown_bps": 20307.0,
+      "bars_held": 14.2,
+      "long_share": 0.427
+     },
+     "long": {
+      "n": 1156,
+      "per_year": 294.1,
+      "right": 0.5337,
+      "beats_fee": 0.5311,
+      "gross_bps": 5.05,
+      "net_bps": -4.95,
+      "t_net": -2.76,
+      "net_in_risk": -0.184,
+      "worst_bps": -212.0,
+      "max_drawdown_bps": 6869.0,
+      "bars_held": 14.6,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 1552,
+      "per_year": 394.9,
+      "right": 0.5226,
+      "beats_fee": 0.5206,
+      "gross_bps": 1.69,
+      "net_bps": -8.31,
+      "t_net": -4.89,
+      "net_in_risk": -0.1998,
+      "worst_bps": -224.0,
+      "max_drawdown_bps": 13802.0,
+      "bars_held": 13.9,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 610,
+       "per_year": 610.0,
+       "right": 0.5393,
+       "beats_fee": 0.5344,
+       "gross_bps": 6.07,
+       "net_bps": -3.93,
+       "t_net": -1.68,
+       "net_in_risk": -0.2011,
+       "worst_bps": -185.0,
+       "max_drawdown_bps": 4144.0,
+       "bars_held": 14.7,
+       "long_share": 0.584
+      },
+      "2024": {
+       "n": 689,
+       "per_year": 689.0,
+       "right": 0.5356,
+       "beats_fee": 0.5341,
+       "gross_bps": 4.1,
+       "net_bps": -5.9,
+       "t_net": -2.28,
+       "net_in_risk": -0.1274,
+       "worst_bps": -217.0,
+       "max_drawdown_bps": 4788.0,
+       "bars_held": 13.6,
+       "long_share": 0.237
+      },
+      "2025": {
+       "n": 797,
+       "per_year": 797.0,
+       "right": 0.5031,
+       "beats_fee": 0.5019,
+       "gross_bps": -0.42,
+       "net_bps": -10.42,
+       "t_net": -4.78,
+       "net_in_risk": -0.2476,
+       "worst_bps": -224.0,
+       "max_drawdown_bps": 8743.0,
+       "bars_held": 14.7,
+       "long_share": 0.396
+      },
+      "2026": {
+       "n": 612,
+       "per_year": 612.0,
+       "right": 0.5376,
+       "beats_fee": 0.5359,
+       "gross_bps": 3.7,
+       "net_bps": -6.3,
+       "t_net": -2.42,
+       "net_in_risk": -0.1881,
+       "worst_bps": -214.0,
+       "max_drawdown_bps": 4330.0,
+       "bars_held": 13.7,
+       "long_share": 0.525
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 1355,
+      "per_year": 344.7,
+      "right": 0.5247,
+      "beats_fee": 0.5232,
+      "gross_bps": 3.81,
+      "net_bps": -6.19,
+      "t_net": -3.46,
+      "net_in_risk": -0.2031,
+      "worst_bps": -224.0,
+      "max_drawdown_bps": 9185.0,
+      "bars_held": 14.8,
+      "long_share": 0.441
+     },
+     "long": {
+      "n": 598,
+      "per_year": 152.1,
+      "right": 0.5435,
+      "beats_fee": 0.5401,
+      "gross_bps": 6.56,
+      "net_bps": -3.44,
+      "t_net": -1.22,
+      "net_in_risk": -0.1709,
+      "worst_bps": -185.0,
+      "max_drawdown_bps": 2780.0,
+      "bars_held": 14.8,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 757,
+      "per_year": 192.6,
+      "right": 0.5099,
+      "beats_fee": 0.5099,
+      "gross_bps": 1.63,
+      "net_bps": -8.37,
+      "t_net": -3.38,
+      "net_in_risk": -0.2285,
+      "worst_bps": -224.0,
+      "max_drawdown_bps": 7081.0,
+      "bars_held": 14.8,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 324,
+       "per_year": 324.0,
+       "right": 0.5494,
+       "beats_fee": 0.5463,
+       "gross_bps": 7.07,
+       "net_bps": -2.93,
+       "t_net": -0.7,
+       "net_in_risk": -0.1733,
+       "worst_bps": -185.0,
+       "max_drawdown_bps": 2205.0,
+       "bars_held": 14.9,
+       "long_share": 0.627
+      },
+      "2024": {
+       "n": 322,
+       "per_year": 322.0,
+       "right": 0.4938,
+       "beats_fee": 0.4938,
+       "gross_bps": -2.14,
+       "net_bps": -12.14,
+       "t_net": -3.46,
+       "net_in_risk": -0.2622,
+       "worst_bps": -178.0,
+       "max_drawdown_bps": 4142.0,
+       "bars_held": 13.6,
+       "long_share": 0.233
+      },
+      "2025": {
+       "n": 421,
+       "per_year": 421.0,
+       "right": 0.5202,
+       "beats_fee": 0.5202,
+       "gross_bps": 4.88,
+       "net_bps": -5.12,
+       "t_net": -1.55,
+       "net_in_risk": -0.1877,
+       "worst_bps": -224.0,
+       "max_drawdown_bps": 3243.0,
+       "bars_held": 15.7,
+       "long_share": 0.38
+      },
+      "2026": {
+       "n": 288,
+       "per_year": 288.0,
+       "right": 0.5382,
+       "beats_fee": 0.5347,
+       "gross_bps": 5.22,
+       "net_bps": -4.78,
+       "t_net": -1.73,
+       "net_in_risk": -0.1929,
+       "worst_bps": -127.0,
+       "max_drawdown_bps": 1552.0,
+       "bars_held": 14.8,
+       "long_share": 0.556
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 820,
+      "per_year": 208.6,
+      "right": 0.5244,
+      "beats_fee": 0.5232,
+      "gross_bps": 3.01,
+      "net_bps": -6.99,
+      "t_net": -3.06,
+      "net_in_risk": -0.2027,
+      "worst_bps": -224.0,
+      "max_drawdown_bps": 6478.0,
+      "bars_held": 15.6,
+      "long_share": 0.438
+     },
+     "long": {
+      "n": 359,
+      "per_year": 91.3,
+      "right": 0.5515,
+      "beats_fee": 0.5487,
+      "gross_bps": 6.8,
+      "net_bps": -3.2,
+      "t_net": -0.87,
+      "net_in_risk": -0.1407,
+      "worst_bps": -185.0,
+      "max_drawdown_bps": 1911.0,
+      "bars_held": 15.3,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 461,
+      "per_year": 117.3,
+      "right": 0.5033,
+      "beats_fee": 0.5033,
+      "gross_bps": 0.05,
+      "net_bps": -9.95,
+      "t_net": -3.46,
+      "net_in_risk": -0.2509,
+      "worst_bps": -224.0,
+      "max_drawdown_bps": 5120.0,
+      "bars_held": 15.8,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 198,
+       "per_year": 198.0,
+       "right": 0.5455,
+       "beats_fee": 0.5455,
+       "gross_bps": 6.36,
+       "net_bps": -3.64,
+       "t_net": -0.65,
+       "net_in_risk": -0.1596,
+       "worst_bps": -185.0,
+       "max_drawdown_bps": 1470.0,
+       "bars_held": 17.0,
+       "long_share": 0.591
+      },
+      "2024": {
+       "n": 176,
+       "per_year": 176.0,
+       "right": 0.4773,
+       "beats_fee": 0.4773,
+       "gross_bps": -3.81,
+       "net_bps": -13.81,
+       "t_net": -2.83,
+       "net_in_risk": -0.3428,
+       "worst_bps": -158.0,
+       "max_drawdown_bps": 2663.0,
+       "bars_held": 14.6,
+       "long_share": 0.239
+      },
+      "2025": {
+       "n": 270,
+       "per_year": 270.0,
+       "right": 0.5296,
+       "beats_fee": 0.5296,
+       "gross_bps": 2.97,
+       "net_bps": -7.03,
+       "t_net": -2.06,
+       "net_in_risk": -0.1549,
+       "worst_bps": -224.0,
+       "max_drawdown_bps": 2695.0,
+       "bars_held": 16.1,
+       "long_share": 0.363
+      },
+      "2026": {
+       "n": 176,
+       "per_year": 176.0,
+       "right": 0.5398,
+       "beats_fee": 0.5341,
+       "gross_bps": 6.1,
+       "net_bps": -3.9,
+       "t_net": -0.89,
+       "net_in_risk": -0.1844,
+       "worst_bps": -123.0,
+       "max_drawdown_bps": 1404.0,
+       "bars_held": 14.2,
+       "long_share": 0.58
+      }
+     },
+     "by_instrument": null
+    }
+   ],
+   "time_policy": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 3023,
+      "per_year": 769.1,
+      "right": 0.4886,
+      "beats_fee": 0.4281,
+      "gross_bps": 0.81,
+      "net_bps": -9.19,
+      "t_net": -4.07,
+      "net_in_risk": -0.2947,
+      "worst_bps": -978.0,
+      "max_drawdown_bps": 32515.0,
+      "bars_held": 20.0,
+      "long_share": 0.48
+     },
+     "long": {
+      "n": 1450,
+      "per_year": 368.9,
+      "right": 0.4972,
+      "beats_fee": 0.4407,
+      "gross_bps": 3.62,
+      "net_bps": -6.38,
+      "t_net": -2.03,
+      "net_in_risk": -0.2218,
+      "worst_bps": -904.0,
+      "max_drawdown_bps": 11638.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 1573,
+      "per_year": 400.2,
+      "right": 0.4806,
+      "beats_fee": 0.4164,
+      "gross_bps": -1.77,
+      "net_bps": -11.77,
+      "t_net": -3.74,
+      "net_in_risk": -0.362,
+      "worst_bps": -978.0,
+      "max_drawdown_bps": 21881.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 747,
+       "per_year": 747.0,
+       "right": 0.4659,
+       "beats_fee": 0.3775,
+       "gross_bps": 3.23,
+       "net_bps": -6.77,
+       "t_net": -1.86,
+       "net_in_risk": -0.2993,
+       "worst_bps": -445.0,
+       "max_drawdown_bps": 7216.0,
+       "bars_held": 20.0,
+       "long_share": 0.664
+      },
+      "2024": {
+       "n": 873,
+       "per_year": 873.0,
+       "right": 0.5086,
+       "beats_fee": 0.4628,
+       "gross_bps": 0.08,
+       "net_bps": -9.92,
+       "t_net": -2.47,
+       "net_in_risk": -0.2577,
+       "worst_bps": -904.0,
+       "max_drawdown_bps": 9185.0,
+       "bars_held": 20.0,
+       "long_share": 0.353
+      },
+      "2025": {
+       "n": 731,
+       "per_year": 731.0,
+       "right": 0.5089,
+       "beats_fee": 0.4501,
+       "gross_bps": -0.29,
+       "net_bps": -10.29,
+       "t_net": -2.58,
+       "net_in_risk": -0.3413,
+       "worst_bps": -978.0,
+       "max_drawdown_bps": 8061.0,
+       "bars_held": 20.0,
+       "long_share": 0.432
+      },
+      "2026": {
+       "n": 672,
+       "per_year": 672.0,
+       "right": 0.4658,
+       "beats_fee": 0.4152,
+       "gross_bps": 0.27,
+       "net_bps": -9.73,
+       "t_net": -1.52,
+       "net_in_risk": -0.2871,
+       "worst_bps": -684.0,
+       "max_drawdown_bps": 9449.0,
+       "bars_held": 20.0,
+       "long_share": 0.491
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 2046,
+      "per_year": 520.5,
+      "right": 0.4892,
+      "beats_fee": 0.4247,
+      "gross_bps": 2.17,
+      "net_bps": -7.83,
+      "t_net": -3.38,
+      "net_in_risk": -0.2978,
+      "worst_bps": -625.0,
+      "max_drawdown_bps": 19657.0,
+      "bars_held": 20.0,
+      "long_share": 0.491
+     },
+     "long": {
+      "n": 1004,
+      "per_year": 255.4,
+      "right": 0.4871,
+      "beats_fee": 0.4243,
+      "gross_bps": 3.85,
+      "net_bps": -6.15,
+      "t_net": -1.7,
+      "net_in_risk": -0.2487,
+      "worst_bps": -466.0,
+      "max_drawdown_bps": 8537.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 1042,
+      "per_year": 265.1,
+      "right": 0.4914,
+      "beats_fee": 0.4251,
+      "gross_bps": 0.54,
+      "net_bps": -9.46,
+      "t_net": -2.98,
+      "net_in_risk": -0.3451,
+      "worst_bps": -625.0,
+      "max_drawdown_bps": 11634.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 747,
+       "per_year": 747.0,
+       "right": 0.4659,
+       "beats_fee": 0.3775,
+       "gross_bps": 3.23,
+       "net_bps": -6.77,
+       "t_net": -1.86,
+       "net_in_risk": -0.2993,
+       "worst_bps": -445.0,
+       "max_drawdown_bps": 7216.0,
+       "bars_held": 20.0,
+       "long_share": 0.664
+      },
+      "2024": {
+       "n": 500,
+       "per_year": 500.0,
+       "right": 0.494,
+       "beats_fee": 0.456,
+       "gross_bps": 5.92,
+       "net_bps": -4.08,
+       "t_net": -0.89,
+       "net_in_risk": -0.146,
+       "worst_bps": -570.0,
+       "max_drawdown_bps": 3151.0,
+       "bars_held": 20.0,
+       "long_share": 0.312
+      },
+      "2025": {
+       "n": 399,
+       "per_year": 399.0,
+       "right": 0.5263,
+       "beats_fee": 0.4662,
+       "gross_bps": -2.22,
+       "net_bps": -12.22,
+       "t_net": -2.26,
+       "net_in_risk": -0.465,
+       "worst_bps": -625.0,
+       "max_drawdown_bps": 6040.0,
+       "bars_held": 20.0,
+       "long_share": 0.393
+      },
+      "2026": {
+       "n": 400,
+       "per_year": 400.0,
+       "right": 0.49,
+       "beats_fee": 0.4325,
+       "gross_bps": -0.13,
+       "net_bps": -10.13,
+       "t_net": -1.76,
+       "net_in_risk": -0.3178,
+       "worst_bps": -406.0,
+       "max_drawdown_bps": 5647.0,
+       "bars_held": 20.0,
+       "long_share": 0.487
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 863,
+      "per_year": 219.6,
+      "right": 0.4809,
+      "beats_fee": 0.4253,
+      "gross_bps": -2.4,
+      "net_bps": -12.4,
+      "t_net": -3.29,
+      "net_in_risk": -0.4046,
+      "worst_bps": -978.0,
+      "max_drawdown_bps": 11324.0,
+      "bars_held": 20.0,
+      "long_share": 0.447
+     },
+     "long": {
+      "n": 386,
+      "per_year": 98.2,
+      "right": 0.4611,
+      "beats_fee": 0.4093,
+      "gross_bps": -5.48,
+      "net_bps": -15.48,
+      "t_net": -2.53,
+      "net_in_risk": -0.4641,
+      "worst_bps": -445.0,
+      "max_drawdown_bps": 6375.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 477,
+      "per_year": 121.4,
+      "right": 0.4969,
+      "beats_fee": 0.4382,
+      "gross_bps": 0.08,
+      "net_bps": -9.92,
+      "t_net": -2.03,
+      "net_in_risk": -0.3565,
+      "worst_bps": -978.0,
+      "max_drawdown_bps": 5627.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 226,
+       "per_year": 226.0,
+       "right": 0.4248,
+       "beats_fee": 0.3319,
+       "gross_bps": -6.93,
+       "net_bps": -16.93,
+       "t_net": -2.7,
+       "net_in_risk": -0.4854,
+       "worst_bps": -445.0,
+       "max_drawdown_bps": 3836.0,
+       "bars_held": 20.0,
+       "long_share": 0.708
+      },
+      "2024": {
+       "n": 286,
+       "per_year": 286.0,
+       "right": 0.514,
+       "beats_fee": 0.4755,
+       "gross_bps": 10.02,
+       "net_bps": 0.02,
+       "t_net": 0.0,
+       "net_in_risk": -0.066,
+       "worst_bps": -570.0,
+       "max_drawdown_bps": 2555.0,
+       "bars_held": 20.0,
+       "long_share": 0.276
+      },
+      "2025": {
+       "n": 181,
+       "per_year": 181.0,
+       "right": 0.4586,
+       "beats_fee": 0.4144,
+       "gross_bps": -17.16,
+       "net_bps": -27.16,
+       "t_net": -3.44,
+       "net_in_risk": -0.8741,
+       "worst_bps": -978.0,
+       "max_drawdown_bps": 4986.0,
+       "bars_held": 20.0,
+       "long_share": 0.348
+      },
+      "2026": {
+       "n": 170,
+       "per_year": 170.0,
+       "right": 0.5235,
+       "beats_fee": 0.4765,
+       "gross_bps": -1.58,
+       "net_bps": -11.58,
+       "t_net": -1.59,
+       "net_in_risk": -0.3671,
+       "worst_bps": -363.0,
+       "max_drawdown_bps": 2709.0,
+       "bars_held": 20.0,
+       "long_share": 0.494
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 460,
+      "per_year": 117.0,
+      "right": 0.4739,
+      "beats_fee": 0.4152,
+      "gross_bps": -3.67,
+      "net_bps": -13.67,
+      "t_net": -1.82,
+      "net_in_risk": -0.324,
+      "worst_bps": -866.0,
+      "max_drawdown_bps": 6785.0,
+      "bars_held": 20.0,
+      "long_share": 0.415
+     },
+     "long": {
+      "n": 191,
+      "per_year": 48.6,
+      "right": 0.445,
+      "beats_fee": 0.3874,
+      "gross_bps": -4.49,
+      "net_bps": -14.49,
+      "t_net": -1.74,
+      "net_in_risk": -0.3926,
+      "worst_bps": -445.0,
+      "max_drawdown_bps": 2817.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 269,
+      "per_year": 68.4,
+      "right": 0.4944,
+      "beats_fee": 0.4349,
+      "gross_bps": -3.1,
+      "net_bps": -13.1,
+      "t_net": -1.22,
+      "net_in_risk": -0.2754,
+      "worst_bps": -866.0,
+      "max_drawdown_bps": 4985.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 106,
+       "per_year": 106.0,
+       "right": 0.4245,
+       "beats_fee": 0.3396,
+       "gross_bps": -10.19,
+       "net_bps": -20.19,
+       "t_net": -2.43,
+       "net_in_risk": -0.527,
+       "worst_bps": -445.0,
+       "max_drawdown_bps": 2226.0,
+       "bars_held": 20.0,
+       "long_share": 0.802
+      },
+      "2024": {
+       "n": 189,
+       "per_year": 189.0,
+       "right": 0.4709,
+       "beats_fee": 0.4286,
+       "gross_bps": 6.7,
+       "net_bps": -3.3,
+       "t_net": -0.23,
+       "net_in_risk": 0.0163,
+       "worst_bps": -866.0,
+       "max_drawdown_bps": 2470.0,
+       "bars_held": 20.0,
+       "long_share": 0.249
+      },
+      "2025": {
+       "n": 95,
+       "per_year": 95.0,
+       "right": 0.4632,
+       "beats_fee": 0.3895,
+       "gross_bps": -25.32,
+       "net_bps": -35.32,
+       "t_net": -2.12,
+       "net_in_risk": -0.9128,
+       "worst_bps": -832.0,
+       "max_drawdown_bps": 3520.0,
+       "bars_held": 20.0,
+       "long_share": 0.358
+      },
+      "2026": {
+       "n": 70,
+       "per_year": 70.0,
+       "right": 0.5714,
+       "beats_fee": 0.5286,
+       "gross_bps": 7.57,
+       "net_bps": -2.43,
+       "t_net": -0.2,
+       "net_in_risk": -0.1365,
+       "worst_bps": -347.0,
+       "max_drawdown_bps": 922.0,
+       "bars_held": 20.0,
+       "long_share": 0.357
+      }
+     },
+     "by_instrument": null
+    }
+   ],
+   "simple_rules_with_the_barrier_exit": {
+    "always buy": {
+     "n": 10568,
+     "per_year": 2688.7,
+     "right": 0.4991,
+     "beats_fee": 0.4981,
+     "gross_bps": 0.2,
+     "net_bps": -9.8,
+     "t_net": -14.09,
+     "net_in_risk": -0.2714,
+     "worst_bps": -377.0,
+     "max_drawdown_bps": 105741.0,
+     "bars_held": 12.1,
+     "long_share": 1.0
+    },
+    "always sell": {
+     "n": 10568,
+     "per_year": 2688.7,
+     "right": 0.4982,
+     "beats_fee": 0.4972,
+     "gross_bps": -0.52,
+     "net_bps": -10.52,
+     "t_net": -14.96,
+     "net_in_risk": -0.2701,
+     "worst_bps": -345.0,
+     "max_drawdown_bps": 113524.0,
+     "bars_held": 12.1,
+     "long_share": 0.0
+    },
+    "with the last 500 bars": {
+     "n": 10568,
+     "per_year": 2688.7,
+     "right": 0.5045,
+     "beats_fee": 0.5034,
+     "gross_bps": 0.39,
+     "net_bps": -9.61,
+     "t_net": -13.16,
+     "net_in_risk": -0.2526,
+     "worst_bps": -345.0,
+     "max_drawdown_bps": 104903.0,
+     "bars_held": 12.1,
+     "long_share": 0.508
+    },
+    "with the last 100 bars": {
+     "n": 10568,
+     "per_year": 2688.7,
+     "right": 0.5005,
+     "beats_fee": 0.4992,
+     "gross_bps": -0.13,
+     "net_bps": -10.13,
+     "t_net": -14.51,
+     "net_in_risk": -0.2649,
+     "worst_bps": -345.0,
+     "max_drawdown_bps": 110238.0,
+     "bars_held": 12.1,
+     "long_share": 0.504
+    },
+    "with the last 20 bars": {
+     "n": 10569,
+     "per_year": 2689.0,
+     "right": 0.5056,
+     "beats_fee": 0.5044,
+     "gross_bps": 0.49,
+     "net_bps": -9.51,
+     "t_net": -15.31,
+     "net_in_risk": -0.2502,
+     "worst_bps": -349.0,
+     "max_drawdown_bps": 101099.0,
+     "bars_held": 12.1,
+     "long_share": 0.493
+    },
+    "against the last 20 bars": {
+     "n": 10569,
+     "per_year": 2689.0,
+     "right": 0.4917,
+     "beats_fee": 0.4909,
+     "gross_bps": -0.81,
+     "net_bps": -10.81,
+     "t_net": -17.3,
+     "net_in_risk": -0.2913,
+     "worst_bps": -377.0,
+     "max_drawdown_bps": 115282.0,
+     "bars_held": 12.1,
+     "long_share": 0.507
+    }
+   },
+   "barrier_auc": 0.5049
+  },
+  "60": {
+   "levels": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 826,
+      "per_year": 210.2,
+      "right": 0.2893,
+      "beats_fee": 0.2736,
+      "gross_bps": -2.98,
+      "net_bps": -12.98,
+      "t_net": -2.11,
+      "net_in_risk": -0.1357,
+      "worst_bps": -274.0,
+      "max_drawdown_bps": 12109.0,
+      "bars_held": 18.5,
+      "long_share": 0.361
+     },
+     "long": {
+      "n": 298,
+      "per_year": 75.8,
+      "right": 0.2785,
+      "beats_fee": 0.2685,
+      "gross_bps": -4.47,
+      "net_bps": -14.47,
+      "t_net": -1.39,
+      "net_in_risk": -0.1221,
+      "worst_bps": -245.0,
+      "max_drawdown_bps": 5730.0,
+      "bars_held": 18.7,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 528,
+      "per_year": 134.3,
+      "right": 0.2955,
+      "beats_fee": 0.2765,
+      "gross_bps": -2.14,
+      "net_bps": -12.14,
+      "t_net": -1.57,
+      "net_in_risk": -0.1435,
+      "worst_bps": -274.0,
+      "max_drawdown_bps": 7948.0,
+      "bars_held": 18.4,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 144,
+       "per_year": 144.0,
+       "right": 0.25,
+       "beats_fee": 0.2292,
+       "gross_bps": -3.82,
+       "net_bps": -13.82,
+       "t_net": -0.86,
+       "net_in_risk": -0.2067,
+       "worst_bps": -209.0,
+       "max_drawdown_bps": 4443.0,
+       "bars_held": 20.6,
+       "long_share": 0.583
+      },
+      "2024": {
+       "n": 209,
+       "per_year": 209.0,
+       "right": 0.311,
+       "beats_fee": 0.2919,
+       "gross_bps": 7.43,
+       "net_bps": -2.57,
+       "t_net": -0.15,
+       "net_in_risk": -0.0002,
+       "worst_bps": -274.0,
+       "max_drawdown_bps": 4443.0,
+       "bars_held": 18.5,
+       "long_share": 0.158
+      },
+      "2025": {
+       "n": 274,
+       "per_year": 274.0,
+       "right": 0.2847,
+       "beats_fee": 0.2737,
+       "gross_bps": -7.61,
+       "net_bps": -17.61,
+       "t_net": -2.15,
+       "net_in_risk": -0.1895,
+       "worst_bps": -245.0,
+       "max_drawdown_bps": 5586.0,
+       "bars_held": 16.8,
+       "long_share": 0.277
+      },
+      "2026": {
+       "n": 199,
+       "per_year": 199.0,
+       "right": 0.3015,
+       "beats_fee": 0.2864,
+       "gross_bps": -6.93,
+       "net_bps": -16.93,
+       "t_net": -2.16,
+       "net_in_risk": -0.1527,
+       "worst_bps": -210.0,
+       "max_drawdown_bps": 3642.0,
+       "bars_held": 19.2,
+       "long_share": 0.528
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -6.41,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.093,
+       "net_bps": -15.2,
+       "right": 0.312
+      },
+      "break of the 20-bar high": {
+       "share": 0.087,
+       "net_bps": -22.26,
+       "right": 0.306
+      },
+      "other": {
+       "share": 0.769,
+       "net_bps": -13.25,
+       "right": 0.28
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.051,
+       "net_bps": 11.07,
+       "right": 0.357
+      }
+     }
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 497,
+      "per_year": 126.4,
+      "right": 0.2817,
+      "beats_fee": 0.2656,
+      "gross_bps": -4.17,
+      "net_bps": -14.17,
+      "t_net": -1.73,
+      "net_in_risk": -0.1302,
+      "worst_bps": -238.0,
+      "max_drawdown_bps": 7338.0,
+      "bars_held": 17.9,
+      "long_share": 0.364
+     },
+     "long": {
+      "n": 181,
+      "per_year": 46.1,
+      "right": 0.2652,
+      "beats_fee": 0.2597,
+      "gross_bps": -7.33,
+      "net_bps": -17.33,
+      "t_net": -1.22,
+      "net_in_risk": -0.1215,
+      "worst_bps": -238.0,
+      "max_drawdown_bps": 3356.0,
+      "bars_held": 18.9,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 316,
+      "per_year": 80.4,
+      "right": 0.2911,
+      "beats_fee": 0.269,
+      "gross_bps": -2.36,
+      "net_bps": -12.36,
+      "t_net": -1.26,
+      "net_in_risk": -0.1352,
+      "worst_bps": -223.0,
+      "max_drawdown_bps": 4704.0,
+      "bars_held": 17.4,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 82,
+       "per_year": 82.0,
+       "right": 0.1951,
+       "beats_fee": 0.1951,
+       "gross_bps": -22.42,
+       "net_bps": -32.42,
+       "t_net": -1.88,
+       "net_in_risk": -0.2163,
+       "worst_bps": -208.0,
+       "max_drawdown_bps": 4111.0,
+       "bars_held": 19.9,
+       "long_share": 0.671
+      },
+      "2024": {
+       "n": 120,
+       "per_year": 120.0,
+       "right": 0.3167,
+       "beats_fee": 0.2917,
+       "gross_bps": 13.48,
+       "net_bps": 3.48,
+       "t_net": 0.14,
+       "net_in_risk": 0.0339,
+       "worst_bps": -182.0,
+       "max_drawdown_bps": 3200.0,
+       "bars_held": 16.9,
+       "long_share": 0.108
+      },
+      "2025": {
+       "n": 175,
+       "per_year": 175.0,
+       "right": 0.2971,
+       "beats_fee": 0.2857,
+       "gross_bps": 2.76,
+       "net_bps": -7.24,
+       "t_net": -0.61,
+       "net_in_risk": -0.1007,
+       "worst_bps": -238.0,
+       "max_drawdown_bps": 2565.0,
+       "bars_held": 17.1,
+       "long_share": 0.286
+      },
+      "2026": {
+       "n": 120,
+       "per_year": 120.0,
+       "right": 0.2833,
+       "beats_fee": 0.2583,
+       "gross_bps": -19.46,
+       "net_bps": -29.46,
+       "t_net": -2.83,
+       "net_in_risk": -0.2786,
+       "worst_bps": -192.0,
+       "max_drawdown_bps": 3536.0,
+       "bars_held": 18.8,
+       "long_share": 0.525
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -6.39,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.078,
+       "net_bps": 2.67,
+       "right": 0.308
+      },
+      "break of the 20-bar high": {
+       "share": 0.131,
+       "net_bps": -14.62,
+       "right": 0.308
+      },
+      "other": {
+       "share": 0.761,
+       "net_bps": -18.55,
+       "right": 0.27
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.03,
+       "net_bps": 54.32,
+       "right": 0.4
+      }
+     }
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 253,
+      "per_year": 64.4,
+      "right": 0.2767,
+      "beats_fee": 0.2648,
+      "gross_bps": -1.89,
+      "net_bps": -11.89,
+      "t_net": -1.07,
+      "net_in_risk": -0.1408,
+      "worst_bps": -210.0,
+      "max_drawdown_bps": 4138.0,
+      "bars_held": 17.0,
+      "long_share": 0.273
+     },
+     "long": {
+      "n": 69,
+      "per_year": 17.6,
+      "right": 0.2319,
+      "beats_fee": 0.2174,
+      "gross_bps": -21.95,
+      "net_bps": -31.95,
+      "t_net": -1.56,
+      "net_in_risk": -0.2947,
+      "worst_bps": -210.0,
+      "max_drawdown_bps": 2762.0,
+      "bars_held": 17.3,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 184,
+      "per_year": 46.8,
+      "right": 0.2935,
+      "beats_fee": 0.2826,
+      "gross_bps": 5.63,
+      "net_bps": -4.37,
+      "t_net": -0.32,
+      "net_in_risk": -0.0831,
+      "worst_bps": -195.0,
+      "max_drawdown_bps": 2081.0,
+      "bars_held": 16.9,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 42,
+       "per_year": 42.0,
+       "right": 0.1667,
+       "beats_fee": 0.1667,
+       "gross_bps": -40.99,
+       "net_bps": -50.99,
+       "t_net": -2.0,
+       "net_in_risk": -0.4737,
+       "worst_bps": -210.0,
+       "max_drawdown_bps": 2820.0,
+       "bars_held": 16.0,
+       "long_share": 0.762
+      },
+      "2024": {
+       "n": 77,
+       "per_year": 77.0,
+       "right": 0.2597,
+       "beats_fee": 0.2208,
+       "gross_bps": -7.5,
+       "net_bps": -17.5,
+       "t_net": -0.73,
+       "net_in_risk": -0.2035,
+       "worst_bps": -195.0,
+       "max_drawdown_bps": 2245.0,
+       "bars_held": 13.6,
+       "long_share": 0.039
+      },
+      "2025": {
+       "n": 91,
+       "per_year": 91.0,
+       "right": 0.3187,
+       "beats_fee": 0.3187,
+       "gross_bps": 19.5,
+       "net_bps": 9.5,
+       "t_net": 0.52,
+       "net_in_risk": -0.0075,
+       "worst_bps": -153.0,
+       "max_drawdown_bps": 1665.0,
+       "bars_held": 16.8,
+       "long_share": 0.209
+      },
+      "2026": {
+       "n": 43,
+       "per_year": 43.0,
+       "right": 0.3256,
+       "beats_fee": 0.3256,
+       "gross_bps": 1.07,
+       "net_bps": -8.93,
+       "t_net": -0.5,
+       "net_in_risk": 0.0144,
+       "worst_bps": -190.0,
+       "max_drawdown_bps": 719.0,
+       "bars_held": 24.8,
+       "long_share": 0.349
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -7.17,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.067,
+       "net_bps": -37.58,
+       "right": 0.176
+      },
+      "break of the 20-bar high": {
+       "share": 0.13,
+       "net_bps": -23.09,
+       "right": 0.303
+      },
+      "other": {
+       "share": 0.779,
+       "net_bps": -4.04,
+       "right": 0.289
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.024,
+       "net_bps": -135.47,
+       "right": 0.0
+      }
+     }
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 144,
+      "per_year": 36.6,
+      "right": 0.2569,
+      "beats_fee": 0.2431,
+      "gross_bps": 0.5,
+      "net_bps": -9.5,
+      "t_net": -0.55,
+      "net_in_risk": -0.143,
+      "worst_bps": -210.0,
+      "max_drawdown_bps": 2303.0,
+      "bars_held": 14.2,
+      "long_share": 0.215
+     },
+     "long": {
+      "n": 31,
+      "per_year": 7.9,
+      "right": 0.2258,
+      "beats_fee": 0.1935,
+      "gross_bps": -14.2,
+      "net_bps": -24.2,
+      "t_net": -0.82,
+      "net_in_risk": -0.2691,
+      "worst_bps": -210.0,
+      "max_drawdown_bps": 1318.0,
+      "bars_held": 14.3,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 113,
+      "per_year": 28.7,
+      "right": 0.2655,
+      "beats_fee": 0.2566,
+      "gross_bps": 4.54,
+      "net_bps": -5.46,
+      "t_net": -0.26,
+      "net_in_risk": -0.1084,
+      "worst_bps": -170.0,
+      "max_drawdown_bps": 1765.0,
+      "bars_held": 14.2,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 20,
+       "per_year": 20.0,
+       "right": 0.2,
+       "beats_fee": 0.2,
+       "gross_bps": -19.09,
+       "net_bps": -29.09,
+       "t_net": -0.68,
+       "net_in_risk": -0.2431,
+       "worst_bps": -210.0,
+       "max_drawdown_bps": 1355.0,
+       "bars_held": 15.2,
+       "long_share": 0.85
+      },
+      "2024": {
+       "n": 53,
+       "per_year": 53.0,
+       "right": 0.2642,
+       "beats_fee": 0.2264,
+       "gross_bps": -15.43,
+       "net_bps": -25.43,
+       "t_net": -0.73,
+       "net_in_risk": -0.283,
+       "worst_bps": -170.0,
+       "max_drawdown_bps": 1435.0,
+       "bars_held": 12.1,
+       "long_share": 0.038
+      },
+      "2025": {
+       "n": 50,
+       "per_year": 50.0,
+       "right": 0.28,
+       "beats_fee": 0.28,
+       "gross_bps": 24.74,
+       "net_bps": 14.74,
+       "t_net": 0.56,
+       "net_in_risk": 0.0244,
+       "worst_bps": -110.0,
+       "max_drawdown_bps": 1232.0,
+       "bars_held": 14.6,
+       "long_share": 0.16
+      },
+      "2026": {
+       "n": 21,
+       "per_year": 21.0,
+       "right": 0.2381,
+       "beats_fee": 0.2381,
+       "gross_bps": 1.68,
+       "net_bps": -8.32,
+       "t_net": -0.45,
+       "net_in_risk": -0.0929,
+       "worst_bps": -150.0,
+       "max_drawdown_bps": 634.0,
+       "bars_held": 17.6,
+       "long_share": 0.19
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -7.67,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.076,
+       "net_bps": 62.46,
+       "right": 0.364
+      },
+      "break of the 20-bar high": {
+       "share": 0.16,
+       "net_bps": 9.43,
+       "right": 0.304
+      },
+      "other": {
+       "share": 0.757,
+       "net_bps": -19.37,
+       "right": 0.239
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.007,
+       "net_bps": -159.98,
+       "right": 0.0
+      }
+     }
+    }
+   ],
+   "barrier": [
+    {
+     "top": 0.1,
+     "n": 6854,
+     "right": 0.5168,
+     "right_needed": 0.5392,
+     "net_bps": -5.84
+    },
+    {
+     "top": 0.05,
+     "n": 3427,
+     "right": 0.5142,
+     "right_needed": 0.5392,
+     "net_bps": -7.83
+    },
+    {
+     "top": 0.02,
+     "n": 1371,
+     "right": 0.5252,
+     "right_needed": 0.5392,
+     "net_bps": -5.81
+    },
+    {
+     "top": 0.01,
+     "n": 686,
+     "right": 0.5612,
+     "right_needed": 0.5392,
+     "net_bps": 1.5
+    }
+   ],
+   "unit_bps": 42.6,
+   "every_bar": {
+    "long": {
+     "net_bps": -0.89,
+     "right": 0.2811
+    },
+    "short": {
+     "net_bps": -9.53,
+     "right": 0.2711
+    }
+   },
+   "rank_correlation": -0.0018,
+   "barrier_policy": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 1032,
+      "per_year": 262.6,
+      "right": 0.4981,
+      "beats_fee": 0.4981,
+      "gross_bps": -1.27,
+      "net_bps": -11.27,
+      "t_net": -2.21,
+      "net_in_risk": -0.122,
+      "worst_bps": -403.0,
+      "max_drawdown_bps": 14812.0,
+      "bars_held": 13.7,
+      "long_share": 0.401
+     },
+     "long": {
+      "n": 414,
+      "per_year": 105.3,
+      "right": 0.4928,
+      "beats_fee": 0.4928,
+      "gross_bps": -3.15,
+      "net_bps": -13.15,
+      "t_net": -1.58,
+      "net_in_risk": -0.1444,
+      "worst_bps": -318.0,
+      "max_drawdown_bps": 8020.0,
+      "bars_held": 12.7,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 618,
+      "per_year": 157.2,
+      "right": 0.5016,
+      "beats_fee": 0.5016,
+      "gross_bps": -0.01,
+      "net_bps": -10.01,
+      "t_net": -1.66,
+      "net_in_risk": -0.107,
+      "worst_bps": -403.0,
+      "max_drawdown_bps": 8806.0,
+      "bars_held": 14.3,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 218,
+       "per_year": 218.0,
+       "right": 0.5642,
+       "beats_fee": 0.5642,
+       "gross_bps": 15.55,
+       "net_bps": 5.55,
+       "t_net": 0.49,
+       "net_in_risk": 0.0812,
+       "worst_bps": -289.0,
+       "max_drawdown_bps": 2783.0,
+       "bars_held": 14.7,
+       "long_share": 0.619
+      },
+      "2024": {
+       "n": 252,
+       "per_year": 252.0,
+       "right": 0.4762,
+       "beats_fee": 0.4762,
+       "gross_bps": -5.44,
+       "net_bps": -15.44,
+       "t_net": -1.37,
+       "net_in_risk": -0.1645,
+       "worst_bps": -403.0,
+       "max_drawdown_bps": 5485.0,
+       "bars_held": 13.7,
+       "long_share": 0.155
+      },
+      "2025": {
+       "n": 312,
+       "per_year": 312.0,
+       "right": 0.4712,
+       "beats_fee": 0.4712,
+       "gross_bps": -8.25,
+       "net_bps": -18.25,
+       "t_net": -1.94,
+       "net_in_risk": -0.2086,
+       "worst_bps": -371.0,
+       "max_drawdown_bps": 6533.0,
+       "bars_held": 13.5,
+       "long_share": 0.385
+      },
+      "2026": {
+       "n": 250,
+       "per_year": 250.0,
+       "right": 0.496,
+       "beats_fee": 0.496,
+       "gross_bps": -3.02,
+       "net_bps": -13.02,
+       "t_net": -1.71,
+       "net_in_risk": -0.1483,
+       "worst_bps": -241.0,
+       "max_drawdown_bps": 4138.0,
+       "bars_held": 12.9,
+       "long_share": 0.48
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 609,
+      "per_year": 154.9,
+      "right": 0.4959,
+      "beats_fee": 0.4959,
+      "gross_bps": -2.25,
+      "net_bps": -12.25,
+      "t_net": -1.92,
+      "net_in_risk": -0.1271,
+      "worst_bps": -366.0,
+      "max_drawdown_bps": 9556.0,
+      "bars_held": 13.9,
+      "long_share": 0.404
+     },
+     "long": {
+      "n": 246,
+      "per_year": 62.6,
+      "right": 0.4878,
+      "beats_fee": 0.4878,
+      "gross_bps": -1.69,
+      "net_bps": -11.69,
+      "t_net": -1.04,
+      "net_in_risk": -0.155,
+      "worst_bps": -318.0,
+      "max_drawdown_bps": 4467.0,
+      "bars_held": 13.1,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 363,
+      "per_year": 92.4,
+      "right": 0.5014,
+      "beats_fee": 0.5014,
+      "gross_bps": -2.64,
+      "net_bps": -12.64,
+      "t_net": -1.79,
+      "net_in_risk": -0.1082,
+      "worst_bps": -366.0,
+      "max_drawdown_bps": 6606.0,
+      "bars_held": 14.6,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 126,
+       "per_year": 126.0,
+       "right": 0.5635,
+       "beats_fee": 0.5635,
+       "gross_bps": 19.62,
+       "net_bps": 9.62,
+       "t_net": 0.74,
+       "net_in_risk": 0.0888,
+       "worst_bps": -289.0,
+       "max_drawdown_bps": 2023.0,
+       "bars_held": 16.0,
+       "long_share": 0.635
+      },
+      "2024": {
+       "n": 145,
+       "per_year": 145.0,
+       "right": 0.4621,
+       "beats_fee": 0.4621,
+       "gross_bps": -10.25,
+       "net_bps": -20.25,
+       "t_net": -1.55,
+       "net_in_risk": -0.2098,
+       "worst_bps": -274.0,
+       "max_drawdown_bps": 3538.0,
+       "bars_held": 14.8,
+       "long_share": 0.138
+      },
+      "2025": {
+       "n": 194,
+       "per_year": 194.0,
+       "right": 0.4897,
+       "beats_fee": 0.4897,
+       "gross_bps": -6.99,
+       "net_bps": -16.99,
+       "t_net": -1.33,
+       "net_in_risk": -0.1507,
+       "worst_bps": -366.0,
+       "max_drawdown_bps": 3534.0,
+       "bars_held": 13.4,
+       "long_share": 0.387
+      },
+      "2026": {
+       "n": 144,
+       "per_year": 144.0,
+       "right": 0.4792,
+       "beats_fee": 0.4792,
+       "gross_bps": -6.96,
+       "net_bps": -16.96,
+       "t_net": -1.78,
+       "net_in_risk": -0.2011,
+       "worst_bps": -228.0,
+       "max_drawdown_bps": 2708.0,
+       "bars_held": 12.0,
+       "long_share": 0.493
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 280,
+      "per_year": 71.2,
+      "right": 0.5179,
+      "beats_fee": 0.5179,
+      "gross_bps": 6.45,
+      "net_bps": -3.55,
+      "t_net": -0.33,
+      "net_in_risk": -0.0537,
+      "worst_bps": -334.0,
+      "max_drawdown_bps": 5148.0,
+      "bars_held": 15.6,
+      "long_share": 0.432
+     },
+     "long": {
+      "n": 121,
+      "per_year": 30.8,
+      "right": 0.5207,
+      "beats_fee": 0.5207,
+      "gross_bps": 6.81,
+      "net_bps": -3.19,
+      "t_net": -0.17,
+      "net_in_risk": -0.0511,
+      "worst_bps": -320.0,
+      "max_drawdown_bps": 4163.0,
+      "bars_held": 13.4,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 159,
+      "per_year": 40.5,
+      "right": 0.5157,
+      "beats_fee": 0.5157,
+      "gross_bps": 6.18,
+      "net_bps": -3.82,
+      "t_net": -0.32,
+      "net_in_risk": -0.0558,
+      "worst_bps": -334.0,
+      "max_drawdown_bps": 2653.0,
+      "bars_held": 17.3,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 70,
+       "per_year": 70.0,
+       "right": 0.5571,
+       "beats_fee": 0.5571,
+       "gross_bps": 24.25,
+       "net_bps": 14.25,
+       "t_net": 0.57,
+       "net_in_risk": 0.0844,
+       "worst_bps": -289.0,
+       "max_drawdown_bps": 2315.0,
+       "bars_held": 18.9,
+       "long_share": 0.757
+      },
+      "2024": {
+       "n": 66,
+       "per_year": 66.0,
+       "right": 0.4545,
+       "beats_fee": 0.4545,
+       "gross_bps": -8.37,
+       "net_bps": -18.37,
+       "t_net": -1.17,
+       "net_in_risk": -0.2334,
+       "worst_bps": -267.0,
+       "max_drawdown_bps": 1990.0,
+       "bars_held": 13.1,
+       "long_share": 0.106
+      },
+      "2025": {
+       "n": 92,
+       "per_year": 92.0,
+       "right": 0.4891,
+       "beats_fee": 0.4891,
+       "gross_bps": -6.18,
+       "net_bps": -16.18,
+       "t_net": -0.75,
+       "net_in_risk": -0.1455,
+       "worst_bps": -334.0,
+       "max_drawdown_bps": 2594.0,
+       "bars_held": 16.2,
+       "long_share": 0.402
+      },
+      "2026": {
+       "n": 52,
+       "per_year": 52.0,
+       "right": 0.5962,
+       "beats_fee": 0.5962,
+       "gross_bps": 23.64,
+       "net_bps": 13.64,
+       "t_net": 0.9,
+       "net_in_risk": 0.1505,
+       "worst_bps": -217.0,
+       "max_drawdown_bps": 637.0,
+       "bars_held": 13.5,
+       "long_share": 0.462
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 150,
+      "per_year": 38.2,
+      "right": 0.5067,
+      "beats_fee": 0.5067,
+      "gross_bps": 3.14,
+      "net_bps": -6.86,
+      "t_net": -0.52,
+      "net_in_risk": -0.088,
+      "worst_bps": -320.0,
+      "max_drawdown_bps": 2529.0,
+      "bars_held": 15.5,
+      "long_share": 0.36
+     },
+     "long": {
+      "n": 54,
+      "per_year": 13.7,
+      "right": 0.537,
+      "beats_fee": 0.537,
+      "gross_bps": 1.4,
+      "net_bps": -8.6,
+      "t_net": -0.36,
+      "net_in_risk": -0.0011,
+      "worst_bps": -320.0,
+      "max_drawdown_bps": 2127.0,
+      "bars_held": 13.3,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 96,
+      "per_year": 24.4,
+      "right": 0.4896,
+      "beats_fee": 0.4896,
+      "gross_bps": 4.12,
+      "net_bps": -5.88,
+      "t_net": -0.38,
+      "net_in_risk": -0.1369,
+      "worst_bps": -265.0,
+      "max_drawdown_bps": 1315.0,
+      "bars_held": 16.7,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 31,
+       "per_year": 31.0,
+       "right": 0.5806,
+       "beats_fee": 0.5806,
+       "gross_bps": 28.43,
+       "net_bps": 18.43,
+       "t_net": 0.62,
+       "net_in_risk": 0.135,
+       "worst_bps": -246.0,
+       "max_drawdown_bps": 771.0,
+       "bars_held": 17.1,
+       "long_share": 0.71
+      },
+      "2024": {
+       "n": 39,
+       "per_year": 39.0,
+       "right": 0.4615,
+       "beats_fee": 0.4615,
+       "gross_bps": -6.53,
+       "net_bps": -16.53,
+       "t_net": -0.72,
+       "net_in_risk": -0.2078,
+       "worst_bps": -265.0,
+       "max_drawdown_bps": 1426.0,
+       "bars_held": 14.4,
+       "long_share": 0.051
+      },
+      "2025": {
+       "n": 56,
+       "per_year": 56.0,
+       "right": 0.5,
+       "beats_fee": 0.5,
+       "gross_bps": -2.63,
+       "net_bps": -12.63,
+       "t_net": -0.52,
+       "net_in_risk": -0.1081,
+       "worst_bps": -320.0,
+       "max_drawdown_bps": 1820.0,
+       "bars_held": 15.9,
+       "long_share": 0.339
+      },
+      "2026": {
+       "n": 24,
+       "per_year": 24.0,
+       "right": 0.5,
+       "beats_fee": 0.5,
+       "gross_bps": -0.35,
+       "net_bps": -10.35,
+       "t_net": -0.46,
+       "net_in_risk": -0.1346,
+       "worst_bps": -218.0,
+       "max_drawdown_bps": 683.0,
+       "bars_held": 14.2,
+       "long_share": 0.458
+      }
+     },
+     "by_instrument": null
+    }
+   ],
+   "time_policy": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 683,
+      "per_year": 173.8,
+      "right": 0.4963,
+      "beats_fee": 0.47,
+      "gross_bps": -10.5,
+      "net_bps": -20.5,
+      "t_net": -2.15,
+      "net_in_risk": -0.2453,
+      "worst_bps": -1214.0,
+      "max_drawdown_bps": 15244.0,
+      "bars_held": 20.0,
+      "long_share": 0.422
+     },
+     "long": {
+      "n": 288,
+      "per_year": 73.3,
+      "right": 0.5243,
+      "beats_fee": 0.5,
+      "gross_bps": -3.36,
+      "net_bps": -13.36,
+      "t_net": -0.89,
+      "net_in_risk": -0.1669,
+      "worst_bps": -1214.0,
+      "max_drawdown_bps": 6810.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 395,
+      "per_year": 100.5,
+      "right": 0.4759,
+      "beats_fee": 0.4481,
+      "gross_bps": -15.71,
+      "net_bps": -25.71,
+      "t_net": -2.24,
+      "net_in_risk": -0.3024,
+      "worst_bps": -978.0,
+      "max_drawdown_bps": 10705.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 153,
+       "per_year": 153.0,
+       "right": 0.4837,
+       "beats_fee": 0.4575,
+       "gross_bps": 11.38,
+       "net_bps": 1.38,
+       "t_net": 0.08,
+       "net_in_risk": -0.1016,
+       "worst_bps": -465.0,
+       "max_drawdown_bps": 3297.0,
+       "bars_held": 20.0,
+       "long_share": 0.654
+      },
+      "2024": {
+       "n": 182,
+       "per_year": 182.0,
+       "right": 0.456,
+       "beats_fee": 0.4286,
+       "gross_bps": -41.06,
+       "net_bps": -51.06,
+       "t_net": -2.43,
+       "net_in_risk": -0.5693,
+       "worst_bps": -1214.0,
+       "max_drawdown_bps": 10254.0,
+       "bars_held": 20.0,
+       "long_share": 0.198
+      },
+      "2025": {
+       "n": 178,
+       "per_year": 178.0,
+       "right": 0.5281,
+       "beats_fee": 0.5,
+       "gross_bps": 8.07,
+       "net_bps": -1.93,
+       "t_net": -0.11,
+       "net_in_risk": -0.0359,
+       "worst_bps": -693.0,
+       "max_drawdown_bps": 3645.0,
+       "bars_held": 20.0,
+       "long_share": 0.416
+      },
+      "2026": {
+       "n": 170,
+       "per_year": 170.0,
+       "right": 0.5176,
+       "beats_fee": 0.4941,
+       "gross_bps": -16.93,
+       "net_bps": -26.93,
+       "t_net": -1.49,
+       "net_in_risk": -0.2469,
+       "worst_bps": -978.0,
+       "max_drawdown_bps": 4948.0,
+       "bars_held": 20.0,
+       "long_share": 0.459
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 421,
+      "per_year": 107.1,
+      "right": 0.5131,
+      "beats_fee": 0.4964,
+      "gross_bps": -5.44,
+      "net_bps": -15.44,
+      "t_net": -1.29,
+      "net_in_risk": -0.1949,
+      "worst_bps": -1214.0,
+      "max_drawdown_bps": 8966.0,
+      "bars_held": 20.0,
+      "long_share": 0.432
+     },
+     "long": {
+      "n": 182,
+      "per_year": 46.3,
+      "right": 0.5165,
+      "beats_fee": 0.5,
+      "gross_bps": -0.57,
+      "net_bps": -10.57,
+      "t_net": -0.62,
+      "net_in_risk": -0.1568,
+      "worst_bps": -1214.0,
+      "max_drawdown_bps": 3975.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 239,
+      "per_year": 60.8,
+      "right": 0.5105,
+      "beats_fee": 0.4937,
+      "gross_bps": -9.15,
+      "net_bps": -19.15,
+      "t_net": -1.2,
+      "net_in_risk": -0.2239,
+      "worst_bps": -786.0,
+      "max_drawdown_bps": 5669.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 110,
+       "per_year": 110.0,
+       "right": 0.4455,
+       "beats_fee": 0.4364,
+       "gross_bps": 4.82,
+       "net_bps": -5.18,
+       "t_net": -0.28,
+       "net_in_risk": -0.2502,
+       "worst_bps": -459.0,
+       "max_drawdown_bps": 3082.0,
+       "bars_held": 20.0,
+       "long_share": 0.791
+      },
+      "2024": {
+       "n": 111,
+       "per_year": 111.0,
+       "right": 0.5225,
+       "beats_fee": 0.4955,
+       "gross_bps": -34.97,
+       "net_bps": -44.97,
+       "t_net": -1.43,
+       "net_in_risk": -0.4869,
+       "worst_bps": -1214.0,
+       "max_drawdown_bps": 6639.0,
+       "bars_held": 20.0,
+       "long_share": 0.162
+      },
+      "2025": {
+       "n": 102,
+       "per_year": 102.0,
+       "right": 0.5588,
+       "beats_fee": 0.5392,
+       "gross_bps": 9.48,
+       "net_bps": -0.52,
+       "t_net": -0.02,
+       "net_in_risk": 0.0574,
+       "worst_bps": -847.0,
+       "max_drawdown_bps": 2161.0,
+       "bars_held": 20.0,
+       "long_share": 0.343
+      },
+      "2026": {
+       "n": 98,
+       "per_year": 98.0,
+       "right": 0.5306,
+       "beats_fee": 0.5204,
+       "gross_bps": 0.95,
+       "net_bps": -9.05,
+       "t_net": -0.5,
+       "net_in_risk": -0.0646,
+       "worst_bps": -657.0,
+       "max_drawdown_bps": 2317.0,
+       "bars_held": 20.0,
+       "long_share": 0.429
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 273,
+      "per_year": 69.5,
+      "right": 0.5275,
+      "beats_fee": 0.5018,
+      "gross_bps": 3.2,
+      "net_bps": -6.8,
+      "t_net": -0.5,
+      "net_in_risk": -0.1239,
+      "worst_bps": -786.0,
+      "max_drawdown_bps": 4085.0,
+      "bars_held": 20.0,
+      "long_share": 0.484
+     },
+     "long": {
+      "n": 132,
+      "per_year": 33.6,
+      "right": 0.5379,
+      "beats_fee": 0.5227,
+      "gross_bps": 13.44,
+      "net_bps": 3.44,
+      "t_net": 0.21,
+      "net_in_risk": -0.0383,
+      "worst_bps": -490.0,
+      "max_drawdown_bps": 2417.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 141,
+      "per_year": 35.9,
+      "right": 0.5177,
+      "beats_fee": 0.4823,
+      "gross_bps": -6.38,
+      "net_bps": -16.38,
+      "t_net": -0.78,
+      "net_in_risk": -0.2039,
+      "worst_bps": -786.0,
+      "max_drawdown_bps": 3700.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 110,
+       "per_year": 110.0,
+       "right": 0.4455,
+       "beats_fee": 0.4364,
+       "gross_bps": 4.82,
+       "net_bps": -5.18,
+       "t_net": -0.28,
+       "net_in_risk": -0.2502,
+       "worst_bps": -459.0,
+       "max_drawdown_bps": 3082.0,
+       "bars_held": 20.0,
+       "long_share": 0.791
+      },
+      "2024": {
+       "n": 64,
+       "per_year": 64.0,
+       "right": 0.5781,
+       "beats_fee": 0.5156,
+       "gross_bps": -22.04,
+       "net_bps": -32.04,
+       "t_net": -0.82,
+       "net_in_risk": -0.385,
+       "worst_bps": -786.0,
+       "max_drawdown_bps": 2500.0,
+       "bars_held": 20.0,
+       "long_share": 0.141
+      },
+      "2025": {
+       "n": 54,
+       "per_year": 54.0,
+       "right": 0.5556,
+       "beats_fee": 0.5556,
+       "gross_bps": 28.93,
+       "net_bps": 18.93,
+       "t_net": 0.82,
+       "net_in_risk": 0.4174,
+       "worst_bps": -619.0,
+       "max_drawdown_bps": 1130.0,
+       "bars_held": 20.0,
+       "long_share": 0.278
+      },
+      "2026": {
+       "n": 45,
+       "per_year": 45.0,
+       "right": 0.6222,
+       "beats_fee": 0.5778,
+       "gross_bps": 4.26,
+       "net_bps": -5.74,
+       "t_net": -0.23,
+       "net_in_risk": -0.0931,
+       "worst_bps": -652.0,
+       "max_drawdown_bps": 998.0,
+       "bars_held": 20.0,
+       "long_share": 0.467
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 144,
+      "per_year": 36.6,
+      "right": 0.5069,
+      "beats_fee": 0.4792,
+      "gross_bps": -5.65,
+      "net_bps": -15.65,
+      "t_net": -0.83,
+      "net_in_risk": -0.1404,
+      "worst_bps": -678.0,
+      "max_drawdown_bps": 3305.0,
+      "bars_held": 20.0,
+      "long_share": 0.438
+     },
+     "long": {
+      "n": 63,
+      "per_year": 16.0,
+      "right": 0.5397,
+      "beats_fee": 0.5238,
+      "gross_bps": -8.05,
+      "net_bps": -18.05,
+      "t_net": -0.64,
+      "net_in_risk": -0.1848,
+      "worst_bps": -461.0,
+      "max_drawdown_bps": 2245.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 81,
+      "per_year": 20.6,
+      "right": 0.4815,
+      "beats_fee": 0.4444,
+      "gross_bps": -3.78,
+      "net_bps": -13.78,
+      "t_net": -0.51,
+      "net_in_risk": -0.1058,
+      "worst_bps": -678.0,
+      "max_drawdown_bps": 2428.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 48,
+       "per_year": 48.0,
+       "right": 0.4583,
+       "beats_fee": 0.4375,
+       "gross_bps": -0.97,
+       "net_bps": -10.97,
+       "t_net": -0.35,
+       "net_in_risk": -0.1569,
+       "worst_bps": -427.0,
+       "max_drawdown_bps": 2609.0,
+       "bars_held": 20.0,
+       "long_share": 0.812
+      },
+      "2024": {
+       "n": 46,
+       "per_year": 46.0,
+       "right": 0.6087,
+       "beats_fee": 0.5652,
+       "gross_bps": -1.38,
+       "net_bps": -11.38,
+       "t_net": -0.28,
+       "net_in_risk": -0.04,
+       "worst_bps": -678.0,
+       "max_drawdown_bps": 1738.0,
+       "bars_held": 20.0,
+       "long_share": 0.239
+      },
+      "2025": {
+       "n": 31,
+       "per_year": 31.0,
+       "right": 0.4516,
+       "beats_fee": 0.4516,
+       "gross_bps": -7.73,
+       "net_bps": -17.73,
+       "t_net": -0.49,
+       "net_in_risk": -0.0675,
+       "worst_bps": -619.0,
+       "max_drawdown_bps": 1163.0,
+       "bars_held": 20.0,
+       "long_share": 0.161
+      },
+      "2026": {
+       "n": 19,
+       "per_year": 19.0,
+       "right": 0.4737,
+       "beats_fee": 0.4211,
+       "gross_bps": -24.41,
+       "net_bps": -34.41,
+       "t_net": 0.0,
+       "net_in_risk": -0.4606,
+       "worst_bps": -309.0,
+       "max_drawdown_bps": 834.0,
+       "bars_held": 20.0,
+       "long_share": 0.421
+      }
+     },
+     "by_instrument": null
+    }
+   ],
+   "simple_rules_with_the_barrier_exit": {
+    "always buy": {
+     "n": 2597,
+     "per_year": 660.7,
+     "right": 0.5029,
+     "beats_fee": 0.5025,
+     "gross_bps": 1.2,
+     "net_bps": -8.8,
+     "t_net": -3.07,
+     "net_in_risk": -0.1139,
+     "worst_bps": -367.0,
+     "max_drawdown_bps": 27207.0,
+     "bars_held": 12.3,
+     "long_share": 1.0
+    },
+    "always sell": {
+     "n": 2597,
+     "per_year": 660.7,
+     "right": 0.494,
+     "beats_fee": 0.494,
+     "gross_bps": -2.09,
+     "net_bps": -12.09,
+     "t_net": -4.28,
+     "net_in_risk": -0.1363,
+     "worst_bps": -405.0,
+     "max_drawdown_bps": 34235.0,
+     "bars_held": 12.3,
+     "long_share": 0.0
+    },
+    "with the last 500 bars": {
+     "n": 2597,
+     "per_year": 660.7,
+     "right": 0.5168,
+     "beats_fee": 0.5164,
+     "gross_bps": 4.21,
+     "net_bps": -5.79,
+     "t_net": -2.0,
+     "net_in_risk": -0.0702,
+     "worst_bps": -405.0,
+     "max_drawdown_bps": 19704.0,
+     "bars_held": 12.3,
+     "long_share": 0.544
+    },
+    "with the last 100 bars": {
+     "n": 2597,
+     "per_year": 660.7,
+     "right": 0.5021,
+     "beats_fee": 0.5017,
+     "gross_bps": -0.22,
+     "net_bps": -10.22,
+     "t_net": -3.52,
+     "net_in_risk": -0.1123,
+     "worst_bps": -405.0,
+     "max_drawdown_bps": 30710.0,
+     "bars_held": 12.3,
+     "long_share": 0.5
+    },
+    "with the last 20 bars": {
+     "n": 2597,
+     "per_year": 660.7,
+     "right": 0.5083,
+     "beats_fee": 0.5079,
+     "gross_bps": 1.55,
+     "net_bps": -8.45,
+     "t_net": -2.82,
+     "net_in_risk": -0.0943,
+     "worst_bps": -405.0,
+     "max_drawdown_bps": 25365.0,
+     "bars_held": 12.3,
+     "long_share": 0.499
+    },
+    "against the last 20 bars": {
+     "n": 2597,
+     "per_year": 660.7,
+     "right": 0.4886,
+     "beats_fee": 0.4886,
+     "gross_bps": -2.45,
+     "net_bps": -12.45,
+     "t_net": -4.13,
+     "net_in_risk": -0.1559,
+     "worst_bps": -394.0,
+     "max_drawdown_bps": 32491.0,
+     "bars_held": 12.3,
+     "long_share": 0.501
+    }
+   },
+   "barrier_auc": 0.5123
+  },
+  "240": {
+   "levels": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 216,
+      "per_year": 55.0,
+      "right": 0.3194,
+      "beats_fee": 0.3102,
+      "gross_bps": 14.89,
+      "net_bps": 4.89,
+      "t_net": 0.21,
+      "net_in_risk": 0.0628,
+      "worst_bps": -361.0,
+      "max_drawdown_bps": 4312.0,
+      "bars_held": 16.8,
+      "long_share": 0.296
+     },
+     "long": {
+      "n": 64,
+      "per_year": 16.3,
+      "right": 0.375,
+      "beats_fee": 0.375,
+      "gross_bps": 67.43,
+      "net_bps": 57.43,
+      "t_net": 1.1,
+      "net_in_risk": 0.535,
+      "worst_bps": -361.0,
+      "max_drawdown_bps": 1829.0,
+      "bars_held": 20.1,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 152,
+      "per_year": 38.7,
+      "right": 0.2961,
+      "beats_fee": 0.2829,
+      "gross_bps": -7.24,
+      "net_bps": -17.24,
+      "t_net": -0.66,
+      "net_in_risk": -0.136,
+      "worst_bps": -356.0,
+      "max_drawdown_bps": 5418.0,
+      "bars_held": 15.4,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 26,
+       "per_year": 26.0,
+       "right": 0.2308,
+       "beats_fee": 0.2308,
+       "gross_bps": -32.93,
+       "net_bps": -42.93,
+       "t_net": -0.8,
+       "net_in_risk": -0.318,
+       "worst_bps": -290.0,
+       "max_drawdown_bps": 2380.0,
+       "bars_held": 16.4,
+       "long_share": 0.615
+      },
+      "2024": {
+       "n": 62,
+       "per_year": 62.0,
+       "right": 0.2903,
+       "beats_fee": 0.2903,
+       "gross_bps": -11.26,
+       "net_bps": -21.26,
+       "t_net": -0.54,
+       "net_in_risk": -0.1117,
+       "worst_bps": -356.0,
+       "max_drawdown_bps": 2983.0,
+       "bars_held": 15.3,
+       "long_share": 0.016
+      },
+      "2025": {
+       "n": 76,
+       "per_year": 76.0,
+       "right": 0.2895,
+       "beats_fee": 0.2763,
+       "gross_bps": -9.06,
+       "net_bps": -19.06,
+       "t_net": -0.55,
+       "net_in_risk": -0.0786,
+       "worst_bps": -361.0,
+       "max_drawdown_bps": 2694.0,
+       "bars_held": 16.4,
+       "long_share": 0.263
+      },
+      "2026": {
+       "n": 52,
+       "per_year": 52.0,
+       "right": 0.4423,
+       "beats_fee": 0.4231,
+       "gross_bps": 104.96,
+       "net_bps": 94.96,
+       "t_net": 1.49,
+       "net_in_risk": 0.6681,
+       "worst_bps": -247.0,
+       "max_drawdown_bps": 843.0,
+       "bars_held": 19.5,
+       "long_share": 0.519
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": 0.63,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.125,
+       "net_bps": 7.22,
+       "right": 0.333
+      },
+      "break of the 20-bar high": {
+       "share": 0.042,
+       "net_bps": 116.18,
+       "right": 0.444
+      },
+      "other": {
+       "share": 0.819,
+       "net_bps": 2.78,
+       "right": 0.316
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.014,
+       "net_bps": -225.61,
+       "right": 0.0
+      }
+     }
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 149,
+      "per_year": 37.9,
+      "right": 0.3154,
+      "beats_fee": 0.3154,
+      "gross_bps": 32.28,
+      "net_bps": 22.28,
+      "t_net": 0.66,
+      "net_in_risk": 0.1513,
+      "worst_bps": -338.0,
+      "max_drawdown_bps": 3492.0,
+      "bars_held": 17.5,
+      "long_share": 0.255
+     },
+     "long": {
+      "n": 38,
+      "per_year": 9.7,
+      "right": 0.3158,
+      "beats_fee": 0.3158,
+      "gross_bps": 67.1,
+      "net_bps": 57.1,
+      "t_net": 0.79,
+      "net_in_risk": 0.5385,
+      "worst_bps": -269.0,
+      "max_drawdown_bps": 1128.0,
+      "bars_held": 21.4,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 111,
+      "per_year": 28.2,
+      "right": 0.3153,
+      "beats_fee": 0.3153,
+      "gross_bps": 20.36,
+      "net_bps": 10.36,
+      "t_net": 0.28,
+      "net_in_risk": 0.0188,
+      "worst_bps": -338.0,
+      "max_drawdown_bps": 3030.0,
+      "bars_held": 16.2,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 13,
+       "per_year": 13.0,
+       "right": 0.0769,
+       "beats_fee": 0.0769,
+       "gross_bps": -72.82,
+       "net_bps": -82.82,
+       "t_net": 0.0,
+       "net_in_risk": -0.3988,
+       "worst_bps": -269.0,
+       "max_drawdown_bps": 1743.0,
+       "bars_held": 14.8,
+       "long_share": 0.692
+      },
+      "2024": {
+       "n": 47,
+       "per_year": 47.0,
+       "right": 0.2979,
+       "beats_fee": 0.2979,
+       "gross_bps": 20.13,
+       "net_bps": 10.13,
+       "t_net": 0.17,
+       "net_in_risk": 0.0258,
+       "worst_bps": -338.0,
+       "max_drawdown_bps": 2679.0,
+       "bars_held": 15.3,
+       "long_share": 0.0
+      },
+      "2025": {
+       "n": 52,
+       "per_year": 52.0,
+       "right": 0.2885,
+       "beats_fee": 0.2885,
+       "gross_bps": 6.91,
+       "net_bps": -3.09,
+       "t_net": -0.07,
+       "net_in_risk": -0.0859,
+       "worst_bps": -270.0,
+       "max_drawdown_bps": 2615.0,
+       "bars_held": 18.1,
+       "long_share": 0.173
+      },
+      "2026": {
+       "n": 37,
+       "per_year": 37.0,
+       "right": 0.4595,
+       "beats_fee": 0.4595,
+       "gross_bps": 120.29,
+       "net_bps": 110.29,
+       "t_net": 1.26,
+       "net_in_risk": 0.8375,
+       "worst_bps": -247.0,
+       "max_drawdown_bps": 744.0,
+       "bars_held": 20.4,
+       "long_share": 0.541
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -1.03,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.121,
+       "net_bps": 0.91,
+       "right": 0.333
+      },
+      "break of the 20-bar high": {
+       "share": 0.054,
+       "net_bps": -153.63,
+       "right": 0.125
+      },
+      "other": {
+       "share": 0.826,
+       "net_bps": 36.85,
+       "right": 0.325
+      }
+     }
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 93,
+      "per_year": 23.7,
+      "right": 0.3333,
+      "beats_fee": 0.3226,
+      "gross_bps": 57.86,
+      "net_bps": 47.86,
+      "t_net": 0.99,
+      "net_in_risk": 0.3337,
+      "worst_bps": -317.0,
+      "max_drawdown_bps": 2198.0,
+      "bars_held": 16.3,
+      "long_share": 0.28
+     },
+     "long": {
+      "n": 26,
+      "per_year": 6.6,
+      "right": 0.2692,
+      "beats_fee": 0.2692,
+      "gross_bps": 86.28,
+      "net_bps": 76.28,
+      "t_net": 0.73,
+      "net_in_risk": 0.7331,
+      "worst_bps": -199.0,
+      "max_drawdown_bps": 933.0,
+      "bars_held": 21.1,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 67,
+      "per_year": 17.0,
+      "right": 0.3582,
+      "beats_fee": 0.3433,
+      "gross_bps": 46.83,
+      "net_bps": 36.83,
+      "t_net": 0.69,
+      "net_in_risk": 0.1788,
+      "worst_bps": -317.0,
+      "max_drawdown_bps": 2373.0,
+      "bars_held": 14.4,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 7
+      },
+      "2024": {
+       "n": 30,
+       "per_year": 30.0,
+       "right": 0.3,
+       "beats_fee": 0.3,
+       "gross_bps": 24.69,
+       "net_bps": 14.69,
+       "t_net": 0.19,
+       "net_in_risk": 0.0575,
+       "worst_bps": -317.0,
+       "max_drawdown_bps": 2193.0,
+       "bars_held": 12.8,
+       "long_share": 0.0
+      },
+      "2025": {
+       "n": 35,
+       "per_year": 35.0,
+       "right": 0.3714,
+       "beats_fee": 0.3429,
+       "gross_bps": 23.97,
+       "net_bps": 13.97,
+       "t_net": 0.26,
+       "net_in_risk": 0.0028,
+       "worst_bps": -245.0,
+       "max_drawdown_bps": 1004.0,
+       "bars_held": 16.1,
+       "long_share": 0.2
+      },
+      "2026": {
+       "n": 21,
+       "per_year": 21.0,
+       "right": 0.381,
+       "beats_fee": 0.381,
+       "gross_bps": 177.88,
+       "net_bps": 167.88,
+       "t_net": 1.16,
+       "net_in_risk": 1.3436,
+       "worst_bps": -247.0,
+       "max_drawdown_bps": 924.0,
+       "bars_held": 21.2,
+       "long_share": 0.619
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -0.02,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.14,
+       "net_bps": -13.65,
+       "right": 0.308
+      },
+      "break of the 20-bar high": {
+       "share": 0.097,
+       "net_bps": 44.08,
+       "right": 0.111
+      },
+      "other": {
+       "share": 0.753,
+       "net_bps": 55.81,
+       "right": 0.357
+      },
+      "pullback in a rise, no new high yet": {
+       "share": 0.011,
+       "net_bps": 324.71,
+       "right": 1.0
+      }
+     }
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 54,
+      "per_year": 13.7,
+      "right": 0.3333,
+      "beats_fee": 0.3333,
+      "gross_bps": 73.41,
+      "net_bps": 63.41,
+      "t_net": 1.07,
+      "net_in_risk": 0.5091,
+      "worst_bps": -317.0,
+      "max_drawdown_bps": 2221.0,
+      "bars_held": 16.5,
+      "long_share": 0.204
+     },
+     "long": {
+      "n": 11,
+      "per_year": 2.8,
+      "right": 0.4545,
+      "beats_fee": 0.4545,
+      "gross_bps": 336.7,
+      "net_bps": 326.7,
+      "t_net": 0.0,
+      "net_in_risk": 2.6169,
+      "worst_bps": -199.0,
+      "max_drawdown_bps": 401.0,
+      "bars_held": 30.9,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 43,
+      "per_year": 10.9,
+      "right": 0.3023,
+      "beats_fee": 0.3023,
+      "gross_bps": 6.05,
+      "net_bps": -3.95,
+      "t_net": -0.08,
+      "net_in_risk": -0.0301,
+      "worst_bps": -317.0,
+      "max_drawdown_bps": 2221.0,
+      "bars_held": 12.9,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 3
+      },
+      "2024": {
+       "n": 17,
+       "per_year": 17.0,
+       "right": 0.1765,
+       "beats_fee": 0.1765,
+       "gross_bps": -34.31,
+       "net_bps": -44.31,
+       "t_net": 0.0,
+       "net_in_risk": -0.1914,
+       "worst_bps": -317.0,
+       "max_drawdown_bps": 2221.0,
+       "bars_held": 11.2,
+       "long_share": 0.0
+      },
+      "2025": {
+       "n": 25,
+       "per_year": 25.0,
+       "right": 0.36,
+       "beats_fee": 0.36,
+       "gross_bps": 71.02,
+       "net_bps": 61.02,
+       "t_net": 0.9,
+       "net_in_risk": 0.1989,
+       "worst_bps": -201.0,
+       "max_drawdown_bps": 974.0,
+       "bars_held": 16.7,
+       "long_share": 0.12
+      },
+      "2026": {
+       "n": 9
+      }
+     },
+     "by_instrument": null,
+     "every_bar_same_sides_net_bps": -3.08,
+     "entry_kind": {
+      "against the last 20 bars": {
+       "share": 0.111,
+       "net_bps": -29.09,
+       "right": 0.167
+      },
+      "break of the 20-bar high": {
+       "share": 0.056,
+       "net_bps": -97.07,
+       "right": 0.333
+      },
+      "other": {
+       "share": 0.833,
+       "net_bps": 86.44,
+       "right": 0.356
+      }
+     }
+    }
+   ],
+   "barrier": [
+    {
+     "top": 0.1,
+     "n": 1703,
+     "right": 0.4997,
+     "right_needed": 0.5187,
+     "net_bps": -11.05
+    },
+    {
+     "top": 0.05,
+     "n": 852,
+     "right": 0.534,
+     "right_needed": 0.5187,
+     "net_bps": 4.67
+    },
+    {
+     "top": 0.02,
+     "n": 341,
+     "right": 0.522,
+     "right_needed": 0.5187,
+     "net_bps": -6.22
+    },
+    {
+     "top": 0.01,
+     "n": 171,
+     "right": 0.5029,
+     "right_needed": 0.5187,
+     "net_bps": -25.67
+    }
+   ],
+   "unit_bps": 89.0,
+   "every_bar": {
+    "long": {
+     "net_bps": 29.05,
+     "right": 0.3026
+    },
+    "short": {
+     "net_bps": -11.32,
+     "right": 0.2791
+    }
+   },
+   "rank_correlation": -0.0223,
+   "barrier_policy": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 207,
+      "per_year": 52.7,
+      "right": 0.5556,
+      "beats_fee": 0.5556,
+      "gross_bps": 21.8,
+      "net_bps": 11.8,
+      "t_net": 0.6,
+      "net_in_risk": 0.1088,
+      "worst_bps": -557.0,
+      "max_drawdown_bps": 3435.0,
+      "bars_held": 13.2,
+      "long_share": 0.367
+     },
+     "long": {
+      "n": 76,
+      "per_year": 19.3,
+      "right": 0.5395,
+      "beats_fee": 0.5395,
+      "gross_bps": 1.98,
+      "net_bps": -8.02,
+      "t_net": -0.23,
+      "net_in_risk": 0.0579,
+      "worst_bps": -557.0,
+      "max_drawdown_bps": 2768.0,
+      "bars_held": 14.1,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 131,
+      "per_year": 33.3,
+      "right": 0.5649,
+      "beats_fee": 0.5649,
+      "gross_bps": 33.3,
+      "net_bps": 23.3,
+      "t_net": 0.96,
+      "net_in_risk": 0.1384,
+      "worst_bps": -534.0,
+      "max_drawdown_bps": 2504.0,
+      "bars_held": 12.7,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 29,
+       "per_year": 29.0,
+       "right": 0.4138,
+       "beats_fee": 0.4138,
+       "gross_bps": -56.43,
+       "net_bps": -66.43,
+       "t_net": -1.33,
+       "net_in_risk": -0.3227,
+       "worst_bps": -492.0,
+       "max_drawdown_bps": 3034.0,
+       "bars_held": 16.1,
+       "long_share": 0.655
+      },
+      "2024": {
+       "n": 38,
+       "per_year": 38.0,
+       "right": 0.5263,
+       "beats_fee": 0.5263,
+       "gross_bps": 15.96,
+       "net_bps": 5.96,
+       "t_net": 0.1,
+       "net_in_risk": 0.0327,
+       "worst_bps": -534.0,
+       "max_drawdown_bps": 2482.0,
+       "bars_held": 13.3,
+       "long_share": 0.026
+      },
+      "2025": {
+       "n": 85,
+       "per_year": 85.0,
+       "right": 0.5765,
+       "beats_fee": 0.5765,
+       "gross_bps": 33.07,
+       "net_bps": 23.07,
+       "t_net": 0.81,
+       "net_in_risk": 0.1729,
+       "worst_bps": -557.0,
+       "max_drawdown_bps": 2351.0,
+       "bars_held": 13.2,
+       "long_share": 0.318
+      },
+      "2026": {
+       "n": 55,
+       "per_year": 55.0,
+       "right": 0.6182,
+       "beats_fee": 0.6182,
+       "gross_bps": 49.67,
+       "net_bps": 39.67,
+       "t_net": 1.23,
+       "net_in_risk": 0.29,
+       "worst_bps": -371.0,
+       "max_drawdown_bps": 1074.0,
+       "bars_held": 11.5,
+       "long_share": 0.527
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 122,
+      "per_year": 31.0,
+      "right": 0.5656,
+      "beats_fee": 0.5656,
+      "gross_bps": 28.0,
+      "net_bps": 18.0,
+      "t_net": 0.7,
+      "net_in_risk": 0.1364,
+      "worst_bps": -534.0,
+      "max_drawdown_bps": 2083.0,
+      "bars_held": 12.0,
+      "long_share": 0.32
+     },
+     "long": {
+      "n": 39,
+      "per_year": 9.9,
+      "right": 0.5385,
+      "beats_fee": 0.5385,
+      "gross_bps": 12.37,
+      "net_bps": 2.37,
+      "t_net": 0.05,
+      "net_in_risk": 0.0522,
+      "worst_bps": -492.0,
+      "max_drawdown_bps": 1449.0,
+      "bars_held": 15.4,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 83,
+      "per_year": 21.1,
+      "right": 0.5783,
+      "beats_fee": 0.5783,
+      "gross_bps": 35.35,
+      "net_bps": 25.35,
+      "t_net": 0.83,
+      "net_in_risk": 0.1759,
+      "worst_bps": -534.0,
+      "max_drawdown_bps": 1734.0,
+      "bars_held": 10.4,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 11,
+       "per_year": 11.0,
+       "right": 0.3636,
+       "beats_fee": 0.3636,
+       "gross_bps": -79.11,
+       "net_bps": -89.11,
+       "t_net": 0.0,
+       "net_in_risk": -0.475,
+       "worst_bps": -492.0,
+       "max_drawdown_bps": 1411.0,
+       "bars_held": 12.9,
+       "long_share": 0.636
+      },
+      "2024": {
+       "n": 24,
+       "per_year": 24.0,
+       "right": 0.5,
+       "beats_fee": 0.5,
+       "gross_bps": -6.32,
+       "net_bps": -16.32,
+       "t_net": -0.23,
+       "net_in_risk": -0.0496,
+       "worst_bps": -534.0,
+       "max_drawdown_bps": 1734.0,
+       "bars_held": 12.5,
+       "long_share": 0.0
+      },
+      "2025": {
+       "n": 53,
+       "per_year": 53.0,
+       "right": 0.6226,
+       "beats_fee": 0.6226,
+       "gross_bps": 61.78,
+       "net_bps": 51.78,
+       "t_net": 1.56,
+       "net_in_risk": 0.3086,
+       "worst_bps": -489.0,
+       "max_drawdown_bps": 1161.0,
+       "bars_held": 12.5,
+       "long_share": 0.264
+      },
+      "2026": {
+       "n": 34,
+       "per_year": 34.0,
+       "right": 0.5882,
+       "beats_fee": 0.5882,
+       "gross_bps": 34.24,
+       "net_bps": 24.24,
+       "t_net": 0.58,
+       "net_in_risk": 0.1969,
+       "worst_bps": -368.0,
+       "max_drawdown_bps": 1391.0,
+       "bars_held": 10.7,
+       "long_share": 0.529
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 62,
+      "per_year": 15.8,
+      "right": 0.6129,
+      "beats_fee": 0.6129,
+      "gross_bps": 43.85,
+      "net_bps": 33.85,
+      "t_net": 0.86,
+      "net_in_risk": 0.2559,
+      "worst_bps": -529.0,
+      "max_drawdown_bps": 1776.0,
+      "bars_held": 13.7,
+      "long_share": 0.371
+     },
+     "long": {
+      "n": 23,
+      "per_year": 5.9,
+      "right": 0.6087,
+      "beats_fee": 0.6087,
+      "gross_bps": 44.17,
+      "net_bps": 34.17,
+      "t_net": 0.6,
+      "net_in_risk": 0.2605,
+      "worst_bps": -489.0,
+      "max_drawdown_bps": 773.0,
+      "bars_held": 17.6,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 39,
+      "per_year": 9.9,
+      "right": 0.6154,
+      "beats_fee": 0.6154,
+      "gross_bps": 43.66,
+      "net_bps": 33.66,
+      "t_net": 0.66,
+      "net_in_risk": 0.2532,
+      "worst_bps": -529.0,
+      "max_drawdown_bps": 1776.0,
+      "bars_held": 11.5,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 5
+      },
+      "2024": {
+       "n": 11,
+       "per_year": 11.0,
+       "right": 0.4545,
+       "beats_fee": 0.4545,
+       "gross_bps": -32.77,
+       "net_bps": -42.77,
+       "t_net": 0.0,
+       "net_in_risk": -0.1835,
+       "worst_bps": -529.0,
+       "max_drawdown_bps": 1776.0,
+       "bars_held": 9.5,
+       "long_share": 0.0
+      },
+      "2025": {
+       "n": 30,
+       "per_year": 30.0,
+       "right": 0.6667,
+       "beats_fee": 0.6667,
+       "gross_bps": 67.66,
+       "net_bps": 57.66,
+       "t_net": 1.44,
+       "net_in_risk": 0.3961,
+       "worst_bps": -489.0,
+       "max_drawdown_bps": 1106.0,
+       "bars_held": 14.9,
+       "long_share": 0.3
+      },
+      "2026": {
+       "n": 16,
+       "per_year": 16.0,
+       "right": 0.625,
+       "beats_fee": 0.625,
+       "gross_bps": 54.5,
+       "net_bps": 44.5,
+       "t_net": 0.0,
+       "net_in_risk": 0.3034,
+       "worst_bps": -265.0,
+       "max_drawdown_bps": 702.0,
+       "bars_held": 13.2,
+       "long_share": 0.625
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 38,
+      "per_year": 9.7,
+      "right": 0.6053,
+      "beats_fee": 0.6053,
+      "gross_bps": 38.21,
+      "net_bps": 28.21,
+      "t_net": 0.75,
+      "net_in_risk": 0.2546,
+      "worst_bps": -501.0,
+      "max_drawdown_bps": 1153.0,
+      "bars_held": 14.1,
+      "long_share": 0.474
+     },
+     "long": {
+      "n": 18,
+      "per_year": 4.6,
+      "right": 0.6111,
+      "beats_fee": 0.6111,
+      "gross_bps": 46.59,
+      "net_bps": 36.59,
+      "t_net": 0.0,
+      "net_in_risk": 0.2707,
+      "worst_bps": -489.0,
+      "max_drawdown_bps": 1019.0,
+      "bars_held": 16.9,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 20,
+      "per_year": 5.1,
+      "right": 0.6,
+      "beats_fee": 0.6,
+      "gross_bps": 30.68,
+      "net_bps": 20.68,
+      "t_net": 0.5,
+      "net_in_risk": 0.2402,
+      "worst_bps": -501.0,
+      "max_drawdown_bps": 1109.0,
+      "bars_held": 11.6,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 1
+      },
+      "2024": {
+       "n": 6
+      },
+      "2025": {
+       "n": 19,
+       "per_year": 19.0,
+       "right": 0.6316,
+       "beats_fee": 0.6316,
+       "gross_bps": 51.56,
+       "net_bps": 41.56,
+       "t_net": 0.0,
+       "net_in_risk": 0.3349,
+       "worst_bps": -489.0,
+       "max_drawdown_bps": 1153.0,
+       "bars_held": 14.6,
+       "long_share": 0.474
+      },
+      "2026": {
+       "n": 12,
+       "per_year": 12.0,
+       "right": 0.6667,
+       "beats_fee": 0.6667,
+       "gross_bps": 69.86,
+       "net_bps": 59.86,
+       "t_net": 0.0,
+       "net_in_risk": 0.4289,
+       "worst_bps": -265.0,
+       "max_drawdown_bps": 497.0,
+       "bars_held": 15.3,
+       "long_share": 0.667
+      }
+     },
+     "by_instrument": null
+    }
+   ],
+   "time_policy": [
+    {
+     "top": 0.1,
+     "all": {
+      "n": 180,
+      "per_year": 45.8,
+      "right": 0.5333,
+      "beats_fee": 0.5333,
+      "gross_bps": 30.25,
+      "net_bps": 20.25,
+      "t_net": 0.62,
+      "net_in_risk": 0.054,
+      "worst_bps": -1345.0,
+      "max_drawdown_bps": 6698.0,
+      "bars_held": 20.0,
+      "long_share": 0.406
+     },
+     "long": {
+      "n": 73,
+      "per_year": 18.6,
+      "right": 0.5342,
+      "beats_fee": 0.5342,
+      "gross_bps": 42.68,
+      "net_bps": 32.68,
+      "t_net": 0.59,
+      "net_in_risk": 0.2199,
+      "worst_bps": -1345.0,
+      "max_drawdown_bps": 2615.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 107,
+      "per_year": 27.2,
+      "right": 0.5327,
+      "beats_fee": 0.5327,
+      "gross_bps": 21.78,
+      "net_bps": 11.78,
+      "t_net": 0.28,
+      "net_in_risk": -0.0592,
+      "worst_bps": -1294.0,
+      "max_drawdown_bps": 6928.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 45,
+       "per_year": 45.0,
+       "right": 0.4444,
+       "beats_fee": 0.4444,
+       "gross_bps": -10.39,
+       "net_bps": -20.39,
+       "t_net": -0.31,
+       "net_in_risk": -0.0905,
+       "worst_bps": -1074.0,
+       "max_drawdown_bps": 3938.0,
+       "bars_held": 20.0,
+       "long_share": 0.511
+      },
+      "2024": {
+       "n": 46,
+       "per_year": 46.0,
+       "right": 0.587,
+       "beats_fee": 0.587,
+       "gross_bps": 5.45,
+       "net_bps": -4.55,
+       "t_net": -0.06,
+       "net_in_risk": -0.0952,
+       "worst_bps": -1294.0,
+       "max_drawdown_bps": 3822.0,
+       "bars_held": 20.0,
+       "long_share": 0.13
+      },
+      "2025": {
+       "n": 45,
+       "per_year": 45.0,
+       "right": 0.5778,
+       "beats_fee": 0.5778,
+       "gross_bps": 117.78,
+       "net_bps": 107.78,
+       "t_net": 2.14,
+       "net_in_risk": 0.5044,
+       "worst_bps": -598.0,
+       "max_drawdown_bps": 2036.0,
+       "bars_held": 20.0,
+       "long_share": 0.289
+      },
+      "2026": {
+       "n": 44,
+       "per_year": 44.0,
+       "right": 0.5227,
+       "beats_fee": 0.5227,
+       "gross_bps": 8.25,
+       "net_bps": -1.75,
+       "t_net": -0.03,
+       "net_in_risk": -0.1029,
+       "worst_bps": -1345.0,
+       "max_drawdown_bps": 1884.0,
+       "bars_held": 20.0,
+       "long_share": 0.705
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.05,
+     "all": {
+      "n": 109,
+      "per_year": 27.7,
+      "right": 0.5413,
+      "beats_fee": 0.5413,
+      "gross_bps": 4.59,
+      "net_bps": -5.41,
+      "t_net": -0.13,
+      "net_in_risk": -0.1154,
+      "worst_bps": -1345.0,
+      "max_drawdown_bps": 4759.0,
+      "bars_held": 20.0,
+      "long_share": 0.367
+     },
+     "long": {
+      "n": 40,
+      "per_year": 10.2,
+      "right": 0.575,
+      "beats_fee": 0.575,
+      "gross_bps": 0.48,
+      "net_bps": -9.52,
+      "t_net": -0.14,
+      "net_in_risk": -0.125,
+      "worst_bps": -1345.0,
+      "max_drawdown_bps": 4331.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 69,
+      "per_year": 17.6,
+      "right": 0.5217,
+      "beats_fee": 0.5217,
+      "gross_bps": 6.97,
+      "net_bps": -3.03,
+      "t_net": -0.06,
+      "net_in_risk": -0.1098,
+      "worst_bps": -938.0,
+      "max_drawdown_bps": 3982.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 16,
+       "per_year": 16.0,
+       "right": 0.5625,
+       "beats_fee": 0.5625,
+       "gross_bps": 132.01,
+       "net_bps": 122.01,
+       "t_net": 0.0,
+       "net_in_risk": 0.5658,
+       "worst_bps": -550.0,
+       "max_drawdown_bps": 1008.0,
+       "bars_held": 20.0,
+       "long_share": 0.438
+      },
+      "2024": {
+       "n": 34,
+       "per_year": 34.0,
+       "right": 0.5294,
+       "beats_fee": 0.5294,
+       "gross_bps": -42.43,
+       "net_bps": -52.43,
+       "t_net": -0.59,
+       "net_in_risk": -0.3362,
+       "worst_bps": -938.0,
+       "max_drawdown_bps": 3448.0,
+       "bars_held": 20.0,
+       "long_share": 0.088
+      },
+      "2025": {
+       "n": 27,
+       "per_year": 27.0,
+       "right": 0.5926,
+       "beats_fee": 0.5926,
+       "gross_bps": 93.49,
+       "net_bps": 83.49,
+       "t_net": 1.25,
+       "net_in_risk": 0.393,
+       "worst_bps": -663.0,
+       "max_drawdown_bps": 1237.0,
+       "bars_held": 20.0,
+       "long_share": 0.259
+      },
+      "2026": {
+       "n": 32,
+       "per_year": 32.0,
+       "right": 0.5,
+       "beats_fee": 0.5,
+       "gross_bps": -84.17,
+       "net_bps": -94.17,
+       "t_net": -1.36,
+       "net_in_risk": -0.6502,
+       "worst_bps": -1345.0,
+       "max_drawdown_bps": 4556.0,
+       "bars_held": 20.0,
+       "long_share": 0.719
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.02,
+     "all": {
+      "n": 51,
+      "per_year": 13.0,
+      "right": 0.6471,
+      "beats_fee": 0.6471,
+      "gross_bps": 100.46,
+      "net_bps": 90.46,
+      "t_net": 1.41,
+      "net_in_risk": 0.7396,
+      "worst_bps": -938.0,
+      "max_drawdown_bps": 2444.0,
+      "bars_held": 20.0,
+      "long_share": 0.431
+     },
+     "long": {
+      "n": 22,
+      "per_year": 5.6,
+      "right": 0.7273,
+      "beats_fee": 0.7273,
+      "gross_bps": 191.17,
+      "net_bps": 181.17,
+      "t_net": 1.75,
+      "net_in_risk": 1.5559,
+      "worst_bps": -550.0,
+      "max_drawdown_bps": 768.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 29,
+      "per_year": 7.4,
+      "right": 0.5862,
+      "beats_fee": 0.5862,
+      "gross_bps": 31.64,
+      "net_bps": 21.64,
+      "t_net": 0.28,
+      "net_in_risk": 0.1203,
+      "worst_bps": -938.0,
+      "max_drawdown_bps": 2747.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 9
+      },
+      "2024": {
+       "n": 16,
+       "per_year": 16.0,
+       "right": 0.5625,
+       "beats_fee": 0.5625,
+       "gross_bps": -66.19,
+       "net_bps": -76.19,
+       "t_net": 0.0,
+       "net_in_risk": -0.3866,
+       "worst_bps": -938.0,
+       "max_drawdown_bps": 2444.0,
+       "bars_held": 20.0,
+       "long_share": 0.188
+      },
+      "2025": {
+       "n": 12,
+       "per_year": 12.0,
+       "right": 0.6667,
+       "beats_fee": 0.6667,
+       "gross_bps": 142.77,
+       "net_bps": 132.77,
+       "t_net": 0.0,
+       "net_in_risk": 0.6469,
+       "worst_bps": -815.0,
+       "max_drawdown_bps": 825.0,
+       "bars_held": 20.0,
+       "long_share": 0.25
+      },
+      "2026": {
+       "n": 14,
+       "per_year": 14.0,
+       "right": 0.6429,
+       "beats_fee": 0.6429,
+       "gross_bps": 153.65,
+       "net_bps": 143.65,
+       "t_net": 0.0,
+       "net_in_risk": 1.5191,
+       "worst_bps": -550.0,
+       "max_drawdown_bps": 768.0,
+       "bars_held": 20.0,
+       "long_share": 0.714
+      }
+     },
+     "by_instrument": null
+    },
+    {
+     "top": 0.01,
+     "all": {
+      "n": 32,
+      "per_year": 8.1,
+      "right": 0.75,
+      "beats_fee": 0.75,
+      "gross_bps": 140.57,
+      "net_bps": 130.57,
+      "t_net": 1.89,
+      "net_in_risk": 0.8459,
+      "worst_bps": -938.0,
+      "max_drawdown_bps": 1534.0,
+      "bars_held": 20.0,
+      "long_share": 0.406
+     },
+     "long": {
+      "n": 13,
+      "per_year": 3.3,
+      "right": 0.7692,
+      "beats_fee": 0.7692,
+      "gross_bps": 144.07,
+      "net_bps": 134.07,
+      "t_net": 0.0,
+      "net_in_risk": 0.9177,
+      "worst_bps": -220.0,
+      "max_drawdown_bps": 230.0,
+      "bars_held": 20.0,
+      "long_share": 1.0
+     },
+     "short": {
+      "n": 19,
+      "per_year": 4.8,
+      "right": 0.7368,
+      "beats_fee": 0.7368,
+      "gross_bps": 138.17,
+      "net_bps": 128.17,
+      "t_net": 0.0,
+      "net_in_risk": 0.7968,
+      "worst_bps": -938.0,
+      "max_drawdown_bps": 1564.0,
+      "bars_held": 20.0,
+      "long_share": 0.0
+     },
+     "by_year": {
+      "2023": {
+       "n": 7
+      },
+      "2024": {
+       "n": 6
+      },
+      "2025": {
+       "n": 10,
+       "per_year": 10.0,
+       "right": 0.7,
+       "beats_fee": 0.7,
+       "gross_bps": 172.63,
+       "net_bps": 162.63,
+       "t_net": 0.0,
+       "net_in_risk": 0.9915,
+       "worst_bps": -106.0,
+       "max_drawdown_bps": 116.0,
+       "bars_held": 20.0,
+       "long_share": 0.2
+      },
+      "2026": {
+       "n": 9
+      }
+     },
+     "by_instrument": null
+    }
+   ],
+   "simple_rules_with_the_barrier_exit": {
+    "always buy": {
+     "n": 718,
+     "per_year": 182.7,
+     "right": 0.5028,
+     "beats_fee": 0.5028,
+     "gross_bps": 1.54,
+     "net_bps": -8.46,
+     "t_net": -0.72,
+     "net_in_risk": -0.049,
+     "worst_bps": -577.0,
+     "max_drawdown_bps": 11255.0,
+     "bars_held": 10.9,
+     "long_share": 1.0
+    },
+    "always sell": {
+     "n": 718,
+     "per_year": 182.7,
+     "right": 0.4958,
+     "beats_fee": 0.4958,
+     "gross_bps": -2.38,
+     "net_bps": -12.38,
+     "t_net": -1.05,
+     "net_in_risk": -0.0699,
+     "worst_bps": -554.0,
+     "max_drawdown_bps": 15193.0,
+     "bars_held": 10.9,
+     "long_share": 0.0
+    },
+    "with the last 500 bars": {
+     "n": 718,
+     "per_year": 182.7,
+     "right": 0.5097,
+     "beats_fee": 0.5097,
+     "gross_bps": 9.36,
+     "net_bps": -0.64,
+     "t_net": -0.06,
+     "net_in_risk": -0.0281,
+     "worst_bps": -543.0,
+     "max_drawdown_bps": 7966.0,
+     "bars_held": 10.9,
+     "long_share": 0.6
+    },
+    "with the last 100 bars": {
+     "n": 718,
+     "per_year": 182.7,
+     "right": 0.5265,
+     "beats_fee": 0.5265,
+     "gross_bps": 14.36,
+     "net_bps": 4.36,
+     "t_net": 0.4,
+     "net_in_risk": 0.0221,
+     "worst_bps": -543.0,
+     "max_drawdown_bps": 5495.0,
+     "bars_held": 10.9,
+     "long_share": 0.536
+    },
+    "with the last 20 bars": {
+     "n": 718,
+     "per_year": 182.7,
+     "right": 0.5181,
+     "beats_fee": 0.5181,
+     "gross_bps": 3.92,
+     "net_bps": -6.08,
+     "t_net": -0.48,
+     "net_in_risk": -0.003,
+     "worst_bps": -577.0,
+     "max_drawdown_bps": 9765.0,
+     "bars_held": 10.9,
+     "long_share": 0.517
+    },
+    "against the last 20 bars": {
+     "n": 718,
+     "per_year": 182.7,
+     "right": 0.4805,
+     "beats_fee": 0.4805,
+     "gross_bps": -4.76,
+     "net_bps": -14.76,
+     "t_net": -1.18,
+     "net_in_risk": -0.1158,
+     "worst_bps": -554.0,
+     "max_drawdown_bps": 12577.0,
+     "bars_held": 10.9,
+     "long_share": 0.483
+    }
+   },
+   "barrier_auc": 0.5042
+  }
+ },
+ "top_features": [
+  {
+   "feature": "trend90d",
+   "share_of_gain": 0.0857
+  },
+  {
+   "feature": "m1000",
+   "share_of_gain": 0.0592
+  },
+  {
+   "feature": "scale",
+   "share_of_gain": 0.0484
+  },
+  {
+   "feature": "flow20",
+   "share_of_gain": 0.0461
+  },
+  {
+   "feature": "vol_slow",
+   "share_of_gain": 0.0427
+  },
+  {
+   "feature": "slope200",
+   "share_of_gain": 0.0425
+  },
+  {
+   "feature": "rz120",
+   "share_of_gain": 0.042
+  },
+  {
+   "feature": "wid200",
+   "share_of_gain": 0.0415
+  },
+  {
+   "feature": "trend30d",
+   "share_of_gain": 0.0388
+  },
+  {
+   "feature": "m500",
+   "share_of_gain": 0.0379
+  },
+  {
+   "feature": "agelo200",
+   "share_of_gain": 0.0379
+  },
+  {
+   "feature": "agehi200",
+   "share_of_gain": 0.0339
+  },
+  {
+   "feature": "wid100",
+   "share_of_gain": 0.0236
+  },
+  {
+   "feature": "below_hi200",
+   "share_of_gain": 0.0231
+  },
+  {
+   "feature": "wid50",
+   "share_of_gain": 0.0225
+  },
+  {
+   "feature": "slope100",
+   "share_of_gain": 0.0201
+  },
+  {
+   "feature": "trend7d",
+   "share_of_gain": 0.019
+  },
+  {
+   "feature": "flow5",
+   "share_of_gain": 0.0172
+  },
+  {
+   "feature": "below_hi100",
+   "share_of_gain": 0.015
+  },
+  {
+   "feature": "above_lo200",
+   "share_of_gain": 0.0145
+  }
+ ]
+}

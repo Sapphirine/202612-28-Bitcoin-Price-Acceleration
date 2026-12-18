@@ -1,0 +1,9 @@
+[
+  {"name": "signal_id", "type": "STRING"},
+  {"name": "exit_ts", "type": "INT64"},
+  {"name": "exit_px", "type": "FLOAT64"},
+  {"name": "exit_reason", "type": "STRING"},
+  {"name": "bars_held", "type": "INT64"},
+  {"name": "gross_ret", "type": "FLOAT64"},
+  {"name": "written_at", "type": "TIMESTAMP"}
+]
